@@ -3,6 +3,15 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
+import {
+  BASE_URL,
+  GA_MEASUREMENT_ID,
+  MANIFEST_PATH,
+  SCHEMA_IMAGES,
+  SERVICE_WORKER_PATH,
+  SITE_NAME,
+} from '@/lib/site';
+import PwaRegister from '@/components/PwaRegister';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -15,8 +24,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const messages = (await import(`@/messages/${locale}.json`)).default;
-  const domain = process.env.CURRENT_SITE_DOMAIN || 'www.plazadefranciapanama.com';
-  const baseUrl = `https://${domain}`;
+  const baseUrl = BASE_URL;
 
   const zhUrl = `${baseUrl}/zh`;
   const enUrl = `${baseUrl}/en`;
@@ -27,12 +35,17 @@ export async function generateMetadata({
   else if (locale === 'es') selfUrl = esUrl;
 
   const localeMap: Record<string, string> = {
-    'zh': 'zh_CN',
-    'en': 'en_US',
-    'es': 'es_MX',
+    zh: 'zh_CN',
+    en: 'en_US',
+    es: 'es_MX',
   };
 
+  const heroImageAlt =
+    (messages.hero && messages.hero.imageAlt) ||
+    `${SITE_NAME} in Panama City`;
+
   return {
+    metadataBase: new URL(baseUrl),
     title: messages.meta.title,
     description: messages.meta.description,
     alternates: {
@@ -48,9 +61,33 @@ export async function generateMetadata({
       title: messages.meta.title,
       description: messages.meta.description,
       url: selfUrl,
-      siteName: "Plaza de Francia",
+      siteName: SITE_NAME,
       locale: localeMap[locale] || 'zh_CN',
       type: 'website',
+      images: SCHEMA_IMAGES.map((url) => ({
+        url,
+        alt: heroImageAlt,
+      })),
+    },
+    icons: {
+      icon: [
+        { url: '/icons/favicon-32.png', sizes: '32x32', type: 'image/png' },
+        { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+        { url: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+      ],
+      shortcut: '/icons/icon-192.png',
+      apple: [{ url: '/icons/apple-touch-icon.png', sizes: '180x180' }],
+    },
+    manifest: MANIFEST_PATH,
+    appleWebApp: {
+      capable: true,
+      statusBarStyle: 'default',
+      title: SITE_NAME,
+    },
+    applicationName: SITE_NAME,
+    robots: {
+      index: true,
+      follow: true,
     },
   };
 }
@@ -72,9 +109,9 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   const langMap: Record<string, string> = {
-    'zh': 'zh-CN',
-    'en': 'en',
-    'es': 'es',
+    zh: 'zh-CN',
+    en: 'en',
+    es: 'es',
   };
 
   return (
@@ -96,11 +133,26 @@ export default async function LocaleLayout({
             `,
           }}
         />
+        {/* Google Analytics 4 (GA4) */}
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', '${GA_MEASUREMENT_ID}', { anonymize_ip: true });
+            `,
+          }}
+        />
+        {/* PWA meta (manifest / icons are emitted by Next metadata) */}
+        <meta name="theme-color" content="#2d6375" />
       </head>
       <body className="min-h-screen">
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
+        <PwaRegister />
       </body>
     </html>
   );

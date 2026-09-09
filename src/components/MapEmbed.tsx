@@ -26,14 +26,14 @@ export default function MapEmbed() {
             This is for visual cleanliness only. Google's Terms of Service apply.
           */}
           <iframe
-            src="https://maps.google.com/maps?q=Plaza+de+Francia+Panama+Casco+Antiguo&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3502.4688239879038!2d-79.5321984!3d8.9500518!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8facaf3482c1021d%3A0x2ebf4e48351e5242!2sPlaza%20de%20Francia!5e1!3m2!1szh-CN!2s!4v1788937235376!5m2!1szh-CN!2s"
             width="100%"
             height="450"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Google Maps - Plaza de Francia"
+            referrerPolicy="strict-origin-when-cross-origin"
+            title="Google Maps - Plaza de Francia, C. 2a Oeste 85-81, Panamá, Provincia de Panamá, Panama"
           />
         </div>
 

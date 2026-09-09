@@ -1,0 +1,28 @@
+{
+  "name": "Plaza de Francia - Panama City Visitor Guide",
+  "short_name": "Plaza de Francia",
+  "description": "Visitor guide to Plaza de Francia (French Plaza) in Casco Antiguo, Panama City - location map, history, photos and travel tips.",
+  "id": "plazadefranciapanama",
+  "start_url": "/zh",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9fa",
+  "theme_color": "#2d6375",
+  "lang": "zh",
+  "categories": ["travel", "tourism"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

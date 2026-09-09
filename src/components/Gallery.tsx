@@ -33,9 +33,11 @@ export default function Gallery() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
 
+  const altPrefix = t.has('altPrefix') ? t('altPrefix') : 'Plaza de Francia (Panama City)';
+
   const photos = photoFiles.map((file, i) => ({
     src: `/gallery/${file}`,
-    alt: captions?.[i] || `Plaza de Francia ${i + 1}`,
+    alt: `${altPrefix} - ${captions?.[i] || `Photo ${i + 1}`}`,
   }));
 
   const visiblePhotos = photos;

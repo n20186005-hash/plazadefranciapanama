@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Plaza de Francia | French Plaza - Panama City",
-    "description": "Explore Plaza de Francia in Casco Antiguo, Panama City. A historical tourist attraction with rich cultural heritage and magnificent views."
+    "title": "Plaza de Francia (Panama City) - Visitor Guide & Location",
+    "description": "Discover Plaza de Francia, the iconic French Plaza landmark of Panama City, Provincia de Panamá, Panama. See the location map, opening details, nearby Las Bóvedas, history and travel tips."
   },
   "header": {
     "home": "Home",
@@ -11,11 +11,12 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Plaza de Francia",
+    "title": "Plaza de Francia (Panama City)",
     "subtitle": "French Plaza · Casco Antiguo, Panama City",
     "rating": "4.6",
-    "reviewCount": "8,736",
+    "reviewCount": "8,772",
     "hours": "Tourist Attraction",
+    "imageAlt": "Plaza de Francia - Main view in Panama City, Panama",
     "openMaps": "View Location",
     "badges": [
       "📍 UNESCO World Heritage Area",
@@ -24,7 +25,7 @@
     ]
   },
   "intro": {
-    "title": "Explore Plaza de Francia",
+    "title": "About Plaza de Francia",
     "description": "Located at the southernmost tip of Casco Antiguo in Panama City, Plaza de Francia is a landmark that perfectly blends heavy history with extreme beauty. The obelisk at the center of the plaza is topped with a Gallic rooster, surrounded by marble busts and monument inscriptions, solemnly commemorating the tens of thousands of French engineers and laborers who sacrificed their lives to build the Panama Canal at the end of the 19th century, as well as the scientists who made outstanding contributions to conquering yellow fever.\n\nToday, this is the most popular leisure destination in the old town. The outer edge of the plaza is attached to the ancient Spanish seawall fortifications (Las Bóvedas). Strolling along the tree-lined waterfront promenade, you can not only admire the exquisite handicrafts sold by local indigenous people, but also overlook the Amador Causeway and the incredibly stunning modern skyscraper skyline of Panama City across the azure Bay of Panama. Here, centuries of historical vicissitudes and the prosperity of a modern metropolis are separated by just a strip of water.",
     "visitGuide": {
       "title": "Visiting Tips",
@@ -143,6 +144,7 @@
   "gallery": {
     "title": "Stunning Photos",
     "subtitle": "The Charm of Plaza de Francia",
+    "altPrefix": "Plaza de Francia (Panama City)",
     "captions": [
       "Plaza panoramic view",
       "Plaza scenery",
@@ -225,7 +227,7 @@
     ]
   },
   "mapSection": {
-    "title": "Location & Map",
+    "title": "Location & How to Visit Plaza de Francia in Panama City",
     "subtitle": "C. 2a Oeste 85-81, Panamá, Provincia de Panamá, Panama",
     "openMaps": "View on Google Maps"
   },
@@ -257,7 +259,8 @@
         "url": "https://micultura.gob.pa/rutas-del-casco-app/"
       }
     },
-    "disclaimer": "This website is an independent third-party travel information project. We have no affiliation with local government or other official institutions."
+    "disclaimer": "This website is an independent third-party travel information project. We have no affiliation with local government or other official institutions.",
+    "imageCredit": "Image credit: all photographs displayed on this website are the property and copyright of their original photographers and are used for informational purposes only."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -358,7 +361,7 @@
     "text": "Plaza de Francia is a famous natural attraction in the Casco Antiguo, boasting spectacular mountain views and rich natural and cultural value. It is directly managed and maintained by the Panama Ministry of Culture (MiCultura)."
   },
   "historyTimeline": {
-    "title": "Historical Timeline",
+    "title": "History & Significance of Plaza de Francia",
     "items": [
       {
         "year": "1673",
@@ -381,5 +384,295 @@
     ],
     "guideTitle": "Visitor Guide Tip",
     "guideContent": "When visiting, you can start by entering from the main entrance and admiring the leisure spaces shaded by green trees; then visit nearby historical buildings like Catedral Metropolitana / Iglesia San José; if you have enough time, you can walk to nearby historical museums and cultural attractions. Finally, enjoy food in nearby cafes or restaurants and feel the relaxed pace of life in Casco Antiguo."
+  },
+  "seo": {
+    "nearbyTitle": "Landmarks Around Plaza de Francia",
+    "lead": "Welcome to <b>Plaza de Francia</b>, widely recognized as the central <b>French Plaza</b> landmark of <b>Panama City</b>, <b>Provincia de Panamá</b>, <b>Panama</b>. Located in the heart of the <b>Casco Antiguo</b> historic quarter, this destination is the primary hub for travelers visiting the old town.",
+    "nearby": "When visiting <b>Plaza de Francia</b>, travelers can easily explore the surrounding historical landmarks and points of interest of the Casco Antiguo, including <b>Las Bóvedas</b> and <b>Catedral Metropolitana</b>.",
+    "hierarchy": [
+      "Plaza de Francia",
+      "Casco Antiguo",
+      "Panama City",
+      "Provincia de Panamá",
+      "Panama"
+    ]
+  },
+  "landmarksSection": {
+    "title": "Landmarks & Attractions Around Plaza de Francia",
+    "subtitle": "The Casco Antiguo around Plaza de Francia is packed with colonial history recognized by UNESCO. These highlights can all be reached on foot.",
+    "mapsCta": "View the area on Google Maps",
+    "items": [
+      {
+        "name": "Las Bóvedas Seawall & Promenade",
+        "description": "The Spanish colonial ramparts and vaulted galleries directly adjoining Plaza de Francia, a favorite spot to watch the sunset over the Bay of Panama."
+      },
+      {
+        "name": "Catedral Metropolitana (Metropolitan Cathedral)",
+        "description": "The main cathedral of Panama City, facing Plaza de la Catedral in the heart of the Casco Antiguo."
+      },
+      {
+        "name": "Iglesia de San José (Golden Altar)",
+        "description": "Home of Panama's famous Golden Altar and one of the colonial churches that survived the 1671 pirate sack of Panamá Viejo."
+      },
+      {
+        "name": "Museo del Canal Interoceánico",
+        "description": "A short walk from the plaza, this museum tells the epic story of the construction of the Panama Canal."
+      },
+      {
+        "name": "Amador Causeway & Skyline View",
+        "description": "From the plaza's seawall you overlook the Amador Causeway, the Bridge of the Americas and the modern skyline of Panama City."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About Plaza de Francia",
+    "subtitle": "Everything you need to know before visiting Plaza de Francia in Panama City.",
+    "items": [
+      {
+        "q": "Where is Plaza de Francia located?",
+        "a": "Plaza de Francia is located at the southern tip of the Casco Antiguo (historic quarter) of Panama City, in the Provincia de Panamá, Panama. The Google Maps address is C. 2a Oeste 85-81, Panamá, Provincia de Panamá, Panama (Plus Code WFX9+W5)."
+      },
+      {
+        "q": "Is Plaza de Francia free to visit?",
+        "a": "Yes. Plaza de Francia is a public open-air plaza and is normally free to visit year-round, with no entrance ticket required."
+      },
+      {
+        "q": "What are the opening hours of Plaza de Francia?",
+        "a": "As a public open-air space it is generally accessible around the clock. Access can change during restoration works or special events - Google Maps currently lists the plaza as temporarily closed - so please check the latest status before visiting."
+      },
+      {
+        "q": "Why is Plaza de Francia famous?",
+        "a": "Plaza de Francia commemorates the French attempt to build the Panama Canal in the 1880s and honors the thousands of workers, engineers and doctors who lost their lives to tropical diseases. Its obelisk, crowned with a Gallic rooster, stands beside the Las Bóvedas seawall at the tip of the historic quarter."
+      },
+      {
+        "q": "When was Plaza de Francia built?",
+        "a": "The plaza and its monument were inaugurated in the early 1920s (1922), built on top of the Spanish colonial seawall of Las Bóvedas, which dates from the 17th and 18th centuries."
+      },
+      {
+        "q": "What nearby landmarks can I combine with a visit?",
+        "a": "Within a short walk you can combine Plaza de Francia with Las Bóvedas, the Catedral Metropolitana, the Iglesia de San José (Golden Altar), the Museo del Canal Interoceánico and the boutiques, plazas and cafés of the Casco Antiguo."
+      },
+      {
+        "q": "How do I get to Plaza de Francia?",
+        "a": "The streets of the Casco Antiguo are narrow with very limited parking. The best options are a taxi or rideshare to the edge of the historic district and then walking in, or the Panama Metro to a nearby station. From Tocumen International Airport (PTY) it is about a 30-minute drive."
+      },
+      {
+        "q": "Is Plaza de Francia part of a UNESCO World Heritage Site?",
+        "a": "Yes. The Casco Antiguo belongs to the UNESCO World Heritage property Archaeological Site of Panamá Viejo and Historic District of Panamá, and Plaza de Francia is one of its most visited public spaces."
+      }
+    ]
+  },
+  "sources": {
+    "title": "Sources & Official References",
+    "lead": "This website is an independent, non-commercial visitor guide. For official and authoritative information about Plaza de Francia, the Casco Antiguo and Panama's cultural heritage, please refer to the government and institutional sources below.",
+    "note": "Plaza de Francia sits within the historic heritage framework protected by the Ministry of Culture of Panama (MiCultura).",
+    "links": [
+      {
+        "name": "Visit Panama - National Tourism Authority",
+        "type": "National tourism authority",
+        "url": "https://www.visitpanama.com/"
+      },
+      {
+        "name": "Ministry of Culture of Panama - Cultural Heritage",
+        "type": "Government (.gob)",
+        "url": "https://micultura.gob.pa/category/patrimonio/"
+      },
+      {
+        "name": "Ministry of Culture - Rutas del Casco Official Guide",
+        "type": "Government (.gob)",
+        "url": "https://micultura.gob.pa/rutas-del-casco-app/"
+      },
+      {
+        "name": "Municipal Government of Panama City (MUPA)",
+        "type": "Government (.gob)",
+        "url": "https://mupa.gob.pa/casco-antiguo-la-historia-que-cuentan-sus-estatuas-y-plazas/"
+      },
+      {
+        "name": "UNESCO - Historic District of Panama",
+        "type": "International organization (.org)",
+        "url": "https://whc.unesco.org/en/list/790/"
+      },
+      {
+        "name": "Plaza de Francia on Google Maps",
+        "type": "Location listing",
+        "url": "https://maps.app.goo.gl/ty2EReDUHkHxLERm9"
+      }
+    ]
+  },
+  "historyStory": {
+    "title": "Stories & Legacy Behind Plaza de Francia",
+    "lead": "More than just a pretty square, Plaza de Francia tells the story of a fortified city, a dream canal, and a bronze rooster that keeps watching over the bay.",
+    "blocks": [
+      {
+        "title": "Walls, Vaults and a Reborn City",
+        "text": "**Las Bóvedas** — the “vaults” — is the name of the fortified seawall beneath the plaza. Its thick walls and brick arches were raised by Spanish colonial engineers during the **late 17th century**, after the pirate Henry Morgan sacked and burned Panamá Viejo in 1671. The city was rebuilt on this peninsula as the Casco Antiguo, and the rampart became its shield. Below the promenade, the vaulted chambers served for centuries as storehouses and, at times, dungeons — giving the landmark its mysterious, almost romantic air."
+      },
+      {
+        "title": "The French Canal Dream and Its Price",
+        "text": "In **1880**, the French Compagnie Universelle du Canal Interocéanique, led by **Ferdinand de Lesseps** — the man who had opened the Suez Canal — began digging a sea-level canal across the isthmus. The jungle fought back with landslides, torrential rains and, above all, **yellow fever and malaria**. Historians estimate that some **20,000 workers**, many from France and the Caribbean islands, lost their lives before the company went bankrupt in 1889. The medical discoveries born from those epidemics — including **Carlos Finlay's** theory that mosquitoes transmit yellow fever — made the successful American project possible, and the canal finally opened to ships on **15 August 1914**. Plaza de Francia was conceived as an act of remembrance for this entire epic."
+      },
+      {
+        "title": "A Rooster Keeping Watch Over the Bay",
+        "text": "At the centre of the plaza stands a tall **obelisk crowned with a bronze Gallic rooster**, the national symbol of France, unveiled in **1922** by the French community of Panama. Marble busts and bronze plaques around it honour the engineers, physicians and workers of the French undertaking. From this terrace, visitors watch the sun set behind the Amador Causeway and the Bridge of the Americas — the same horizon once contemplated by the canal diggers. Today the square is both a popular meeting point and a quiet place of memory where official and community ceremonies still pay tribute to the French pioneers."
+      }
+    ],
+    "keyDatesTitle": "Key dates at a glance",
+    "keyDates": [
+      {
+        "year": "1673",
+        "label": "Fortification",
+        "text": "The Spanish colonists raise the defensive seawall later known as Las Bóvedas after moving from Panamá Viejo."
+      },
+      {
+        "year": "1880–1889",
+        "label": "French attempt",
+        "text": "De Lesseps' sea-level canal project; about 20,000 workers die, mainly of yellow fever and malaria."
+      },
+      {
+        "year": "1904–1914",
+        "label": "American canal",
+        "text": "The United States resumes the works; the Panama Canal opens to shipping on 15 August 1914."
+      },
+      {
+        "year": "1922",
+        "label": "Monument",
+        "text": "The French community of Panama unveils the obelisk topped by the Gallic rooster that gives the plaza its identity."
+      },
+      {
+        "year": "1997",
+        "label": "World Heritage",
+        "text": "UNESCO inscribes the Historic District of Panamá (Casco Antiguo), which includes the plaza and Las Bóvedas."
+      }
+    ]
+  },
+  "practical": {
+    "title": "Practical Information & Facilities Nearby",
+    "lead": "Category-based guidance for a comfortable visit to Plaza de Francia and the Casco Antiguo. As a non-profit educational website, we only describe the type of facility — without recommending any specific business.",
+    "neutralNote": "Note: the information below describes facility categories only and is not a commercial recommendation of any establishment.",
+    "items": [
+      {
+        "icon": "🚻",
+        "title": "Restrooms (WC)",
+        "body": "There is no public restroom directly on the plaza. Visitors commonly use the washrooms of nearby museums, restaurants and cafés, or hotel facilities in the historic quarter."
+      },
+      {
+        "icon": "🅿️",
+        "title": "Parking",
+        "body": "The plaza has no dedicated parking lot and the cobblestone streets of Casco Antiguo are narrow, with limited paid spaces. Taxi, rideshare or arriving on foot are the easiest options."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Restaurants & Cafés",
+        "body": "Around the plaza and in the old town you will find local Panamanian restaurants, seafood kitchens and cafés serving rice-based dishes, ceviche and fresh coffee — ideal for a break on your walk."
+      },
+      {
+        "icon": "🛏️",
+        "title": "Accommodation",
+        "body": "Boutique hotels, guesthouses and hostels are concentrated in Casco Antiguo and along the adjacent coastal avenues, within easy walking distance of the plaza. Book early during the high season."
+      },
+      {
+        "icon": "🛒",
+        "title": "Shops & Supermarkets",
+        "body": "The old town offers souvenir and artisan shops, while supermarkets and convenience stores are mostly located at the edges of Casco Antiguo and in the modern city — useful for water, snacks and sun protection."
+      },
+      {
+        "icon": "⛽",
+        "title": "Fuel & EV Charging",
+        "body": "There are no fuel stations inside the historic core; the nearest ones sit on the main avenues around the bay and on the road towards the airport. Public EV chargers are still scarce in the old town, with most found at modern hotels and shopping centres in the city centre."
+      },
+      {
+        "icon": "💊",
+        "title": "Pharmacy & Health",
+        "body": "Pharmacies can be found in and around the old town. For medical care, clinics and hospitals are located in central Panama City, a short taxi ride away."
+      },
+      {
+        "icon": "💳",
+        "title": "Payment & ATMs",
+        "body": "ATMs are limited inside the historic quarter. Hotels, restaurants and most shops accept credit cards; keep some cash for small vendors and street markets."
+      }
+    ]
+  },
+  "weather": {
+    "title": "Weather at Plaza de Francia",
+    "subtitle": "Current conditions and a 7-day forecast for the plaza and the Casco Antiguo of Panama City, with practical advice for exploring the open-air sights.",
+    "current": "Current conditions",
+    "forecast": "7-Day Forecast",
+    "feels": "Feels like",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "precip": "Precipitation",
+    "rainShort": "rain",
+    "highShort": "High",
+    "lowShort": "Low",
+    "probLabel": "Rain chance",
+    "uvShort": "UV index",
+    "unknown": "Conditions unavailable",
+    "noData": "The weather forecast is temporarily unavailable. Please check back later.",
+    "forecastNote": "Tropical Panama has distinct wet and dry seasons; brief afternoon showers can occur even in the dry season, so a light umbrella is a good companion when visiting the plaza.",
+    "advice": {
+      "title": "Plan your visit today",
+      "risk": "Weather risk alert",
+      "noRisk": "No official weather warnings right now. In the tropics, brief afternoon showers can still appear, so keep a light umbrella handy.",
+      "catDress": "What to wear",
+      "catPlan": "What to do",
+      "catBag": "What to pack",
+      "suggests": {
+        "heat_dress": "Hot and humid today - go for light, breathable clothing.",
+        "heat_plan": "Skip the midday hours; explore the plaza in the morning or late afternoon.",
+        "heat_bag": "A water bottle to stay hydrated and sun protection.",
+        "uv_plan": "Strong sun at midday; reapply sunscreen during long outdoor visits.",
+        "uv_bag": "Sunscreen, sunglasses and a hat.",
+        "pop_dress": "High chance of rain - carry an umbrella and wear non-slip shoes.",
+        "pop_plan": "Start with indoor stops (museums, churches) and save the promenade for dry breaks.",
+        "drizzle_dress": "Drizzle makes the paving slippery - wear non-slip shoes and take a compact umbrella.",
+        "drizzle_plan": "Outdoor viewpoints get wet; do indoor sights first, then enjoy the plaza between showers.",
+        "heavy_risk": "Heavy rain - keep away from the seawall and flooded spots; boat rides may be suspended.",
+        "heavy_plan": "Skip outdoor sightseeing; pick indoor museums, churches or cafés in the old town instead.",
+        "heavy_bag": "A raincoat or poncho; a long umbrella is awkward in coastal wind.",
+        "storm_risk": "Thunderstorm risk - do not linger on the open plaza, near the water or under trees; move indoors.",
+        "storm_plan": "Stay off the seaside promenade during lightning; water activities are likely suspended.",
+        "fog_risk": "Poor visibility - take care on wet paving and keep off the seawall.",
+        "fog_plan": "Views of the bay and skyline will be poor; explore indoor spaces instead.",
+        "wind5_dress": "Breezy along the waterfront - a hat can blow away; avoid loose long skirts.",
+        "wind5_plan": "Boat rides and some open-air activities along the bay may be adjusted.",
+        "wind7_risk": "Strong wind - keep clear of billboards, rocks and the seawall edge.",
+        "wind7_plan": "Most open-water activities will stop; switch to a walking tour of the old town.",
+        "clear_plan": "Great for the plaza and the promenade - the sunrise and sunset light is stunning.",
+        "cloudy_plan": "Soft light without harsh sun - ideal for a long stroll and photos around the old town.",
+        "range_dress": "A noticeable day-to-night temperature difference; a light layer helps as the sun sets.",
+        "cold_dress": "Unusually cool for Panama - wear warm layers.",
+        "cold_bag": "A warm jacket or scarf if you stay out late."
+      }
+    },
+    "conditions": {
+      "0": "Clear sky",
+      "1": "Mainly clear",
+      "2": "Partly cloudy",
+      "3": "Overcast",
+      "45": "Fog",
+      "48": "Dense fog",
+      "51": "Light drizzle",
+      "53": "Drizzle",
+      "55": "Dense drizzle",
+      "56": "Freezing drizzle",
+      "57": "Dense freezing drizzle",
+      "61": "Light rain",
+      "63": "Rain",
+      "65": "Heavy rain",
+      "66": "Freezing rain",
+      "67": "Heavy freezing rain",
+      "71": "Light snow",
+      "73": "Snow",
+      "75": "Heavy snow",
+      "77": "Snow grains",
+      "80": "Light showers",
+      "81": "Showers",
+      "82": "Violent showers",
+      "85": "Snow showers",
+      "86": "Heavy snow showers",
+      "95": "Thunderstorm",
+      "96": "Thunderstorm with hail",
+      "99": "Severe thunderstorm with hail"
+    }
   }
 }

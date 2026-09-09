@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Plaza de Francia | 法国广场 - 巴拿马城旅游胜地",
-    "description": "探索位于巴拿马城老城区（Casco Antiguo）的 Plaza de Francia（法国广场）。这是一个历史悠久的旅游胜地，拥有丰富的文化遗产和壮丽的景观。"
+    "title": "Plaza de Francia（法国广场）巴拿马城 - 游客指南与位置信息",
+    "description": "探索巴拿马城（Provincia de Panamá）的标志性景点 Plaza de Francia（法国广场）。查看位置地图、开放详情、周边 Las Bóvedas 地标、历史沿革与旅行建议。"
   },
   "header": {
     "home": "首页",
@@ -11,11 +11,12 @@
     "backToHome": "返回首页"
   },
   "hero": {
-    "title": "Plaza de Francia",
+    "title": "Plaza de Francia（巴拿马城）",
     "subtitle": "法国广场 · 巴拿马城老城区",
     "rating": "4.6",
-    "reviewCount": "8,736",
+    "reviewCount": "8,772",
     "hours": "旅游胜地",
+    "imageAlt": "Plaza de Francia（法国广场）- 巴拿马城主景",
     "openMaps": "查看位置",
     "badges": [
       "📍 UNESCO 世界遗产区域",
@@ -24,7 +25,7 @@
     ]
   },
   "intro": {
-    "title": "探索 Plaza de Francia",
+    "title": "关于 Plaza de Francia（法国广场）",
     "description": "位于巴拿马城老城区 (Casco Antiguo) 最南端的 Plaza de Francia，是一处将沉重历史与极致美景完美融合的地标。广场中心的方尖碑顶端矗立着一只高卢雄鸡，周围环绕着大理石半身像与纪念碑文，庄严地纪念着在 19 世纪末为开凿巴拿马运河而牺牲的数万名法国工程师与劳工，以及为攻克黄热病做出杰出贡献的科学家。\n\n如今，这里是老城区最受欢迎的休闲胜地。广场外围依附着古老的西班牙海堤防御工事（Las Bóvedas）。漫步于绿树成荫的海滨步道上，你不仅能欣赏当地原住民售卖的精美手工艺品，更隔着湛蓝的巴拿马湾，将阿马多尔长堤与巴拿马城极其震撼的现代化摩天大楼天际线尽收眼底。在这里，几个世纪的历史沧桑与现代都会的繁华仅有一海之隔。",
     "visitGuide": {
       "title": "游览建议",
@@ -143,6 +144,7 @@
   "gallery": {
     "title": "精彩照片",
     "subtitle": "Plaza de Francia 的魅力风光",
+    "altPrefix": "巴拿马城 Plaza de Francia（法国广场）",
     "captions": [
       "广场全景",
       "广场风光",
@@ -225,7 +227,7 @@
     ]
   },
   "mapSection": {
-    "title": "地图位置",
+    "title": "位置与如何前往 Plaza de Francia（巴拿马城）",
     "subtitle": "C. 2a Oeste 85-81, Panamá, Provincia de Panamá, 巴拿马",
     "openMaps": "在 Google Maps 查看位置"
   },
@@ -257,7 +259,8 @@
         "url": "https://micultura.gob.pa/rutas-del-casco-app/"
       }
     },
-    "disclaimer": "本网站是一个独立的第三方旅游资讯项目。我们与当地政府或其他官方机构没有任何关联。"
+    "disclaimer": "本网站是一个独立的第三方旅游资讯项目。我们与当地政府或其他官方机构没有任何关联。",
+    "imageCredit": "图片来源：本网站所展示的所有图片之产权及版权均归原摄影者所有，此处仅作信息展示用途。"
   },
   "privacy": {
     "title": "隐私政策",
@@ -358,7 +361,7 @@
     "text": "Plaza de Francia 是巴拿马城老城区（Casco Antiguo）的重要历史地标，纪念法国在巴拿马运河建设中的贡献，由巴拿马文化部（MiCultura）保护与管理。"
   },
   "historyTimeline": {
-    "title": "历史变迁时间线",
+    "title": "Plaza de Francia 的历史与意义",
     "items": [
       {
         "year": "1673年",
@@ -381,5 +384,295 @@
     ],
     "guideTitle": "游客导览建议",
     "guideContent": "游客在参观时，可以先从广场中心的法国纪念碑开始，了解法国在巴拿马运河建设中的贡献；随后漫步老城区，参观周边的殖民时期建筑和历史景点；如果您有充足的时间，可以前往巴拿马运河博物馆等景点。最后在老城区的餐厅享用美食，感受巴拿马的历史文化氛围。"
+  },
+  "seo": {
+    "nearbyTitle": "Plaza de Francia 周边地标",
+    "lead": "欢迎来到 <b>Plaza de Francia（法国广场）</b>，巴拿马城公认的核心地标。它坐落于 <b>Casco Antiguo</b> 老城区中心，地处 <b>巴拿马省（Provincia de Panamá）</b>、<b>巴拿马</b>，是游客探索老城区的第一枢纽。",
+    "nearby": "游览 <b>Plaza de Francia（法国广场）</b> 时，可以轻松串联老城区（Casco Antiguo）周边的历史地标与打卡点，包括 <b>Las Bóvedas</b> 和 <b>Catedral Metropolitana（巴拿马城大都会教堂）</b>。",
+    "hierarchy": [
+      "Plaza de Francia",
+      "Casco Antiguo",
+      "巴拿马城",
+      "Provincia de Panamá（巴拿马省）",
+      "巴拿马"
+    ]
+  },
+  "landmarksSection": {
+    "title": "Plaza de Francia 周边地标与景点",
+    "subtitle": "环绕 Plaza de Francia 的老城区（Casco Antiguo）遍布联合国教科文组织认可的殖民历史遗迹，以下亮点均可步行抵达。",
+    "mapsCta": "在 Google 地图查看周边区域",
+    "items": [
+      {
+        "name": "Las Bóvedas 海堤与拱廊步道",
+        "description": "紧邻广场的西班牙殖民海堤与拱顶回廊，是欣赏巴拿马湾日落的热门地点。"
+      },
+      {
+        "name": "Catedral Metropolitana（巴拿马城大都会教堂）",
+        "description": "巴拿马城的主教座堂，正对老城中心的主教座堂广场（Plaza de la Catedral）。"
+      },
+      {
+        "name": "Iglesia de San José（圣何塞教堂 · 黄金祭坛）",
+        "description": "收藏巴拿马著名的黄金祭坛，是 1671 年海盗洗劫巴拿马城时幸存下来的殖民教堂之一。"
+      },
+      {
+        "name": "Museo del Canal Interoceánico（巴拿马运河博物馆）",
+        "description": "距广场几步之遥，系统讲述巴拿马运河开凿的宏伟历史。"
+      },
+      {
+        "name": "Amador 长堤与城市天际线",
+        "description": "站在广场海堤即可眺望阿马多尔长堤、美洲大桥与巴拿马城的现代化天际线。"
+      }
+    ]
+  },
+  "faq": {
+    "title": "关于 Plaza de Francia 的常见问题",
+    "subtitle": "为您的巴拿马城 Plaza de Francia 之行提供快速解答。",
+    "items": [
+      {
+        "q": "Plaza de Francia 在哪里？",
+        "a": "Plaza de Francia 位于巴拿马城老城区（Casco Antiguo）最南端，属巴拿马省（Provincia de Panamá）。Google 地图地址为 C. 2a Oeste 85-81, Panamá, Provincia de Panamá, 巴拿马（Plus 代码 WFX9+W5）。"
+      },
+      {
+        "q": "参观 Plaza de Francia 需要门票吗？",
+        "a": "不需要。Plaza de Francia 是开放式公共广场，通常全年免费向公众开放。"
+      },
+      {
+        "q": "Plaza de Francia 的开放时间是？",
+        "a": "作为露天公共空间，平时几乎全天均可进入。但翻修工程或特殊活动期间可能限制通行——Google 地图当前显示为“暂停营业”——建议出行前查看 Google Maps 最新状态。"
+      },
+      {
+        "q": "为什么 Plaza de Francia 如此有名？",
+        "a": "Plaza de Francia 纪念 19 世纪 80 年代法国开凿巴拿马运河的尝试，致敬因热带疾病牺牲的成千上万名劳工、工程师与医生。其顶端立有高卢雄鸡的方尖碑，矗立在老城尽头 Las Bóvedas 海堤旁。"
+      },
+      {
+        "q": "Plaza de Francia 建于何时？",
+        "a": "广场与纪念碑于 20 世纪 20 年代初（1922 年）落成，建在 17-18 世纪西班牙殖民时期修建的 Las Bóvedas 海堤之上。"
+      },
+      {
+        "q": "周边有哪些景点可以与 Plaza de Francia 一起游览？",
+        "a": "步行即可串联 Las Bóvedas、Catedral Metropolitana（大都会教堂）、圣何塞教堂（黄金祭坛）、巴拿马运河博物馆，以及老城区的精品店、广场与咖啡馆。"
+      },
+      {
+        "q": "如何前往 Plaza de Francia？",
+        "a": "老城区街道狭窄、停车位极少，最推荐打车或网约车到 Casco Viejo 边缘后步行进入，也可乘巴拿马城地铁至附近站点。从托库门国际机场（PTY）驾车约 30 分钟。"
+      },
+      {
+        "q": "Plaza de Francia 属于联合国教科文组织世界遗产吗？",
+        "a": "是的。Casco Antiguo 属于“巴拿马老城与巴拿马考古遗址”（Archaeological Site of Panamá Viejo and Historic District of Panamá）世界遗产的一部分，Plaza de Francia 是其中人气最高的公共空间之一。"
+      }
+    ]
+  },
+  "sources": {
+    "title": "资料来源与官方参考链接",
+    "lead": "本网站是独立的非商业性游客指南。如需关于 Plaza de Francia、Casco Antiguo 及巴拿马文化遗产的官方权威信息，请参考以下政府与机构来源。",
+    "note": "根据巴拿马文化部（MiCultura）的历史遗产保护框架，Plaza de Francia 受到官方保护与管理。",
+    "links": [
+      {
+        "name": "Visit Panama - 巴拿马国家旅游局",
+        "type": "国家旅游局官网",
+        "url": "https://www.visitpanama.com/"
+      },
+      {
+        "name": "巴拿马文化部（MiCultura）- 文化遗产专栏",
+        "type": "政府官网 (.gob)",
+        "url": "https://micultura.gob.pa/category/patrimonio/"
+      },
+      {
+        "name": "巴拿马文化部 - Rutas del Casco 官方导览应用",
+        "type": "政府官网 (.gob)",
+        "url": "https://micultura.gob.pa/rutas-del-casco-app/"
+      },
+      {
+        "name": "巴拿马城市政府（MUPA）- 老城雕像与广场历史",
+        "type": "政府官网 (.gob)",
+        "url": "https://mupa.gob.pa/casco-antiguo-la-historia-que-cuentan-sus-estatuas-y-plazas/"
+      },
+      {
+        "name": "联合国教科文组织（UNESCO）- 巴拿马历史城区",
+        "type": "国际组织官网 (.org)",
+        "url": "https://whc.unesco.org/en/list/790/"
+      },
+      {
+        "name": "Plaza de Francia - Google Maps 官方地点",
+        "type": "地图位置页",
+        "url": "https://maps.app.goo.gl/ty2EReDUHkHxLERm9"
+      }
+    ]
+  },
+  "historyStory": {
+    "title": "历史故事与文化遗产背景",
+    "lead": "Plaza de Francia 远不止是一座漂亮的广场：它的城墙、拱廊与纪念碑，讲述着这座海防要塞、那段被搁置又被接续的运河梦想，以及一只至今仍守望海湾的青铜雄鸡的故事。",
+    "blocks": [
+      {
+        "title": "城墙与拱顶：浴火重生的城市",
+        "text": "广场脚下的海防城墙名叫 **Las Bóvedas（拱顶）**。**17 世纪末**，在 1671 年海盗亨利·摩根洗劫并焚毁巴拿马老城（Panamá Viejo）之后，西班牙殖民工程人员在这座半岛上筑起厚墙与砖砌拱廊，重建出今天的老城区 Casco Antiguo，城墙自此成为它的护盾。城墙下方的一排排拱顶空间曾被用作仓库，也曾充当地牢，为这里平添了几分神秘与怀旧气息。"
+      },
+      {
+        "title": "法国人的运河之梦与它的代价",
+        "text": "**1880 年**，由 **费迪南·德·雷赛布（Ferdinand de Lesseps）**——曾主持开凿苏伊士运河——率领的法国巴拿马运河公司，开始在巴拿马地峡开凿海平面运河。丛林以山体滑坡、暴雨以及最致命的 **黄热病和疟疾** 反击。历史学家估计，在 1889 年公司破产之前，约 **两万名工人**（许多人来自法国与加勒比各岛屿）不幸罹难。正是这些疫情催生的医学突破——例如 **卡洛斯·芬莱（Carlos Finlay）** 提出蚊子传播黄热病的理论——为后来美国人的成功工程扫清了道路，运河最终于 **1914 年 8 月 15 日** 通航。Plaza de Francia 正是为铭记这段跌宕历史而建。"
+      },
+      {
+        "title": "守望海湾的雄鸡",
+        "text": "广场中央矗立着顶端立有 **青铜高卢雄鸡** 的方尖碑——雄鸡是法国的民族象征。纪念碑于 **1922 年** 由旅居巴拿马的法国社区揭幕，四周的大理石半身像与青铜铭牌，致敬参与法国运河工程的工程师、医生与工人们。站在广场平台眺望，可以看到阿马多尔长堤与美洲大桥在日落中延伸——那正是当年开凿运河的人们曾经凝望的同一片海平线。今天，这里既是老城区人气最高的公共空间，也是纪念与致敬法国先驱的静穆之所，官方与民间纪念活动仍时常在此举行。"
+      }
+    ],
+    "keyDatesTitle": "重要时间轴速览",
+    "keyDates": [
+      {
+        "year": "1673",
+        "label": "海防工事",
+        "text": "西班牙殖民者自 Panamá Viejo 迁城后，在此修筑了后来被称为 Las Bóvedas 的防御海堤。"
+      },
+      {
+        "year": "1880–1889",
+        "label": "法国人的尝试",
+        "text": "德·雷赛布的海平面运河工程；约两万名工人因黄热病、疟疾等疾病丧生。"
+      },
+      {
+        "year": "1904–1914",
+        "label": "美国人续建运河",
+        "text": "美国接手工程继续建设，巴拿马运河于 1914 年 8 月 15 日正式通航。"
+      },
+      {
+        "year": "1922",
+        "label": "纪念碑落成",
+        "text": "旅居巴拿马的法国社区揭幕顶端立有高卢雄鸡的方尖碑，成为广场的标志。"
+      },
+      {
+        "year": "1997",
+        "label": "列入世界遗产",
+        "text": "联合国教科文组织将巴拿马历史城区（Casco Antiguo）列入《世界遗产名录》，广场与 Las Bóvedas 均在其保护范围内。"
+      }
+    ]
+  },
+  "practical": {
+    "title": "实用信息与周边设施",
+    "lead": "围绕 Plaza de Francia 与老城区（Casco Antiguo）的分类实用建议。作为非营利科普网站，我们只说明设施类型本身，不推荐任何具体商户。",
+    "neutralNote": "说明：以下信息仅为设施类型的中立介绍，不构成对任何商家的商业推荐。",
+    "items": [
+      {
+        "icon": "🚻",
+        "title": "洗手间（WC）",
+        "body": "广场本身没有公共洗手间。游客通常使用附近博物馆、餐厅、咖啡馆的卫生间，或老城区内酒店的公共设施。"
+      },
+      {
+        "icon": "🅿️",
+        "title": "停车",
+        "body": "广场没有专用停车场；老城区（Casco Antiguo）街道狭窄、收费车位有限。最方便的方式是打车、网约车或步行前往。"
+      },
+      {
+        "icon": "🍽️",
+        "title": "餐饮",
+        "body": "广场周边和老城区内可以找到当地巴拿马风味餐厅、海鲜馆与咖啡馆，提供米饭类菜肴、酸橘汁腌鱼（ceviche）与现磨咖啡，适合在游览途中歇脚。"
+      },
+      {
+        "icon": "🛏️",
+        "title": "住宿",
+        "body": "精品酒店、民宿与青年旅舍主要集中在 Casco Antiguo 及相邻的海滨大道沿线，步行即可到达广场；旺季出行建议提前预订。"
+      },
+      {
+        "icon": "🛒",
+        "title": "购物与超市",
+        "body": "老城区内有纪念品与手工艺品商店；超市和便利店主要分布在 Casco Antiguo 边缘及新城区，适合补给饮水、零食与防晒用品。"
+      },
+      {
+        "icon": "⛽",
+        "title": "加油与充电",
+        "body": "历史街区内没有加油站，最近的加油站在海湾沿岸主干道及通往机场的道路上。公共电动汽车充电桩在老城内仍较少，多数集中在市中心的现代化酒店与购物中心。"
+      },
+      {
+        "icon": "💊",
+        "title": "药店与医疗",
+        "body": "老城区及周边可以找到药店；如需就医，诊所与医院多位于巴拿马城中心，打车前往较为方便。"
+      },
+      {
+        "icon": "💳",
+        "title": "支付与取款",
+        "body": "历史街区内的 ATM 取款机较少。酒店、餐厅和大部分商店支持刷卡支付，建议携带少量现金以备小商贩与市集使用。"
+      }
+    ]
+  },
+  "weather": {
+    "title": "Plaza de Francia 天气",
+    "subtitle": "广场及巴拿马城老城区（Casco Antiguo）当前天气与未来 7 日预报，并针对广场、海滨长廊等户外游览场景给出可执行的出行建议。",
+    "current": "当前天气",
+    "forecast": "未来 7 日预报",
+    "feels": "体感温度",
+    "humidity": "湿度",
+    "wind": "风速",
+    "precip": "降水量",
+    "rainShort": "降雨",
+    "highShort": "最高",
+    "lowShort": "最低",
+    "probLabel": "降水概率",
+    "uvShort": "紫外线",
+    "unknown": "暂无天气描述",
+    "noData": "天气预报暂时不可用，请稍后再查看。",
+    "forecastNote": "热带巴拿马旱季与雨季分明；即使在旱季，午后也常出现短时阵雨，参观广场时备一把轻便雨伞更稳妥。",
+    "advice": {
+      "title": "今日出行建议",
+      "risk": "天气风险提醒",
+      "noRisk": "暂无气象预警。热带地区午后仍可能出现短时阵雨，出门带上轻便伞更稳妥。",
+      "catDress": "出行穿搭",
+      "catPlan": "游玩安排",
+      "catBag": "随身物品",
+      "suggests": {
+        "heat_dress": "高温高湿，建议穿轻薄透气的浅色衣物。",
+        "heat_plan": "避开正午高温时段，把户外行程安排在上午或傍晚。",
+        "heat_bag": "备足饮用水，做好防暑。",
+        "uv_plan": "正午紫外线较强，长时间在户外记得补涂防晒。",
+        "uv_bag": "防晒霜、太阳镜、遮阳帽。",
+        "pop_dress": "大概率会下雨，记得带伞，穿防滑鞋。",
+        "pop_plan": "先安排室内行程（博物馆、教堂），海边长廊等雨歇时段再去。",
+        "drizzle_dress": "有小雨，石板路面湿滑，建议穿防滑鞋、带折叠伞。",
+        "drizzle_plan": "露天观景处较湿，可先逛室内场馆，雨歇后再逛广场。",
+        "heavy_risk": "雨势较大，请远离海边防波堤与积水低洼处；游船等水上项目可能停运。",
+        "heavy_plan": "不建议户外游览，优先选择老城内的博物馆、教堂或咖啡馆。",
+        "heavy_bag": "雨衣或雨披（海边风大，长柄伞不方便）。",
+        "storm_risk": "有雷电风险，不要在空旷广场、海边或树下逗留，尽快回到室内。",
+        "storm_plan": "雷雨期间远离海滨长廊，水上项目大概率暂停。",
+        "fog_risk": "能见度较低，注意湿滑路面，远离防波堤边缘。",
+        "fog_plan": "雾天眺望海景与城市天际线效果较差，建议改逛室内。",
+        "wind5_dress": "海风偏大，帽子容易被吹走，不建议穿宽松长裙。",
+        "wind5_plan": "海边游船及部分露天项目可能临时调整，留意现场通知。",
+        "wind7_risk": "大风天气，远离广告牌、海边礁石与防波堤边缘。",
+        "wind7_plan": "海上项目大多停运，建议改为老城步行游览。",
+        "clear_plan": "天气晴好，适合游览广场和海滨长廊，清晨看日出、傍晚看日落都很出片。",
+        "cloudy_plan": "云层挡住了烈日，光线柔和，适合在老城长时间步行和拍照。",
+        "range_dress": "昼夜温差较大，建议备一件薄外套方便增减。",
+        "cold_dress": "巴拿马少见低温，请注意保暖、多穿几层。",
+        "cold_bag": "若在外待到较晚，请带一件外套或围巾。"
+      }
+    },
+    "conditions": {
+      "0": "晴",
+      "1": "大致晴朗",
+      "2": "局部多云",
+      "3": "阴",
+      "45": "雾",
+      "48": "浓雾",
+      "51": "小毛毛雨",
+      "53": "毛毛雨",
+      "55": "浓毛毛雨",
+      "56": "冻毛毛雨",
+      "57": "浓冻毛毛雨",
+      "61": "小雨",
+      "63": "中雨",
+      "65": "大雨",
+      "66": "冻雨",
+      "67": "强冻雨",
+      "71": "小雪",
+      "73": "雪",
+      "75": "大雪",
+      "77": "雪粒",
+      "80": "小阵雨",
+      "81": "阵雨",
+      "82": "强阵雨",
+      "85": "阵雪",
+      "86": "强阵雪",
+      "95": "雷阵雨",
+      "96": "雷阵雨伴冰雹",
+      "99": "强雷阵雨伴大冰雹"
+    }
   }
 }

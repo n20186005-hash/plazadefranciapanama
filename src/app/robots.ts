@@ -1,16 +1,16 @@
 import { MetadataRoute } from 'next';
+import { BASE_URL, DOMAIN } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
 export default function robots(): MetadataRoute.Robots {
-  const domain = process.env.CURRENT_SITE_DOMAIN || 'www.plazadefranciapanama.com';
-  const baseUrl = `https://${domain}`;
-
   return {
     rules: {
       userAgent: '*',
       allow: '/',
+      disallow: [],
     },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${BASE_URL}/sitemap.xml`,
+    host: DOMAIN,
   };
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Plaza de Francia | Plaza Francesa - Ciudad de Panamá",
-    "description": "Explora la Plaza de Francia en el Casco Antiguo de Ciudad de Panamá. Una atracción turística histórica con rica herencia cultural y vistas magníficas."
+    "title": "Plaza de Francia (Panamá) - Guía de Visita y Ubicación",
+    "description": "Descubre la Plaza de Francia, el emblemático hito conocido como la Plaza Francesa de Ciudad de Panamá, Provincia de Panamá. Consulta el mapa de ubicación, los horarios, Las Bóvedas cercanas, la historia y consejos de viaje."
   },
   "header": {
     "home": "Inicio",
@@ -11,11 +11,12 @@
     "backToHome": "Volver al Inicio"
   },
   "hero": {
-    "title": "Plaza de Francia",
+    "title": "Plaza de Francia (Panamá)",
     "subtitle": "Plaza Francesa · Casco Antiguo, Ciudad de Panamá",
     "rating": "4.6",
-    "reviewCount": "8,736",
+    "reviewCount": "8,772",
     "hours": "Atracción Turística",
+    "imageAlt": "Plaza de Francia - Vista principal en Ciudad de Panamá, Panamá",
     "openMaps": "Ver Ubicación",
     "badges": [
       "📍 Área Patrimonio de la UNESCO",
@@ -24,7 +25,7 @@
     ]
   },
   "intro": {
-    "title": "Explora la Plaza de Francia",
+    "title": "Acerca de la Plaza de Francia",
     "description": "Ubicada en el extremo sur del Casco Antiguo en la Ciudad de Panamá, la Plaza de Francia es un hito que combina perfectamente una historia profunda con una belleza extrema. El obelisco en el centro de la plaza está coronado con un gallo galo, rodeado de bustos de mármol e inscripciones monumentales, conmemorando solemnemente a las decenas de miles de ingenieros y trabajadores franceses que sacrificaron sus vidas para construir el Canal de Panamá a fines del siglo XIX, así como a los científicos que hicieron contribuciones sobresalientes para conquistar la fiebre amarilla.\n\nHoy en día, este es el destino de ocio más popular del casco antiguo. El borde exterior de la plaza está unido a las antiguas fortificaciones del malecón español (Las Bóvedas). Paseando por el paseo marítimo bordeado de árboles, no solo puede admirar las exquisitas artesanías vendidas por los indígenas locales, sino también contemplar la Calzada de Amador y el increíblemente impresionante horizonte de rascacielos modernos de la Ciudad de Panamá a través de la azul Bahía de Panamá. Aquí, siglos de vicisitudes históricas y la prosperidad de una metrópolis moderna están separados por solo una franja de agua.",
     "visitGuide": {
       "title": "Consejos de Visita",
@@ -143,6 +144,7 @@
   "gallery": {
     "title": "Fotos Impresionantes",
     "subtitle": "El Encanto de Plaza de Francia",
+    "altPrefix": "Plaza de Francia (Ciudad de Panamá)",
     "captions": [
       "Vista panorámica de la plaza",
       "Paisaje de la plaza",
@@ -225,7 +227,7 @@
     ]
   },
   "mapSection": {
-    "title": "Ubicación y Mapa",
+    "title": "Ubicación y Cómo Visitar la Plaza de Francia en Panamá",
     "subtitle": "C. 2a Oeste 85-81, Panamá, Provincia de Panamá, Panamá",
     "openMaps": "Ver en Google Maps"
   },
@@ -257,7 +259,8 @@
         "url": "https://micultura.gob.pa/rutas-del-casco-app/"
       }
     },
-    "disclaimer": "Este sitio web es un proyecto independiente de información turística de terceros. No tenemos afiliación con el gobierno local u otras instituciones oficiales."
+    "disclaimer": "Este sitio web es un proyecto independiente de información turística de terceros. No tenemos afiliación con el gobierno local u otras instituciones oficiales.",
+    "imageCredit": "Créditos de las imágenes: todas las fotografías que se muestran en este sitio web son propiedad y derecho de autor de sus respectivos fotógrafos y se utilizan únicamente con fines informativos."
   },
   "privacy": {
     "title": "Política de Privacidad",
@@ -358,7 +361,7 @@
     "text": "Plaza de Francia es una atracción urbana famosa en la provincia de Casco Antiguo, con hermosos paisajes y un rico valor cultural urbano. Es un lugar ideal para que los residentes locales y turistas se relajen y disfruten."
   },
   "historyTimeline": {
-    "title": "Cronología Histórica",
+    "title": "Historia y Significado de la Plaza de Francia",
     "items": [
       {
         "year": "1673",
@@ -381,5 +384,295 @@
     ],
     "guideTitle": "Consejo de Guía para Visitantes",
     "guideContent": "Al visitar, puede comenzar ingresando por la entrada principal y admirando los espacios de ocio sombreados por árboles verdes; luego visite edificios históricos cercanos como la Catedral Metropolitana / Iglesia San José; si tiene suficiente tiempo, puede caminar a museos históricos y atracciones culturales cercanas. Finalmente, disfrute de la comida en cafeterías o restaurantes cercanos y sienta el relajado ritmo de vida de Casco Antiguo."
+  },
+  "seo": {
+    "nearbyTitle": "Lugares de Interés Alrededor de la Plaza de Francia",
+    "lead": "Bienvenido a la <b>Plaza de Francia</b>, ampliamente reconocida como la emblemática <b>Plaza Francesa</b> de <b>Ciudad de Panamá</b>, en la <b>Provincia de Panamá</b>, <b>Panamá</b>. Ubicada en el corazón del <b>Casco Antiguo</b>, este destino es el punto de partida principal para los viajeros que recorren el casco histórico.",
+    "nearby": "Al visitar la <b>Plaza de Francia</b>, los viajeros pueden explorar fácilmente los monumentos históricos y puntos de interés cercanos del Casco Antiguo, entre ellos <b>Las Bóvedas</b> y la <b>Catedral Metropolitana</b>.",
+    "hierarchy": [
+      "Plaza de Francia",
+      "Casco Antiguo",
+      "Ciudad de Panamá",
+      "Provincia de Panamá",
+      "Panamá"
+    ]
+  },
+  "landmarksSection": {
+    "title": "Lugares de Interés Alrededor de la Plaza de Francia",
+    "subtitle": "El Casco Antiguo que rodea la Plaza de Francia está repleto de historia colonial reconocida por la UNESCO. Todos estos lugares destacados se pueden recorrer a pie.",
+    "mapsCta": "Ver la zona en Google Maps",
+    "items": [
+      {
+        "name": "Las Bóvedas y el Paseo del Malecón",
+        "description": "Las murallas coloniales españolas y las galerías abovedadas que lindan directamente con la Plaza de Francia, un lugar ideal para contemplar la puesta de sol sobre la Bahía de Panamá."
+      },
+      {
+        "name": "Catedral Metropolitana",
+        "description": "La catedral principal de Ciudad de Panamá, frente a la Plaza de la Catedral, en el corazón del Casco Antiguo."
+      },
+      {
+        "name": "Iglesia de San José (Altar de Oro)",
+        "description": "Alberga el famoso Altar de Oro de Panamá y es una de las iglesias coloniales que sobrevivió al saqueo pirata de Panamá Viejo en 1671."
+      },
+      {
+        "name": "Museo del Canal Interoceánico",
+        "description": "A pocos pasos de la plaza, este museo relata la historia épica de la construcción del Canal de Panamá."
+      },
+      {
+        "name": "Calzada de Amador y vista del horizonte",
+        "description": "Desde el malecón de la plaza se contemplan la Calzada de Amador, el Puente de las Américas y el moderno horizonte de Ciudad de Panamá."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes Sobre la Plaza de Francia",
+    "subtitle": "Todo lo que debes saber antes de visitar la Plaza de Francia en Ciudad de Panamá.",
+    "items": [
+      {
+        "q": "¿Dónde se encuentra la Plaza de Francia?",
+        "a": "La Plaza de Francia se encuentra en el extremo sur del Casco Antiguo de Ciudad de Panamá, en la Provincia de Panamá. La dirección en Google Maps es C. 2a Oeste 85-81, Panamá, Provincia de Panamá (Código Plus WFX9+W5)."
+      },
+      {
+        "q": "¿Es gratuita la visita a la Plaza de Francia?",
+        "a": "Sí. Es una plaza pública al aire libre y, por lo general, la entrada es gratuita durante todo el año, sin necesidad de comprar boleto."
+      },
+      {
+        "q": "¿Cuáles son los horarios de la Plaza de Francia?",
+        "a": "Como espacio público al aire libre suele estar accesible a cualquier hora. El acceso puede cambiar por obras de restauración o eventos especiales; Google Maps la muestra actualmente como \"cerrada temporalmente\", por lo que conviene consultar el estado más reciente antes de visitarla."
+      },
+      {
+        "q": "¿Por qué es famosa la Plaza de Francia?",
+        "a": "Conmemora el intento francés de construir el Canal de Panamá en la década de 1880 y rinde homenaje a los miles de trabajadores, ingenieros y médicos que fallecieron por enfermedades tropicales. Su obelisco, coronado con un gallo galo, se alza junto al malecón de Las Bóvedas, en el extremo del casco histórico."
+      },
+      {
+        "q": "¿Cuándo se construyó la Plaza de Francia?",
+        "a": "La plaza y su monumento se inauguraron a comienzos de la década de 1920 (1922), construidas sobre el malecón colonial español de Las Bóvedas, que data de los siglos XVII y XVIII."
+      },
+      {
+        "q": "¿Qué lugares cercanos puedo combinar con la visita?",
+        "a": "A pocos minutos a pie se pueden combinar la Plaza de Francia con Las Bóvedas, la Catedral Metropolitana, la Iglesia de San José (Altar de Oro), el Museo del Canal Interoceánico y las plazas, tiendas y cafés del Casco Antiguo."
+      },
+      {
+        "q": "¿Cómo llego a la Plaza de Francia?",
+        "a": "Las calles del Casco Antiguo son estrechas y tienen muy poco estacionamiento. Lo mejor es tomar un taxi o un servicio de transporte compartido hasta el borde del casco histórico y entrar caminando, o usar el Metro de Panamá hasta una estación cercana. Desde el Aeropuerto Internacional de Tocumen (PTY) son unos 30 minutos en coche."
+      },
+      {
+        "q": "¿Es la Plaza de Francia parte del Patrimonio Mundial de la UNESCO?",
+        "a": "Sí. El Casco Antiguo forma parte del sitio Patrimonio Mundial Sitio Arqueológico de Panamá Viejo y Distrito Histórico de Panamá, y la Plaza de Francia es uno de sus espacios públicos más visitados."
+      }
+    ]
+  },
+  "sources": {
+    "title": "Fuentes y Referencias Oficiales",
+    "lead": "Este sitio web es una guía de visita independiente y sin fines comerciales. Para información oficial sobre la Plaza de Francia, el Casco Antiguo y el patrimonio cultural de Panamá, consulte las fuentes gubernamentales e institucionales que se indican a continuación.",
+    "note": "La Plaza de Francia forma parte del marco de patrimonio histórico protegido por el Ministerio de Cultura de Panamá (MiCultura).",
+    "links": [
+      {
+        "name": "Visit Panama - Autoridad de Turismo de Panamá",
+        "type": "Autoridad nacional de turismo",
+        "url": "https://www.visitpanama.com/"
+      },
+      {
+        "name": "Ministerio de Cultura de Panamá - Patrimonio Cultural",
+        "type": "Gobierno (.gob)",
+        "url": "https://micultura.gob.pa/category/patrimonio/"
+      },
+      {
+        "name": "Ministerio de Cultura - Guía Oficial Rutas del Casco",
+        "type": "Gobierno (.gob)",
+        "url": "https://micultura.gob.pa/rutas-del-casco-app/"
+      },
+      {
+        "name": "Gobierno Municipal de Ciudad de Panamá (MUPA)",
+        "type": "Gobierno (.gob)",
+        "url": "https://mupa.gob.pa/casco-antiguo-la-historia-que-cuentan-sus-estatuas-y-plazas/"
+      },
+      {
+        "name": "UNESCO - Distrito Histórico de Panamá",
+        "type": "Organización internacional (.org)",
+        "url": "https://whc.unesco.org/en/list/790/"
+      },
+      {
+        "name": "Plaza de Francia en Google Maps",
+        "type": "Ficha de ubicación",
+        "url": "https://maps.app.goo.gl/ty2EReDUHkHxLERm9"
+      }
+    ]
+  },
+  "historyStory": {
+    "title": "Historias y legado de la Plaza de Francia",
+    "lead": "Más que una simple plaza: la Plaza de Francia narra la historia de una ciudad amurallada, de un canal soñado y de un gallo de bronce que sigue vigilando la bahía.",
+    "blocks": [
+      {
+        "title": "Murallas, bóvedas y una ciudad renacida",
+        "text": "**Las Bóvedas** — las bóvedas — es el nombre del malecón fortificado bajo la plaza. Sus gruesos muros y arcos de ladrillo fueron levantados por los ingenieros coloniales españoles a **finales del siglo XVII**, después de que el pirata Henry Morgan saqueara e incendiara Panamá Viejo en 1671. La ciudad se reconstruyó en esta península, el actual Casco Antiguo, y la muralla se convirtió en su escudo. Debajo del paseo, las salas abovedadas sirvieron durante siglos como almacenes y, a veces, como mazmorras, lo que otorga al lugar un aire misterioso y romántico."
+      },
+      {
+        "title": "El sueño francés del canal y su precio",
+        "text": "En **1880**, la Compagnie Universelle du Canal Interocéanique, dirigida por **Ferdinand de Lesseps** — el hombre que había abierto el canal de Suez — comenzó a excavar un canal a nivel del mar a través del istmo. La selva contraatacó con derrumbes, lluvias torrenciales y, sobre todo, **fiebre amarilla y malaria**. Los historiadores calculan que unos **20.000 trabajadores**, muchos de Francia y de las islas del Caribe, perdieron la vida antes de que la empresa quebrara en 1889. Los descubrimientos médicos nacidos de esas epidemias, entre ellos la teoría de **Carlos Finlay** sobre el mosquito como transmisor de la fiebre amarilla, hicieron posible el proyecto estadounidense; el canal se abrió al fin al tráfico el **15 de agosto de 1914**. La Plaza de Francia nació como un acto de memoria de toda esa epopeya."
+      },
+      {
+        "title": "Un gallo que vigila la bahía",
+        "text": "En el centro de la plaza se alza un **obelisco coronado con un gallo galo de bronce**, el símbolo nacional de Francia, inaugurado en **1922** por la comunidad francesa de Panamá. Busto de mármol y placas de bronce alrededor honran a los ingenieros, médicos y obreros de la obra francesa. Desde esta terraza se ve ponerse el sol tras la Calzada de Amador y el Puente de las Américas, el mismo horizonte que contemplaron los excavadores del canal. Hoy la plaza es a la vez un punto de encuentro popular y un lugar de memoria donde ceremonias oficiales y comunitarias siguen rindiendo homenaje a los pioneros franceses."
+      }
+    ],
+    "keyDatesTitle": "Fechas clave de un vistazo",
+    "keyDates": [
+      {
+        "year": "1673",
+        "label": "Fortificación",
+        "text": "Los colonos españoles levantan el malecón defensivo conocido como Las Bóvedas tras el traslado desde Panamá Viejo."
+      },
+      {
+        "year": "1880–1889",
+        "label": "Intento francés",
+        "text": "El proyecto de canal a nivel del mar de De Lesseps; unos 20.000 trabajadores mueren, sobre todo por fiebre amarilla y malaria."
+      },
+      {
+        "year": "1904–1914",
+        "label": "Canal estadounidense",
+        "text": "Estados Unidos retoma las obras; el Canal de Panamá se abre al tráfico marítimo el 15 de agosto de 1914."
+      },
+      {
+        "year": "1922",
+        "label": "Monumento",
+        "text": "La comunidad francesa de Panamá inaugura el obelisco rematado por el gallo galo que da identidad a la plaza."
+      },
+      {
+        "year": "1997",
+        "label": "Patrimonio Mundial",
+        "text": "La UNESCO inscribe el Distrito Histórico de Panamá (Casco Antiguo), que incluye la plaza y Las Bóvedas."
+      }
+    ]
+  },
+  "practical": {
+    "title": "Información práctica y servicios cercanos",
+    "lead": "Orientación por categorías para una visita cómoda a la Plaza de Francia y al Casco Antiguo. Al ser un sitio educativo sin fines de lucro, solo describimos el tipo de servicio, sin recomendar ningún comercio concreto.",
+    "neutralNote": "Nota: la información siguiente describe únicamente categorías de servicios y no constituye una recomendación comercial de ningún establecimiento.",
+    "items": [
+      {
+        "icon": "🚻",
+        "title": "Servicios sanitarios (WC)",
+        "body": "No hay un baño público en la propia plaza. Los visitantes suelen usar los sanitarios de museos, restaurantes y cafés cercanos, o las instalaciones de los hoteles del casco histórico."
+      },
+      {
+        "icon": "🅿️",
+        "title": "Estacionamiento",
+        "body": "La plaza no tiene estacionamiento propio y las calles empedradas del Casco Antiguo son estrechas, con poco espacio de pago. Lo más cómodo es llegar en taxi, en transporte compartido o a pie."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Restaurantes y cafés",
+        "body": "Alrededor de la plaza y en el casco histórico hay restaurantes de comida panameña, marisquerías y cafeterías con platos de arroz, ceviche y café recién hecho, ideales para una pausa en el recorrido."
+      },
+      {
+        "icon": "🛏️",
+        "title": "Alojamiento",
+        "body": "Hoteles boutique, hostales y casas de huéspedes se concentran en el Casco Antiguo y en las avenidas costeras cercanas, a poca distancia a pie de la plaza. Conviene reservar con tiempo en temporada alta."
+      },
+      {
+        "icon": "🛒",
+        "title": "Tiendas y supermercados",
+        "body": "El casco histórico ofrece tiendas de artesanía y recuerdos; los supermercados y tiendas de conveniencia están sobre todo en los bordes del Casco Antiguo y en la ciudad moderna, útiles para agua, tentempiés y protección solar."
+      },
+      {
+        "icon": "⛽",
+        "title": "Combustible y carga eléctrica",
+        "body": "No hay estaciones de servicio dentro del casco histórico; las más cercanas están en las avenidas principales junto a la bahía y en la vía hacia el aeropuerto. Los cargadores públicos para vehículos eléctricos aún son escasos en el casco antiguo; la mayoría se encuentra en hoteles y centros comerciales modernos del centro de la ciudad."
+      },
+      {
+        "icon": "💊",
+        "title": "Farmacia y salud",
+        "body": "Hay farmacias en el casco antiguo y sus alrededores. Para atención médica, las clínicas y hospitales se encuentran en el centro de Ciudad de Panamá, a un corto trayecto en taxi."
+      },
+      {
+        "icon": "💳",
+        "title": "Pagos y cajeros",
+        "body": "Los cajeros automáticos son escasos dentro del casco histórico. Hoteles, restaurantes y la mayoría de las tiendas aceptan tarjetas de crédito; conviene llevar algo de efectivo para pequeños comercios y mercados."
+      }
+    ]
+  },
+  "weather": {
+    "title": "El tiempo en la Plaza de Francia",
+    "subtitle": "Condiciones actuales y pronóstico de 7 días para la plaza y el Casco Antiguo de Ciudad de Panamá, con consejos prácticos para la visita al aire libre.",
+    "current": "Condiciones actuales",
+    "forecast": "Pronóstico de 7 días",
+    "feels": "Sensación térmica",
+    "humidity": "Humedad",
+    "wind": "Viento",
+    "precip": "Precipitación",
+    "rainShort": "lluvia",
+    "highShort": "Máx",
+    "lowShort": "Mín",
+    "probLabel": "Prob. de lluvia",
+    "uvShort": "Radiación UV",
+    "unknown": "Condiciones no disponibles",
+    "noData": "El pronóstico del tiempo no está disponible por el momento. Vuelva a intentarlo más tarde.",
+    "forecastNote": "El Panamá tropical tiene estaciones seca y lluviosa muy marcadas; incluso en la estación seca pueden caer aguaceros breves por la tarde, así que un paraguas ligero es una buena compañía para visitar la plaza.",
+    "advice": {
+      "title": "Consejos para hoy",
+      "risk": "Alerta de riesgo",
+      "noRisk": "Sin alertas meteorológicas. Aun en el trópico pueden caer aguaceros breves por la tarde; lleva un paraguas a mano.",
+      "catDress": "Cómo vestir",
+      "catPlan": "Qué hacer",
+      "catBag": "Qué llevar",
+      "suggests": {
+        "heat_dress": "Calor y humedad: elige ropa ligera y transpirable.",
+        "heat_plan": "Evita las horas del mediodía; recorre la plaza por la mañana o al atardecer.",
+        "heat_bag": "Agua para hidratarte y protección solar.",
+        "uv_plan": "El sol es fuerte al mediodía; reaplica bloqueador si estarás mucho tiempo al aire libre.",
+        "uv_bag": "Bloqueador solar, gafas de sol y sombrero.",
+        "pop_dress": "Alta probabilidad de lluvia: lleva paraguas y calzado antideslizante.",
+        "pop_plan": "Empieza por los sitios techados (museos, iglesias) y deja el paseo marítimo para cuando escampe.",
+        "drizzle_dress": "La llovizna deja el piso resbaladizo: usa calzado antideslizante y un paraguas plegable.",
+        "drizzle_plan": "Las vistas al aire libre se mojan; visita primero los sitios techados y luego la plaza.",
+        "heavy_risk": "Lluvia intensa: aléjate del malecón y de las zonas inundadas; los paseos en lancha pueden suspenderse.",
+        "heavy_plan": "Evita los recorridos al aire libre; elige museos, iglesias o cafés del casco antiguo.",
+        "heavy_bag": "Impermeable o poncho; un paraguas largo es incómodo con el viento costero.",
+        "storm_risk": "Riesgo de tormenta eléctrica: no permanezcas en la plaza abierta, cerca del agua o bajo los árboles; busca refugio techado.",
+        "storm_plan": "Evita el malecón durante las tormentas; las actividades acuáticas suelen suspenderse.",
+        "fog_risk": "Poca visibilidad: ten cuidado con el piso mojado y no te acerques al borde del malecón.",
+        "fog_plan": "La vista de la bahía y del perfil urbano será pobre; mejor visita sitios techados.",
+        "wind5_dress": "Brisa fuerte en el malecón: el sombrero puede volarse; evita faldas largas holgadas.",
+        "wind5_plan": "Los paseos en lancha y algunas actividades al aire libre pueden cambiar de horario.",
+        "wind7_risk": "Viento fuerte: mantente lejos de carteles, rocas y del borde del malecón.",
+        "wind7_plan": "Casi todas las actividades de mar se cancelan; opta por caminar por el casco antiguo.",
+        "clear_plan": "Perfecto para la plaza y el malecón: la luz del amanecer y el atardecer es espectacular.",
+        "cloudy_plan": "Luz suave sin sol fuerte: ideal para pasear y fotografiar el casco antiguo.",
+        "range_dress": "Notable diferencia entre el día y la noche; una chaqueta ligera ayuda al anochecer.",
+        "cold_dress": "Frío poco habitual en Panamá: abrígate en capas.",
+        "cold_bag": "Lleva una chaqueta o bufanda si sales de noche."
+      }
+    },
+    "conditions": {
+      "0": "Despejado",
+      "1": "Mayormente despejado",
+      "2": "Parcialmente nublado",
+      "3": "Nublado",
+      "45": "Niebla",
+      "48": "Niebla densa",
+      "51": "Llovizna ligera",
+      "53": "Llovizna",
+      "55": "Llovizna densa",
+      "56": "Llovizna helada",
+      "57": "Llovizna helada densa",
+      "61": "Lluvia ligera",
+      "63": "Lluvia",
+      "65": "Lluvia fuerte",
+      "66": "Lluvia helada",
+      "67": "Lluvia helada fuerte",
+      "71": "Nieve ligera",
+      "73": "Nieve",
+      "75": "Nieve fuerte",
+      "77": "Granos de nieve",
+      "80": "Chubascos ligeros",
+      "81": "Chubascos",
+      "82": "Chubascos violentos",
+      "85": "Chubascos de nieve",
+      "86": "Chubascos fuertes de nieve",
+      "95": "Tormenta eléctrica",
+      "96": "Tormenta eléctrica con granizo",
+      "99": "Tormenta eléctrica fuerte con granizo"
+    }
   }
 }
