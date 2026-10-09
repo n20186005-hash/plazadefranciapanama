@@ -10,6 +10,32 @@ export const routing = defineRouting({
     '/privacy-policy': '/privacy-policy',
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',
+    // Topic (long-tail) pages — internal key maps to a per-locale slug.
+    '/restauracion-plaza-de-francia': {
+      es: '/restauracion-plaza-de-francia',
+      en: '/plaza-de-francia-restoration',
+      zh: '/plaza-de-francia-restoration',
+    },
+    '/historia-plaza-de-francia': {
+      es: '/historia-plaza-de-francia',
+      en: '/history-of-plaza-de-francia',
+      zh: '/plaza-de-francia-history',
+    },
+    '/que-ver-en-casco-antiguo': {
+      es: '/que-ver-en-casco-antiguo',
+      en: '/casco-viejo-panama-city',
+      zh: '/casco-viejo-panama-city',
+    },
+    '/plaza-de-francia-directions': {
+      es: '/como-llegar-a-plaza-de-francia',
+      en: '/plaza-de-francia-directions',
+      zh: '/plaza-de-francia-directions',
+    },
+    '/las-bovedas-panama': {
+      es: '/las-bovedas-panama',
+      en: '/las-bovedas-panama',
+      zh: '/las-bovedas-panama',
+    },
   },
 });
 

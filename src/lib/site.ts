@@ -3,7 +3,7 @@
 // whole website stays consistent (single source of truth).
 
 export const DOMAIN: string =
-  process.env.CURRENT_SITE_DOMAIN || 'plazadefranciapanama.com';
+  process.env.CURRENT_SITE_DOMAIN || 'www.plazadefranciapanama.com';
 
 export const BASE_URL: string = `https://${DOMAIN}`;
 
@@ -36,7 +36,7 @@ export const ATTRACTION = {
   galleryBase: '/gallery/plaza-de-francia-',
   galleryCount: 21,
   googleRating: 4.6,
-  googleReviewCount: 8772,
+  googleReviewCount: 8773,
 } as const;
 
 /** Image candidates used for the Knowledge Graph / Open Graph picture node. */

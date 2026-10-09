@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Plaza de Francia (Panamá) - Guía de Visita y Ubicación",
-    "description": "Descubre la Plaza de Francia, el emblemático hito conocido como la Plaza Francesa de Ciudad de Panamá, Provincia de Panamá. Consulta el mapa de ubicación, los horarios, Las Bóvedas cercanas, la historia y consejos de viaje."
+    "title": "Plaza de Francia Panamá 2026: Restauración y Guía de Visita",
+    "description": "Conoce la Plaza de Francia en el Casco Antiguo de Panamá: estado de acceso durante su restauración, historia, ubicación y consejos para planificar tu visita."
   },
   "header": {
     "home": "Inicio",
@@ -10,11 +10,19 @@
     "map": "Mapa",
     "backToHome": "Volver al Inicio"
   },
+  "accessNotice": {
+    "badge": "Aviso de acceso",
+    "heading": "Aviso de acceso — octubre de 2026",
+    "body": "La Plaza de Francia figura como cerrada temporalmente y se encuentra en proceso de restauración (Ministerio de Cultura de Panamá, julio de 2026). Consulta la información oficial y las posibles restricciones de acceso antes de planificar tu visita.",
+    "linkLabel": "Ver anuncio oficial del Ministerio de Cultura",
+    "linkUrl": "https://micultura.gob.pa/",
+    "note": "Última verificación: octubre de 2026 (basada en el anuncio oficial de obras de restauración)."
+  },
   "hero": {
     "title": "Plaza de Francia (Panamá)",
     "subtitle": "Plaza Francesa · Casco Antiguo, Ciudad de Panamá",
     "rating": "4.6",
-    "reviewCount": "8,772",
+    "reviewCount": "8,773",
     "hours": "Atracción Turística",
     "imageAlt": "Plaza de Francia - Vista principal en Ciudad de Panamá, Panamá",
     "openMaps": "Ver Ubicación",
@@ -30,7 +38,7 @@
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
-        "La plaza está abierta las 24 horas del día, 7 días de la semana",
+        "Por lo general es un espacio público al aire libre de acceso libre, aunque durante la restauración el acceso puede estar limitado; conviene verificar antes de visitarla",
         "Se recomienda usar calzado cómodo para caminar por el casco antiguo",
         "Lleva una cámara para capturar los hermosos paisajes de la plaza y la arquitectura colonial circundante",
         "Puedes combinar tu visita con otras atracciones históricas del Casco Antiguo"
@@ -68,17 +76,17 @@
       {
         "id": "history",
         "title": "Importancia Histórica",
-        "content": "El Plaza de Francia es un importante hito de protección natural y ecoturismo en Panamá y ha sido un lugar de ocio favorito para los residentes locales y turistas durante mucho tiempo."
+        "content": "Es uno de los espacios públicos más visitados del Casco Antiguo y un punto de encuentro entre la historia de la ciudad amurallada y la vida cotidiana de residentes y visitantes."
       },
       {
         "id": "nature",
-        "title": "Paisaje Natural",
-        "content": "Cuenta con vistas espectaculares de montaña y rica vegetación, siendo un lugar excelente para experimentar la belleza natural de Panamá."
+        "title": "Paisaje Urbano y Bahía",
+        "content": "Desde el malecón se contemplan la Bahía de Panamá, la Calzada de Amador y el horizonte moderno de la ciudad: un contraste entre el casco histórico y la metrópolis actual."
       },
       {
         "id": "experience",
         "title": "Experiencia de Visita",
-        "content": "Pasear por el Plaza de Francia, sentir el fresco clima de montaña y el magnífico paisaje natural, es una experiencia inolvidable de naturaleza."
+        "content": "Pasear por la plaza, sentir la brisa del mar y contemplar el obelisco coronado por el gallo galo es una experiencia cultural inolvidable en el corazón del Casco Antiguo."
       }
     ]
   },
@@ -101,7 +109,7 @@
   "hours": {
     "title": "Horarios de Apertura",
     "outdoor": "Horario del Parque",
-    "outdoorTime": "Abierto las 24 horas del día, 7 días de la semana",
+    "outdoorTime": "Como espacio público suele ser accesible de día; durante la restauración el acceso puede estar restringido",
     "lighthouse": "Mejor Época para Visitar",
     "summer": "Temporada Seca (diciembre-abril)",
     "summerTime": "Dic-Abr: Clima agradable, temporada ideal para actividades al aire libre",
@@ -121,7 +129,7 @@
     "students": "Consejos de Transporte",
     "studentsPrice": "Se recomienda usar taxis o transporte público",
     "card": "Consejos de Visita",
-    "cardPrice": "El parque es gratuito y está abierto al público. Se recomienda combinar su visita con la Catedral Metropolitana de Ciudad de Panamá o la Iglesia de San José (famoso Altar de Oro) en el casco antiguo.",
+    "cardPrice": "La plaza es de acceso libre. Se recomienda combinar su visita con la Catedral Metropolitana de Ciudad de Panamá o la Iglesia de San José (famoso Altar de Oro) en el casco antiguo.",
     "officialNotice": "Para obtener la información más reciente de visita, consulte el",
     "officialNoticeLinkLabel": "Sitio Web de Visit Panama (Autoridad Oficial de Turismo de Panamá)",
     "officialNoticeLink": "https://www.tourismpanama.com/"
@@ -358,7 +366,7 @@
   },
   "officialManagement": {
     "title": "Sobre Plaza de Francia",
-    "text": "Plaza de Francia es una atracción urbana famosa en la provincia de Casco Antiguo, con hermosos paisajes y un rico valor cultural urbano. Es un lugar ideal para que los residentes locales y turistas se relajen y disfruten."
+    "text": "Plaza de Francia es una plaza pública histórica situada en el Casco Antiguo, donde un monumento francés domina la Bahía de Panamá y el horizonte moderno de la ciudad. Este es un sitio guía independiente y no está gestionado por el Ministerio de Cultura de Panamá (MiCultura)."
   },
   "historyTimeline": {
     "title": "Historia y Significado de la Plaza de Francia",
@@ -376,10 +384,10 @@
         "description": "Los franceses lanzaron el proyecto del Canal de Panamá. Aunque finalmente no se completó, dejaron valiosa experiencia y lecciones para la ingeniería posterior del canal."
       },
       {
-        "year": "Década de 1920",
-        "title": "Década de 1920: Inauguración de la Plaza",
+        "year": "1923",
+        "title": "1923: Inauguración de la Plaza",
         "plaque": "Inauguración de la Plaza de Francia",
-        "description": "La plaza fue inaugurada oficialmente para conmemorar a los casi 20,000 trabajadores franceses y caribeños que sacrificaron sus vidas por enfermedades tropicales, así como a los ingenieros y médicos que contribuyeron a la construcción del canal."
+        "description": "La plaza fue inaugurada oficialmente el 4 de diciembre de 1923 para conmemorar a los casi 20,000 trabajadores franceses y caribeños que sacrificaron sus vidas por enfermedades tropicales, así como a los ingenieros y médicos que contribuyeron a la construcción del canal (el obelisco se erigió en 1922)."
       }
     ],
     "guideTitle": "Consejo de Guía para Visitantes",
@@ -396,6 +404,178 @@
       "Provincia de Panamá",
       "Panamá"
     ]
+  },
+  "topics": {
+    "restauracion-plaza-de-francia": {
+      "title": "Restauración de la Plaza de Francia (2026)",
+      "description": "Estado de la Plaza de Francia durante la restauración: acceso, obras del Ministerio de Cultura y qué hacer cerca en el Casco Antiguo en 2026.",
+      "lead": "La Plaza de Francia aparece actualmente como cerrada temporalmente mientras el Ministerio de Cultura de Panamá realiza obras de restauración en el monumento francés, el obelisco, las esculturas y las murallas de Las Bóvedas.",
+      "sections": [
+        {
+          "title": "¿Qué obras se realizan?",
+          "content": "Según el anuncio del Ministerio de Cultura de Panamá (julio de 2026), las obras abarcan el obelisco con el gallo galo, las esculturas y placas conmemorativas, el arco histórico y el sistema de drenaje de Las Bóvedas. El objetivo es conservar este espacio del Casco Antiguo, Patrimonio Mundial de la UNESCO."
+        },
+        {
+          "title": "Estado de acceso",
+          "content": "Google Maps lista la plaza como 'cerrada temporalmente'. Durante las obras, el acceso peatonal puede estar limitado o desviado. Te recomendamos verificar el estado oficial antes de tu visita y respetar los perímetros de seguridad."
+        },
+        {
+          "title": "Qué hacer cerca mientras tanto",
+          "content": "El Casco Antiguo sigue abierto: puedes recorrer la Catedral Metropolitana, la Iglesia de San José (Altar de Oro), el Museo del Canal Interoceánico y el Paseo del Malecón adyacente a la plaza."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre la restauración",
+      "faq": [
+        {
+          "q": "¿Está abierta la Plaza de Francia en 2026?",
+          "a": "No de forma habitual: aparece como cerrada temporalmente por obras de restauración. Consulta el estado oficial antes de ir."
+        },
+        {
+          "q": "¿Quién realiza la restauración?",
+          "a": "El Ministerio de Cultura de Panamá (MiCultura), según su anuncio de julio de 2026 sobre el monumento, el obelisco, las estatuas y el drenaje de Las Bóvedas."
+        },
+        {
+          "q": "¿Cuándo vuelve a abrir?",
+          "a": "No hay una fecha oficial de reapertura confirmada. Esta guía se actualizará cuando las autoridades publiquen el calendario."
+        }
+      ]
+    },
+    "historia-plaza-de-francia": {
+      "title": "Historia de la Plaza de Francia",
+      "description": "Historia de la Plaza de Francia en el Casco Antiguo: el intento del canal francés, el obelisco con el gallo galo y la memoria de los trabajadores del canal.",
+      "lead": "La Plaza de Francia no es solo una plaza: es un monumento a la épica del canal francés y a quienes perdieron la vida en su intento.",
+      "sections": [
+        {
+          "title": "Las Bóvedas y la ciudad amurallada",
+          "content": "Tras el saqueo de Panamá Viejo en 1671, la ciudad se trasladó a la península del Casco Antiguo. Los españoles levantaron el malecón de Las Bóvedas como defensa; bajo el paseo hubo almacenes y mazmorras."
+        },
+        {
+          "title": "El sueño del canal francés",
+          "content": "En 1880, la compañía de De Lesseps inició el canal a nivel del mar. Unas 20.000 personas murieron por fiebre amarilla y malaria antes de la quiebra de 1889. Los descubrimientos de Carlos Finlay hicieron posible el canal estadounidense, inaugurado en 1914."
+        },
+        {
+          "title": "El obelisco y el gallo galo",
+          "content": "La comunidad francesa erigió el obelisco coronado por el gallo galo en 1922 e inauguró la plaza el 4 de diciembre de 1923, honrando a ingenieros, médicos y obreros del canal."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre la historia",
+      "faq": [
+        {
+          "q": "¿Por qué hay un gallo francés en la plaza?",
+          "a": "El gallo galo es el símbolo nacional de Francia; corona el obelisco erigido por la comunidad francesa para honrar a quienes trabajaron en el canal."
+        },
+        {
+          "q": "¿Cuándo se inauguró la plaza?",
+          "a": "El obelisco se erigió en 1922 y la plaza se inauguró oficialmente el 4 de diciembre de 1923."
+        },
+        {
+          "q": "¿Qué relación tiene con Las Bóvedas?",
+          "a": "La plaza se construyó sobre el malecón colonial español de Las Bóvedas, defensa del siglo XVII-XVIII, que hoy es su paseo más famoso."
+        }
+      ]
+    },
+    "que-ver-en-casco-antiguo": {
+      "title": "Qué ver en el Casco Antiguo de Panamá",
+      "description": "Guía de qué ver en el Casco Antiguo (Casco Viejo) de Ciudad de Panamá: plazas, iglesias, museos y miradores cerca de la Plaza de Francia.",
+      "lead": "El Casco Antiguo es el barrio histórico de Panamá, Patrimonio Mundial de la UNESCO. Desde la Plaza de Francia puedes visitar a pie sus principales atractivos.",
+      "sections": [
+        {
+          "title": "Plazas e iglesias",
+          "content": "La Plaza de la Catedral y la Catedral Metropolitana, la Iglesia de San José con el Altar de Oro, y la Plaza Bolívar con la Casa de los Asombrados."
+        },
+        {
+          "title": "Museos",
+          "content": "El Museo del Canal Interoceánico, a pasos de la plaza; el Museo de la Historia de Panamá y el Museo Religioso, todos en el casco histórico."
+        },
+        {
+          "title": "Miradores y vida local",
+          "content": "El Paseo del Malecón y Las Bóvedas al atardecer, cafés, restaurantes y tiendas de artesanía en las calles empedradas."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre el Casco Antiguo",
+      "faq": [
+        {
+          "q": "¿El Casco Antiguo es seguro para visitar?",
+          "a": "Es una zona turística muy visitada de día. Como en cualquier ciudad, conviene precaución al anochecer y no dejar objetos de valor a la vista."
+        },
+        {
+          "q": "¿Cuánto tiempo se necesita?",
+          "a": "Media jornada basta para recorrer las plazas, iglesias y museos principales a pie desde la Plaza de Francia."
+        },
+        {
+          "q": "¿Cómo llegar al Casco Antiguo?",
+          "a": "En taxi, aplicación de transporte o Metro hasta una estación cercana; las calles empedradas son peatonales y estrechas."
+        }
+      ]
+    },
+    "plaza-de-francia-directions": {
+      "title": "Cómo llegar a la Plaza de Francia",
+      "description": "Cómo llegar a la Plaza de Francia en el Casco Antiguo: desde el aeropuerto, en taxi, metro y a pie, con consejos de estacionamiento.",
+      "lead": "La Plaza de Francia está en el extremo sur del Casco Antiguo, frente a la Bahía de Panamá. Es fácil de alcanzar en taxi, transporte compartido o a pie.",
+      "sections": [
+        {
+          "title": "Desde el Aeropuerto (PTY)",
+          "content": "Unos 30 minutos en coche desde Tocumen. Taxis y aplicaciones de transporte son la opción más directa desde el Aeropuerto Internacional de Tocumen."
+        },
+        {
+          "title": "En transporte público y a pie",
+          "content": "El Metro de Panamá llega cerca del casco histórico; desde la estación, camina por las calles del Casco Antiguo. Las vías son estrechas y el estacionamiento es limitado."
+        },
+        {
+          "title": "Consejos prácticos",
+          "content": "Llega de día, usa calzado cómodo y combina la visita con Las Bóvedas y la Catedral Metropolitana; durante la restauración, verifica el acceso."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre cómo llegar",
+      "faq": [
+        {
+          "q": "¿Se puede ir en transporte público?",
+          "a": "Sí: el Metro de Panamá llega a estaciones cercanas al casco histórico, y desde allí se camina hasta la plaza."
+        },
+        {
+          "q": "¿Hay estacionamiento?",
+          "a": "No en la plaza; las calles del Casco Antiguo son estrechas y el estacionamiento es limitado. Taxis o transporte compartido son más cómodos."
+        },
+        {
+          "q": "¿A cuánto está del aeropuerto?",
+          "a": "Unos 30 minutos en coche desde el Aeropuerto Internacional de Tocumen (PTY)."
+        }
+      ]
+    },
+    "las-bovedas-panama": {
+      "title": "Las Bóvedas de la Plaza de Francia",
+      "description": "Qué son Las Bóvedas en el Casco Antiguo: el malecón español, las galerías abovedadas y el mejor mirador al atardecer sobre la Bahía de Panamá.",
+      "lead": "Las Bóvedas son el malecón fortificado que bordea la Plaza de Francia, construido por los españoles tras el traslado de la ciudad en el siglo XVII.",
+      "sections": [
+        {
+          "title": "Historia",
+          "content": "Sus muros y arcos de ladrillo sirvieron como almacenes y, a veces, mazmorras. Hoy es uno de los paseos más románticos del casco histórico."
+        },
+        {
+          "title": "El mirador",
+          "content": "Desde el malecón se ve la Calzada de Amador, el Puente de las Américas y el horizonte de la ciudad; el atardecer es el mejor momento para la fotografía."
+        },
+        {
+          "title": "Cómo visitarlo",
+          "content": "A pie, unido a la Plaza de Francia. No tiene costo y es accesible durante el día (sujeto a las obras de restauración cercanas)."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre Las Bóvedas",
+      "faq": [
+        {
+          "q": "¿Qué significa 'Las Bóvedas'?",
+          "a": "Nombre del malecón fortificado bajo la plaza; sus cámaras abovedadas fueron almacenes y mazmorras coloniales."
+        },
+        {
+          "q": "¿Es gratis?",
+          "a": "Sí, es un paseo público al aire libre sin costo."
+        },
+        {
+          "q": "¿Cuál es el mejor horario?",
+          "a": "Al atardecer, cuando el sol se pone tras la Bahía de Panamá y la Calzada de Amador."
+        }
+      ]
+    }
   },
   "landmarksSection": {
     "title": "Lugares de Interés Alrededor de la Plaza de Francia",
@@ -446,7 +626,7 @@
       },
       {
         "q": "¿Cuándo se construyó la Plaza de Francia?",
-        "a": "La plaza y su monumento se inauguraron a comienzos de la década de 1920 (1922), construidas sobre el malecón colonial español de Las Bóvedas, que data de los siglos XVII y XVIII."
+        "a": "El obelisco se erigió en 1922 y la plaza se inauguró oficialmente el 4 de diciembre de 1923, ambas sobre el malecón colonial español de Las Bóvedas, que data de los siglos XVII y XVIII."
       },
       {
         "q": "¿Qué lugares cercanos puedo combinar con la visita?",
@@ -513,7 +693,7 @@
       },
       {
         "title": "Un gallo que vigila la bahía",
-        "text": "En el centro de la plaza se alza un **obelisco coronado con un gallo galo de bronce**, el símbolo nacional de Francia, inaugurado en **1922** por la comunidad francesa de Panamá. Busto de mármol y placas de bronce alrededor honran a los ingenieros, médicos y obreros de la obra francesa. Desde esta terraza se ve ponerse el sol tras la Calzada de Amador y el Puente de las Américas, el mismo horizonte que contemplaron los excavadores del canal. Hoy la plaza es a la vez un punto de encuentro popular y un lugar de memoria donde ceremonias oficiales y comunitarias siguen rindiendo homenaje a los pioneros franceses."
+        "text": "En el centro de la plaza se alza un **obelisco coronado con un gallo galo de bronce**, el símbolo nacional de Francia, erigido en **1922** e inaugurado oficialmente el **4 de diciembre de 1923** por la comunidad francesa de Panamá. Busto de mármol y placas de bronce alrededor honran a los ingenieros, médicos y obreros de la obra francesa. Desde esta terraza se ve ponerse el sol tras la Calzada de Amador y el Puente de las Américas, el mismo horizonte que contemplaron los excavadores del canal. Hoy la plaza es a la vez un punto de encuentro popular y un lugar de memoria donde ceremonias oficiales y comunitarias siguen rindiendo homenaje a los pioneros franceses."
       }
     ],
     "keyDatesTitle": "Fechas clave de un vistazo",
@@ -534,9 +714,9 @@
         "text": "Estados Unidos retoma las obras; el Canal de Panamá se abre al tráfico marítimo el 15 de agosto de 1914."
       },
       {
-        "year": "1922",
-        "label": "Monumento",
-        "text": "La comunidad francesa de Panamá inaugura el obelisco rematado por el gallo galo que da identidad a la plaza."
+        "year": "1922–1923",
+        "label": "Monumento e inauguración",
+        "text": "La comunidad francesa de Panamá erige el obelisco rematado por el gallo galo en 1922 y lo inaugura oficialmente el 4 de diciembre de 1923, dando identidad a la plaza."
       },
       {
         "year": "1997",

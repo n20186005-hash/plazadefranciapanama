@@ -1,6 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
+import AccessNotice from '@/components/AccessNotice';
 import Intro from '@/components/Intro';
 import BasicInfo from '@/components/BasicInfo';
 import HistoryTimeline from '@/components/HistoryTimeline';
@@ -13,6 +14,7 @@ import PracticalInfoSection from '@/components/PracticalInfoSection';
 import WeatherSection from '@/components/WeatherSection';
 import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
+import TopicLinks from '@/components/TopicLinks';
 import LandmarksSection from '@/components/LandmarksSection';
 import MapEmbed from '@/components/MapEmbed';
 import FAQSection from '@/components/FAQSection';
@@ -98,6 +100,7 @@ export default async function HomePage({
       <Header />
       <main>
         <Hero />
+        <AccessNotice />
         <Intro />
         <BasicInfo />
         <HistoryTimeline />
@@ -110,6 +113,7 @@ export default async function HomePage({
         <WeatherSection />
         <Gallery />
         <Reviews />
+        <TopicLinks />
         <LandmarksSection />
         <MapEmbed />
         {faqItems.length > 0 && <FAQSection />}

@@ -51,10 +51,10 @@ export async function generateMetadata({
     alternates: {
       canonical: selfUrl,
       languages: {
-        'zh': zhUrl,
-        'en': enUrl,
         'es': esUrl,
-        'x-default': zhUrl,
+        'en': enUrl,
+        'zh': zhUrl,
+        'x-default': esUrl,
       } as Record<string, string>,
     },
     openGraph: {

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Plaza de Francia (Panama City) - Visitor Guide & Location",
-    "description": "Discover Plaza de Francia, the iconic French Plaza landmark of Panama City, Provincia de Panamá, Panama. See the location map, opening details, nearby Las Bóvedas, history and travel tips."
+    "title": "Plaza de Francia Panama 2026: Restoration & Visitor Guide",
+    "description": "Explore Plaza de Francia in Panama City's Casco Viejo. Check restoration updates, current access information, history, directions and nearby landmarks."
   },
   "header": {
     "home": "Home",
@@ -10,11 +10,19 @@
     "map": "Map",
     "backToHome": "Back to Home"
   },
+  "accessNotice": {
+    "badge": "Access notice",
+    "heading": "Access notice — October 2026",
+    "body": "Plaza de Francia is currently listed as temporarily closed and is undergoing restoration works (Panama Ministry of Culture, July 2026). Please check the official information and possible access restrictions before planning your visit.",
+    "linkLabel": "View the official Ministry of Culture announcement",
+    "linkUrl": "https://micultura.gob.pa/",
+    "note": "Last verified: October 2026 (based on the official restoration-works announcement)."
+  },
   "hero": {
     "title": "Plaza de Francia (Panama City)",
     "subtitle": "French Plaza · Casco Antiguo, Panama City",
     "rating": "4.6",
-    "reviewCount": "8,772",
+    "reviewCount": "8,773",
     "hours": "Tourist Attraction",
     "imageAlt": "Plaza de Francia - Main view in Panama City, Panama",
     "openMaps": "View Location",
@@ -30,7 +38,7 @@
     "visitGuide": {
       "title": "Visiting Tips",
       "items": [
-        "The plaza is open 24 hours a day, 7 days a week",
+        "It is normally a free public open-air space, but access may be limited during the restoration works; check before visiting",
         "Comfortable walking shoes are recommended for exploring the old town",
         "Bring a camera to capture the beautiful scenery of the plaza and surrounding colonial architecture",
         "You can combine your visit with other historical attractions in Casco Antiguo"
@@ -101,7 +109,7 @@
   "hours": {
     "title": "Opening Hours",
     "outdoor": "Plaza Opening Hours",
-    "outdoorTime": "Open 24 hours a day, 7 days a week",
+    "outdoorTime": "As a public space it is generally accessible by day; access may be restricted during restoration",
     "lighthouse": "Best Time to Visit",
     "summer": "Dry Season (December-April)",
     "summerTime": "Dec-Apr: Pleasant weather, ideal season for outdoor activities",
@@ -121,7 +129,7 @@
     "students": "Transportation Tips",
     "studentsPrice": "Taxis or public transportation recommended",
     "card": "Visiting Tips",
-    "cardPrice": "The park is free and open to the public. It is recommended to combine your visit with the Metropolitan Cathedral of Panama City (Catedral Metropolitana) or San José Church (Iglesia San José - famous Golden Altar) in the old town.",
+    "cardPrice": "The plaza is free to visit. It is recommended to combine your visit with the Metropolitan Cathedral of Panama City (Catedral Metropolitana) or San José Church (Iglesia San José - famous Golden Altar) in the old town.",
     "officialNotice": "For the latest visiting information, please refer to the",
     "officialNoticeLinkLabel": "Visit Panama (Panama Official Tourism Authority) Website",
     "officialNoticeLink": "https://www.tourismpanama.com/"
@@ -358,7 +366,7 @@
   },
   "officialManagement": {
     "title": "About Plaza de Francia",
-    "text": "Plaza de Francia is a famous natural attraction in the Casco Antiguo, boasting spectacular mountain views and rich natural and cultural value. It is directly managed and maintained by the Panama Ministry of Culture (MiCultura)."
+    "text": "Plaza de Francia is a historic public square in Casco Antiguo, where a French monument overlooks the Bay of Panama and the modern city skyline. This is an independent visitor guide and is not managed by the Panama Ministry of Culture (MiCultura)."
   },
   "historyTimeline": {
     "title": "History & Significance of Plaza de Francia",
@@ -376,10 +384,10 @@
         "description": "The French launched the Panama Canal project. Although it was not ultimately completed, they left valuable experience and lessons for later canal engineering."
       },
       {
-        "year": "1920s",
-        "title": "1920s: Plaza Inauguration",
+        "year": "1923",
+        "title": "1923: Plaza Inauguration",
         "plaque": "Plaza de Francia Inauguration",
-        "description": "The plaza was officially inaugurated to commemorate the nearly 20,000 French and Caribbean laborers who sacrificed their lives to tropical diseases, as well as the engineers and doctors who contributed to the construction of the canal."
+        "description": "The plaza was officially inaugurated on 4 December 1923 to commemorate the nearly 20,000 French and Caribbean laborers who sacrificed their lives to tropical diseases, as well as the engineers and doctors who contributed to the construction of the canal (the obelisk was erected in 1922)."
       }
     ],
     "guideTitle": "Visitor Guide Tip",
@@ -396,6 +404,178 @@
       "Provincia de Panamá",
       "Panama"
     ]
+  },
+  "topics": {
+    "restauracion-plaza-de-francia": {
+      "title": "Plaza de Francia Restoration (2026)",
+      "description": "Plaza de Francia access status during restoration: works by the Ministry of Culture, what to expect and what to do nearby in Casco Viejo in 2026.",
+      "lead": "Plaza de Francia is currently listed as temporarily closed while the Ministry of Culture of Panama carries out restoration works on the French monument, the obelisk, the sculptures and the Las Bóvedas seawall.",
+      "sections": [
+        {
+          "title": "What works are being done?",
+          "content": "According to the Panama Ministry of Culture announcement (July 2026), the works cover the obelisk topped by the Gallic rooster, the commemorative sculptures and plaques, the historic arch and the Las Bóvedas drainage system. The goal is to preserve this space in Casco Antiguo, a UNESCO World Heritage Site."
+        },
+        {
+          "title": "Access status",
+          "content": "Google Maps lists the plaza as 'temporarily closed'. During the works, pedestrian access may be limited or rerouted. We recommend checking the official status before your visit and respecting safety perimeters."
+        },
+        {
+          "title": "What to do nearby in the meantime",
+          "content": "Casco Antiguo remains open: you can visit the Metropolitan Cathedral, San José Church (Golden Altar), the Interoceanic Canal Museum and the seaside Malecón walk adjacent to the plaza."
+        }
+      ],
+      "faqTitle": "Frequently asked questions about the restoration",
+      "faq": [
+        {
+          "q": "Is Plaza de Francia open in 2026?",
+          "a": "Not normally: it appears as temporarily closed for restoration works. Check the official status before going."
+        },
+        {
+          "q": "Who is carrying out the restoration?",
+          "a": "The Ministry of Culture of Panama (MiCultura), per its July 2026 announcement regarding the monument, obelisk, statues and Las Bóvedas drainage."
+        },
+        {
+          "q": "When does it reopen?",
+          "a": "There is no confirmed official reopening date. This guide will be updated once the authorities publish a schedule."
+        }
+      ]
+    },
+    "historia-plaza-de-francia": {
+      "title": "History of Plaza de Francia",
+      "description": "History of Plaza de Francia in Casco Viejo: the French canal attempt, the obelisk with the Gallic rooster and the memory of the canal workers.",
+      "lead": "Plaza de Francia is more than a square: it is a monument to the epic of the French canal and to those who lost their lives in the attempt.",
+      "sections": [
+        {
+          "title": "Las Bóvedas and the walled city",
+          "content": "After the sack of Panamá Viejo in 1671, the city moved to the Casco Antiguo peninsula. The Spanish built the Las Bóvedas seawall as a defence; beneath the promenade were storerooms and dungeons."
+        },
+        {
+          "title": "The French canal dream",
+          "content": "In 1880, De Lesseps' company began a sea-level canal. About 20,000 people died of yellow fever and malaria before the 1889 bankruptcy. Carlos Finlay's discoveries made the later American canal, opened in 1914, possible."
+        },
+        {
+          "title": "The obelisk and the Gallic rooster",
+          "content": "The French community erected the obelisk crowned by the Gallic rooster in 1922 and inaugurated the plaza on 4 December 1923, honouring the canal's engineers, physicians and workers."
+        }
+      ],
+      "faqTitle": "Frequently asked questions about the history",
+      "faq": [
+        {
+          "q": "Why is there a French rooster on the square?",
+          "a": "The Gallic rooster is the national symbol of France; it crowns the obelisk raised by the French community to honour those who worked on the canal."
+        },
+        {
+          "q": "When was the plaza inaugurated?",
+          "a": "The obelisk was erected in 1922 and the plaza was officially inaugurated on 4 December 1923."
+        },
+        {
+          "q": "What is its connection to Las Bóvedas?",
+          "a": "The plaza was built on the Spanish colonial seawall of Las Bóvedas, a 17th–18th century defence that is now its most famous promenade."
+        }
+      ]
+    },
+    "que-ver-en-casco-antiguo": {
+      "title": "Things to See in Casco Viejo, Panama City",
+      "description": "Guide to what to see in Casco Viejo (Casco Antiguo), Panama City: squares, churches, museums and viewpoints near Plaza de Francia.",
+      "lead": "Casco Viejo is Panama's historic district, a UNESCO World Heritage Site. From Plaza de Francia you can walk to its main attractions.",
+      "sections": [
+        {
+          "title": "Squares and churches",
+          "content": "Plaza de la Catedral and the Metropolitan Cathedral, San José Church with the Golden Altar, and Plaza Bolívar with the Casa de los Asombrados."
+        },
+        {
+          "title": "Museums",
+          "content": "The Interoceanic Canal Museum, steps from the plaza; the Museum of the History of Panama and the Religious Museum, all in the historic district."
+        },
+        {
+          "title": "Viewpoints and local life",
+          "content": "The Malecón promenade and Las Bóvedas at sunset, plus cafés, restaurants and craft shops along the cobbled streets."
+        }
+      ],
+      "faqTitle": "Frequently asked questions about Casco Viejo",
+      "faq": [
+        {
+          "q": "Is Casco Viejo safe to visit?",
+          "a": "It is a heavily visited tourist area by day. As in any city, take care after dark and keep valuables out of sight."
+        },
+        {
+          "q": "How much time do I need?",
+          "a": "Half a day is enough to walk the main squares, churches and museums on foot from Plaza de Francia."
+        },
+        {
+          "q": "How do I get to Casco Viejo?",
+          "a": "By taxi, rideshare app or Metro to a nearby station; the cobbled streets are pedestrian and narrow."
+        }
+      ]
+    },
+    "plaza-de-francia-directions": {
+      "title": "How to Get to Plaza de Francia",
+      "description": "How to get to Plaza de Francia in Casco Viejo: from the airport, by taxi, Metro and on foot, with parking tips.",
+      "lead": "Plaza de Francia sits at the southern tip of Casco Viejo, facing the Bay of Panama. It is easy to reach by taxi, rideshare or on foot.",
+      "sections": [
+        {
+          "title": "From the Airport (PTY)",
+          "content": "About 30 minutes by car from Tocumen. Taxis and rideshare apps are the most direct option from Tocumen International Airport."
+        },
+        {
+          "title": "By public transport and on foot",
+          "content": "The Panama Metro reaches near the historic district; from the station, walk through the streets of Casco Viejo. The roads are narrow and parking is limited."
+        },
+        {
+          "title": "Practical tips",
+          "content": "Arrive by day, wear comfortable shoes and combine the visit with Las Bóvedas and the Metropolitan Cathedral; during restoration, check access first."
+        }
+      ],
+      "faqTitle": "Frequently asked questions about getting there",
+      "faq": [
+        {
+          "q": "Can I get there by public transport?",
+          "a": "Yes: the Panama Metro reaches stations near the historic district, and from there you walk to the plaza."
+        },
+        {
+          "q": "Is there parking?",
+          "a": "Not at the plaza; Casco Viejo streets are narrow and parking is limited. Taxis or rideshare are more convenient."
+        },
+        {
+          "q": "How far is it from the airport?",
+          "a": "About 30 minutes by car from Tocumen International Airport (PTY)."
+        }
+      ]
+    },
+    "las-bovedas-panama": {
+      "title": "Las Bóvedas at Plaza de Francia",
+      "description": "What Las Bóvedas is in Casco Viejo: the Spanish seawall, the vaulted galleries and the best sunset viewpoint over the Bay of Panama.",
+      "lead": "Las Bóvedas is the fortified seawall that frames Plaza de Francia, built by the Spanish after the city was moved in the 17th century.",
+      "sections": [
+        {
+          "title": "History",
+          "content": "Its brick walls and arches served as storerooms and, at times, dungeons. Today it is one of the most romantic walks in the historic district."
+        },
+        {
+          "title": "The viewpoint",
+          "content": "From the seawall you see the Amador Causeway, the Bridge of the Americas and the city skyline; sunset is the best moment for photography."
+        },
+        {
+          "title": "How to visit",
+          "content": "On foot, connected to Plaza de Francia. It is free and accessible during the day (subject to nearby restoration works)."
+        }
+      ],
+      "faqTitle": "Frequently asked questions about Las Bóvedas",
+      "faq": [
+        {
+          "q": "What does 'Las Bóvedas' mean?",
+          "a": "The name of the fortified seawall beneath the plaza; its vaulted chambers were colonial storerooms and dungeons."
+        },
+        {
+          "q": "Is it free?",
+          "a": "Yes, it is a free open-air public promenade."
+        },
+        {
+          "q": "When is the best time to go?",
+          "a": "At sunset, when the sun sets behind the Bay of Panama and the Amador Causeway."
+        }
+      ]
+    }
   },
   "landmarksSection": {
     "title": "Landmarks & Attractions Around Plaza de Francia",
@@ -446,7 +626,7 @@
       },
       {
         "q": "When was Plaza de Francia built?",
-        "a": "The plaza and its monument were inaugurated in the early 1920s (1922), built on top of the Spanish colonial seawall of Las Bóvedas, which dates from the 17th and 18th centuries."
+        "a": "The obelisk was erected in 1922 and the plaza was officially inaugurated on 4 December 1923, both built on top of the Spanish colonial seawall of Las Bóvedas, which dates from the 17th and 18th centuries."
       },
       {
         "q": "What nearby landmarks can I combine with a visit?",
@@ -513,7 +693,7 @@
       },
       {
         "title": "A Rooster Keeping Watch Over the Bay",
-        "text": "At the centre of the plaza stands a tall **obelisk crowned with a bronze Gallic rooster**, the national symbol of France, unveiled in **1922** by the French community of Panama. Marble busts and bronze plaques around it honour the engineers, physicians and workers of the French undertaking. From this terrace, visitors watch the sun set behind the Amador Causeway and the Bridge of the Americas — the same horizon once contemplated by the canal diggers. Today the square is both a popular meeting point and a quiet place of memory where official and community ceremonies still pay tribute to the French pioneers."
+        "text": "At the centre of the plaza stands a tall **obelisk crowned with a bronze Gallic rooster**, the national symbol of France, erected in **1922** and officially unveiled on **4 December 1923** by the French community of Panama. Marble busts and bronze plaques around it honour the engineers, physicians and workers of the French undertaking. From this terrace, visitors watch the sun set behind the Amador Causeway and the Bridge of the Americas — the same horizon once contemplated by the canal diggers. Today the square is both a popular meeting point and a quiet place of memory where official and community ceremonies still pay tribute to the French pioneers."
       }
     ],
     "keyDatesTitle": "Key dates at a glance",
@@ -534,9 +714,9 @@
         "text": "The United States resumes the works; the Panama Canal opens to shipping on 15 August 1914."
       },
       {
-        "year": "1922",
-        "label": "Monument",
-        "text": "The French community of Panama unveils the obelisk topped by the Gallic rooster that gives the plaza its identity."
+        "year": "1922–1923",
+        "label": "Monument and inauguration",
+        "text": "The French community of Panama erects the obelisk topped by the Gallic rooster in 1922 and officially unveils it on 4 December 1923, giving the plaza its identity."
       },
       {
         "year": "1997",
