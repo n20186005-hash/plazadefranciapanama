@@ -2,6 +2,7 @@ import { setRequestLocale, getMessages, getTranslations } from 'next-intl/server
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import TopicVisitInfo from '@/components/TopicVisitInfo';
 import { BASE_URL } from '@/lib/site';
 import { TOPICS, TOPIC_IDS, type Locale } from '@/lib/topics';
 import { routing } from '@/i18n/routing';
@@ -138,6 +139,8 @@ export default async function TopicPage({
                 {topic.lead}
               </p>
             )}
+
+            <TopicVisitInfo id={topicId} locale={localeKey} />
 
             <div className="space-y-8">
               {sectionList.map((section, i) => (

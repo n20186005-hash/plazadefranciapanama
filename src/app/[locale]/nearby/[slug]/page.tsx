@@ -1,0 +1,124 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { setRequestLocale } from 'next-intl/server';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { mapFor, nearbyAlternates, nearbyLabels, places } from '@/lib/nearby';
+import { BASE_URL } from '@/lib/site';
+import type { Locale } from '@/lib/topics';
+
+type Params = { params: Promise<{ locale: Locale; slug: string }> };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return places.map(({ slug }) => ({ slug }));
+}
+
+function findPlace(slug: string) {
+  const place = places.find((entry) => entry.slug === slug);
+  if (!place) notFound();
+  return place;
+}
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const place = findPlace(slug);
+  const { name, lead } = place[locale];
+  const alternates = nearbyAlternates(locale, `/${slug}`);
+  return {
+    title: name, description: lead, alternates,
+    openGraph: { title: name, description: lead, url: alternates.canonical, images: place.image ? [`${BASE_URL}${place.image}`] : [] },
+  };
+}
+
+export default async function AttractionPage({ params }: Params) {
+  const { locale, slug } = await params;
+  setRequestLocale(locale);
+  const place = findPlace(slug);
+  const labels = nearbyLabels[locale];
+  const item = place[locale];
+  const map = mapFor(place.es.name);
+  const url = nearbyAlternates(locale, `/${slug}`).canonical;
+  const related = [places[(places.indexOf(place) + places.length - 1) % places.length], places[(places.indexOf(place) + 1) % places.length]];
+  const structured = {
+    '@context': 'https://schema.org', '@type': 'TouristAttraction', name: item.name, description: item.lead,
+    url, hasMap: map, address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Panamá', addressCountry: 'PA' },
+    ...(place.image ? { image: `${BASE_URL}${place.image}` } : {}),
+  };
+  return (
+    <>
+      <Header />
+      <main className="max-w-3xl mx-auto px-4 sm:px-6 py-24">
+        <article className="space-y-8">
+          <header>
+            <a href={`/${locale}/nearby`} style={{ color: 'var(--accent)' }}>← {labels.nearby}</a>
+            <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-4 mb-3">{item.name}</h1>
+            <p className="text-lg mb-4" style={{ color: 'var(--text-secondary)' }}>{item.lead}</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <span>{place.address}</span>
+              <span>{item.access}</span>
+              <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{labels.map}</a>
+            </div>
+          </header>
+          {place.image && (
+            <figure>
+              <img src={place.image} alt={item.name} className="max-h-96 w-full object-cover rounded-2xl" />
+              <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}><a href={place.credit} className="underline">{labels.image} · {new URL(place.credit).hostname.replace(/^www\./, '')}</a></figcaption>
+            </figure>
+          )}
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.plan}</h2>
+            <p>{item.detail}</p>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.info}</h2>
+            <dl className="divide-y rounded-2xl border px-4" style={{ borderColor: 'var(--border-color)', background: 'var(--bg-secondary)' }}>
+              {[[labels.address, place.address], [labels.visit, item.access], [labels.cost, item.cost], [labels.management, item.manager]].filter(([, value]) => value).map(([term, value]) => (
+                <div key={term} className="grid sm:grid-cols-[1fr_2fr] gap-1 py-3"><dt className="font-semibold">{term}</dt><dd>{value}</dd></div>
+              ))}
+            </dl>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.transport}</h2>
+            <p>{item.transport}</p>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.route}</h2>
+            <ol className="list-decimal pl-6 space-y-2">{item.route.map((step) => <li key={step}>{step}</li>)}</ol>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.photo}</h2>
+            <p>{item.photo}</p>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.reviews}</h2>
+            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{labels.open}</a>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.faq}</h2>
+            <div className="space-y-3">
+              {item.faq.map(([question, answer]) => <details key={question} className="rounded-lg p-4" style={{ background: 'var(--bg-secondary)' }}>
+                <summary className="cursor-pointer font-semibold">{question}</summary><p className="mt-2">{answer}</p>
+              </details>)}
+            </div>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.map}</h2>
+            <p className="mb-2">{place.address}, Ciudad de Panamá</p>
+            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>Google Maps</a>
+            {place.source && <a href={place.source} className="ml-5 underline" style={{ color: 'var(--accent)' }}>{labels.source}</a>}
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.nearby}</h2>
+            <ul className="space-y-2">
+              {related.map((next) => <li key={next.slug}><a className="underline" href={`/${locale}/nearby/${next.slug}`}>{next[locale].name}</a></li>)}
+            </ul>
+          </section>
+        </article>
+      </main>
+      <Footer />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structured).replace(/</g, '\\u003c') }} />
+    </>
+  );
+}
