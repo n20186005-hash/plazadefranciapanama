@@ -8,31 +8,11 @@ export type Locale = 'es' | 'en' | 'zh';
 export type TopicSlugs = Record<Locale, string>;
 
 export const TOPICS: Record<string, TopicSlugs> = {
-  'restauracion-plaza-de-francia': {
-    es: 'restauracion-plaza-de-francia',
-    en: 'plaza-de-francia-restoration',
-    zh: 'plaza-de-francia-restoration',
-  },
-  'historia-plaza-de-francia': {
-    es: 'historia-plaza-de-francia',
-    en: 'history-of-plaza-de-francia',
-    zh: 'plaza-de-francia-history',
-  },
-  'que-ver-en-casco-antiguo': {
-    es: 'que-ver-en-casco-antiguo',
-    en: 'casco-viejo-panama-city',
-    zh: 'casco-viejo-panama-city',
-  },
-  'plaza-de-francia-directions': {
-    es: 'como-llegar-a-plaza-de-francia',
-    en: 'plaza-de-francia-directions',
-    zh: 'plaza-de-francia-directions',
-  },
-  'las-bovedas-panama': {
-    es: 'las-bovedas-panama',
-    en: 'las-bovedas-panama',
-    zh: 'las-bovedas-panama',
-  },
+  'restauracion-plaza-de-francia': { es: 'restauracion-plaza-de-francia', en: 'restauracion-plaza-de-francia', zh: 'restauracion-plaza-de-francia' },
+  'historia-plaza-de-francia': { es: 'historia-plaza-de-francia', en: 'historia-plaza-de-francia', zh: 'historia-plaza-de-francia' },
+  'que-ver-en-casco-antiguo': { es: 'que-ver-en-casco-antiguo', en: 'que-ver-en-casco-antiguo', zh: 'que-ver-en-casco-antiguo' },
+  'plaza-de-francia-directions': { es: 'plaza-de-francia-directions', en: 'plaza-de-francia-directions', zh: 'plaza-de-francia-directions' },
+  'las-bovedas-panama': { es: 'las-bovedas-panama', en: 'las-bovedas-panama', zh: 'las-bovedas-panama' },
 };
 
 export const TOPIC_IDS = Object.keys(TOPICS);
