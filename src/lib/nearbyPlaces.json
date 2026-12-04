@@ -39,11 +39,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Catedral Basílica Santa María la Antigua."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Cruza primero la plaza y decide allí entre la catedral y los museos. Para un paseo corto, concentra las visitas en las tres fachadas que miran al mismo espacio."
         ]
       ],
       "history": "La antigua Plaza Mayor fue el centro cívico de la ciudad trasladada a San Felipe. Aquí se celebró la separación de Colombia en 1903; el nombre Plaza Catedral sigue en uso.",
       "guide": "Entra por Avenida Central, cruza hasta el Museo del Canal y vuelve en diagonal hacia la catedral. Desde esa diagonal compara la portada oscura del templo con los balcones corridos del antiguo hotel. Para la foto de conjunto, aléjate de los portales y deja espacio encima de las torres.",
-      "managementNote": "La Alcaldía de Panamá interviene en el espacio público."
+      "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
+      "tip": "Cruza primero la plaza y decide allí entre la catedral y los museos. Para un paseo corto, concentra las visitas en las tres fachadas que miran al mismo espacio.",
+      "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
+      "tagline": "La plaza cívica entre la catedral y el antiguo hotel del canal"
     },
     "en": {
       "name": "Independence Square",
@@ -79,11 +90,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Metropolitan Cathedral."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Cross the square first and choose between the cathedral and the museums once there. For a short outing, concentrate on the three facades facing the same square."
         ]
       ],
       "history": "The former Plaza Mayor was the civic centre of the city after its move to San Felipe. The separation from Colombia was celebrated here in 1903, and the name Plaza Catedral remains in use.",
       "guide": "Enter from Avenida Central, cross to the Canal Museum and come back diagonally toward the cathedral. Compare the dark church doorway with the former hotel’s continuous balconies. For a wide photo, step away from the arcades and leave room above the towers.",
-      "managementNote": "Panama City’s municipal government oversees work in the public space."
+      "managementNote": "Panama City’s municipal government oversees work in the public space.",
+      "tip": "Cross the square first and choose between the cathedral and the museums once there. For a short outing, concentrate on the three facades facing the same square.",
+      "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
+      "tagline": "The civic square between the cathedral and the former canal hotel"
     },
     "zh": {
       "name": "独立广场",
@@ -119,13 +141,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往圣玛丽亚主教座堂。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先横穿广场，再选教堂或博物馆进门。时间短，就把行程集中在面向同一广场的三座建筑。"
         ]
       ],
       "history": "巴拿马城迁至圣费利佩后，原大广场成为市政中心。1903 年巴拿马脱离哥伦比亚时，人们曾在这里庆祝，今天仍有人称它为主教座堂广场。",
       "guide": "从中央大道进广场，先过到运河博物馆，再斜穿回主教座堂。斜线上的视角能同时比较深色石砌门廊和昔日旅馆的长阳台。想把双塔拍全，离开骑楼往广场中央退一步。",
-      "managementNote": "巴拿马城市政府负责这里的公共空间事务。"
+      "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
+      "tip": "先横穿广场，再选教堂或博物馆进门。时间短，就把行程集中在面向同一广场的三座建筑。",
+      "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
+      "tagline": "主教座堂与运河博物馆之间的老城市政广场"
     },
-    "managementSource": "https://mupa.gob.pa/entregan-orden-de-proceder-para-iluminar-parque-y-emblematicas-plazas-de-la-ciudad/"
+    "managementSource": "https://mupa.gob.pa/entregan-orden-de-proceder-para-iluminar-parque-y-emblematicas-plazas-de-la-ciudad/",
+    "stayArea": "historic"
   },
   {
     "slug": "plaza-bolivar",
@@ -167,11 +201,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Teatro Nacional."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Combina el monumento y las fachadas en una sola parada. Si tienes entradas para el Teatro Nacional, haz la vuelta por la plaza antes de la función."
         ]
       ],
       "history": "La antigua plaza de San Francisco tomó el nombre de Bolívar. La vinculación con el Congreso Anfictiónico de 1826 se entiende mejor al ubicar el Salón Bolívar en el conjunto vecino.",
       "guide": "Llega por Avenida B, rodea el monumento y sal por Calle 3a Este hacia el Teatro Nacional. Fíjate en cómo el campanario, la estatua y los balcones ocupan planos distintos. Para fotografiar la estatua con la iglesia al fondo, toma distancia desde la esquina opuesta.",
-      "managementNote": "La Alcaldía de Panamá interviene en el espacio público."
+      "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
+      "tip": "Combina el monumento y las fachadas en una sola parada. Si tienes entradas para el Teatro Nacional, haz la vuelta por la plaza antes de la función.",
+      "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
+      "tagline": "Un rincón cívico entre la iglesia franciscana y el Teatro Nacional"
     },
     "en": {
       "name": "Bolívar Square",
@@ -207,11 +252,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward National Theatre."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "See the monument and the facades in a single stop. If you have National Theatre tickets, circle the square before the performance."
         ]
       ],
       "history": "The former San Francisco square took Bolívar’s name. Find the hall in the adjoining complex to understand its link to the Congress of Panama in 1826.",
       "guide": "Arrive along Avenida B, circle the monument and leave via Calle 3a Este for the National Theatre. The bell tower, statue and balconies sit at different depths. Photograph the statue against the church from the far corner.",
-      "managementNote": "Panama City’s municipal government oversees work in the public space."
+      "managementNote": "Panama City’s municipal government oversees work in the public space.",
+      "tip": "See the monument and the facades in a single stop. If you have National Theatre tickets, circle the square before the performance.",
+      "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
+      "tagline": "A civic square between the Franciscan church and National Theatre"
     },
     "zh": {
       "name": "玻利瓦尔广场",
@@ -247,13 +303,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往国家剧院。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "雕像、教堂和宫殿可在一站看完。有国家剧院演出票，可在开演前先绕广场一圈。"
         ]
       ],
       "history": "这里原称圣方济各广场，后来以玻利瓦尔命名。找一找相邻建筑群中的玻利瓦尔厅，就能理解广场与 1826 年巴拿马会议的联系。",
       "guide": "从 B 大道进广场，绕纪念像一圈，再走东三街去国家剧院。细看钟楼、雕像和阳台的前后层次，站在教堂斜对角就能把它们带进同一张照片。",
-      "managementNote": "巴拿马城市政府负责这里的公共空间事务。"
+      "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
+      "tip": "雕像、教堂和宫殿可在一站看完。有国家剧院演出票，可在开演前先绕广场一圈。",
+      "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
+      "tagline": "在方济各会教堂与国家剧院之间读懂老城"
     },
-    "managementSource": "https://mupa.gob.pa/operativo-en-el-casco-antiguo-refuerza-el-orden-en-el-uso-de-espacios-publicos/"
+    "managementSource": "https://mupa.gob.pa/operativo-en-el-casco-antiguo-refuerza-el-orden-en-el-uso-de-espacios-publicos/",
+    "stayArea": "historic"
   },
   {
     "slug": "plaza-herrera",
@@ -295,11 +363,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza de Santa Ana."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Haz de Herrera el enlace entre San José y La Merced. Sigue por las aceras alrededor de la plaza cuando el centro tenga actividad."
         ]
       ],
       "history": "Antes llamada Plaza del Triunfo, la plaza recuerda hoy a Tomás Herrera, figura del Estado del Istmo del siglo XIX. La estatua ecuestre hace de referencia al llegar desde Santa Ana.",
       "guide": "Desde San José sigue Avenida A hacia el oeste. Rodea la estatua y mira cómo los edificios de esquina abren dos vistas distintas entre balcones. Para continuar, cruza hacia Avenida Central por La Merced y enlaza con Santa Ana.",
-      "managementNote": "La Alcaldía de Panamá interviene en el espacio público."
+      "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
+      "tip": "Haz de Herrera el enlace entre San José y La Merced. Sigue por las aceras alrededor de la plaza cuando el centro tenga actividad.",
+      "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
+      "tagline": "El monumento ecuestre que orienta el paseo hacia Santa Ana"
     },
     "en": {
       "name": "Herrera Square",
@@ -335,11 +414,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Santa Ana Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Use Herrera Square to connect San José and La Merced. Follow the pavements around the edge when there is activity in the centre."
         ]
       ],
       "history": "Once called Plaza del Triunfo, the square now commemorates Tomás Herrera, a figure of the nineteenth-century State of the Isthmus. His equestrian statue is the landmark on the approach from Santa Ana.",
       "guide": "Follow Avenida A west from San José. Walk around the statue and look at how the corner buildings frame two different views between the balconies. Continue past La Merced to Avenida Central for Santa Ana.",
-      "managementNote": "Panama City’s municipal government oversees work in the public space."
+      "managementNote": "Panama City’s municipal government oversees work in the public space.",
+      "tip": "Use Herrera Square to connect San José and La Merced. Follow the pavements around the edge when there is activity in the centre.",
+      "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
+      "tagline": "The equestrian landmark on the walk to Santa Ana"
     },
     "zh": {
       "name": "埃雷拉广场",
@@ -375,13 +465,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往圣安娜广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "用埃雷拉广场把圣若瑟和慈悲圣母两座教堂连起来。广场中央有活动时，沿四周人行道走。"
         ]
       ],
       "history": "广场旧称胜利广场，现纪念 19 世纪曾领导地峡国的托马斯·埃雷拉。从圣安娜方向走来，先看到的是他的骑马像。",
       "guide": "从圣若瑟教堂沿 A 大道向西，绕雕像看看转角楼房如何在阳台之间框出两条街景。下一站可经慈悲圣母教堂接中央大道，走到圣安娜。",
-      "managementNote": "巴拿马城市政府负责这里的公共空间事务。"
+      "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
+      "tip": "用埃雷拉广场把圣若瑟和慈悲圣母两座教堂连起来。广场中央有活动时，沿四周人行道走。",
+      "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
+      "tagline": "通往圣安娜步行线上的骑马雕像"
     },
-    "managementSource": "https://mupa.gob.pa/operativo-en-el-casco-antiguo-refuerza-el-orden-en-el-uso-de-espacios-publicos/"
+    "managementSource": "https://mupa.gob.pa/operativo-en-el-casco-antiguo-refuerza-el-orden-en-el-uso-de-espacios-publicos/",
+    "stayArea": "historic"
   },
   {
     "slug": "plaza-santa-ana",
@@ -423,11 +525,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Iglesia de Santa Ana."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Si llegas desde el Metro, recorre primero el tramo comercial de Avenida Central y descansa en la plaza antes de seguir hacia San Felipe."
         ]
       ],
       "history": "Santa Ana creció fuera del recinto amurallado de San Felipe. Su plaza conserva la relación entre templo, comercio y espacio vecinal que distinguía al antiguo arrabal.",
       "guide": "Desde La Merced sigue Avenida Central hasta que se abra el espacio de la plaza. Recorre el borde arbolado, busca el templete y cruza hacia el atrio de la iglesia. Encuadra las ramas, el templete y una fachada comercial para mostrar los usos que conviven aquí.",
-      "managementNote": "La Alcaldía de Panamá interviene en el espacio público."
+      "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
+      "tip": "Si llegas desde el Metro, recorre primero el tramo comercial de Avenida Central y descansa en la plaza antes de seguir hacia San Felipe.",
+      "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
+      "tagline": "Árboles, comercio y vida de barrio en la Avenida Central"
     },
     "en": {
       "name": "Santa Ana Square",
@@ -463,11 +576,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Santa Ana Church."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "If you arrive by Metro, walk the shopping stretch of Avenida Central first and rest in the square before continuing to San Felipe."
         ]
       ],
       "history": "Santa Ana grew outside the walled enclosure of San Felipe. Its square still shows the relationship between church, trade and neighbourhood life that shaped the district.",
       "guide": "Follow Avenida Central from La Merced until it opens into the square. Walk the tree-lined edge, find the bandstand and cross toward the church forecourt. Frame the branches, the bandstand and a shopfront together to show the different uses of the square.",
-      "managementNote": "Panama City’s municipal government oversees work in the public space."
+      "managementNote": "Panama City’s municipal government oversees work in the public space.",
+      "tip": "If you arrive by Metro, walk the shopping stretch of Avenida Central first and rest in the square before continuing to San Felipe.",
+      "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
+      "tagline": "Trees, trade and neighbourhood life on Avenida Central"
     },
     "zh": {
       "name": "圣安娜广场",
@@ -503,13 +627,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往圣安娜教堂。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "搭地铁来时，先走中央大道的商业段，再到广场树荫下歇脚，接着走向圣费利佩。"
         ]
       ],
       "history": "圣安娜是在圣费利佩城墙之外发展起来的街区。教堂、商业和邻里活动围着同一块空地，是旧时城外街区留下的格局。",
       "guide": "从慈悲圣母教堂沿中央大道走到街面豁然展开，沿树荫找凉亭，再穿过广场到教堂前。树枝、亭子和商铺同框，比只拍教堂更能交代这里的日常。",
-      "managementNote": "巴拿马城市政府负责这里的公共空间事务。"
+      "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
+      "tip": "搭地铁来时，先走中央大道的商业段，再到广场树荫下歇脚，接着走向圣费利佩。",
+      "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
+      "tagline": "中央大道上的树荫、商铺与邻里生活"
     },
-    "managementSource": "https://mupa.gob.pa/la-peatonal-vuelve-a-latir-con-la-recuperacion-de-su-historia/"
+    "managementSource": "https://mupa.gob.pa/la-peatonal-vuelve-a-latir-con-la-recuperacion-de-su-historia/",
+    "stayArea": "historic"
   },
   {
     "slug": "museo-del-canal",
@@ -551,11 +687,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza de la Independencia."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Adultos residentes USD 5; no residentes USD 15."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Empieza por los mapas y deja margen antes del último ingreso. Combina el museo con la catedral al salir, sin añadir otro traslado."
         ]
       ],
       "history": "El edificio de 1874 nació como hotel y fue utilizado por la compañía francesa del canal. El museo abrió en 1997, dos años antes de la transferencia del canal a Panamá.",
       "guide": "Dedica el primer tramo a los mapas y a distinguir la ruta de la obra francesa de las soluciones de ingeniería posteriores. Deja las fotografías y documentos del traspaso para el final. Al salir, cruza la plaza para fotografiar los balcones y ver el edificio entero.",
-      "managementNote": "Entidad a cargo: Patronato del Museo del Canal."
+      "managementNote": "Entidad a cargo: Patronato del Museo del Canal.",
+      "tip": "Empieza por los mapas y deja margen antes del último ingreso. Combina el museo con la catedral al salir, sin añadir otro traslado.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "La historia del canal dentro de un antiguo hotel de San Felipe"
     },
     "en": {
       "name": "Panama Canal Museum",
@@ -591,11 +738,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Independence Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Adults: USD 5 for residents and USD 15 for non-residents."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Start with the maps and leave some margin before last admission. Pair the museum with the cathedral on the way out, without another transfer."
         ]
       ],
       "history": "The 1874 building began as a hotel and was later used by the French canal company. The museum opened in 1997, two years before the canal’s transfer to Panama.",
       "guide": "Start with the maps and work out how the French project differed from later engineering solutions. Leave the transfer photographs and documents until the end. Afterward, cross the square for a full view of the balconies and facade.",
-      "managementNote": "The responsible institution is Canal Museum Board of Trustees."
+      "managementNote": "The responsible institution is Canal Museum Board of Trustees.",
+      "tip": "Start with the maps and leave some margin before last admission. Pair the museum with the cathedral on the way out, without another transfer.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "Canal history inside a former San Felipe hotel"
     },
     "zh": {
       "name": "巴拿马跨洋运河博物馆",
@@ -631,13 +789,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往独立广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "成人居民 5 美元，非居民 15 美元。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "留足末次入场前的余量，入馆先看地图。出馆顺路去同一广场的主教座堂，可以少安排一次交通。"
         ]
       ],
       "history": "1874 年建成的楼房原是一座旅馆，后来由法国运河公司使用。博物馆于 1997 年开放，两年后运河正式移交巴拿马。",
       "guide": "先读地图，分清法国方案与后续工程做法，再看移交运河的原始照片和文件。出馆后横过广场，正对整栋建筑拍一排排阳台。",
-      "managementNote": "管理或运营机构为运河博物馆理事会。"
+      "managementNote": "管理或运营机构为运河博物馆理事会。",
+      "tip": "留足末次入场前的余量，入馆先看地图。出馆顺路去同一广场的主教座堂，可以少安排一次交通。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "在圣费利佩旧旅馆里了解巴拿马运河"
     },
-    "managementSource": "https://museodelcanal.com/compra-boletos/"
+    "managementSource": "https://museodelcanal.com/compra-boletos/",
+    "stayArea": "historic"
   },
   {
     "slug": "catedral-metropolitana",
@@ -649,8 +819,8 @@
       "name": "Catedral Basílica Santa María la Antigua",
       "lead": "Las dos torres claras enmarcan una portada más oscura de piedra.",
       "detail": "Las dos torres claras enmarcan una portada más oscura de piedra. Recorre primero el exterior y, si el templo está abierto fuera del culto, entra por la nave central.",
-      "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
-      "cost": "",
+      "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones. El horario litúrgico indica misa dominical a las 12:00.",
+      "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -679,18 +849,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Museo del Canal."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Haz primero la parada exterior desde la plaza. Si la visita interior coincide con culto, continúa al Museo del Canal y vuelve después."
         ]
       ],
       "history": "Tras el traslado de la ciudad al actual Casco Antiguo, la catedral se levantó por etapas durante la época colonial. La portada de piedra y las torres claras conservan lecturas distintas de esa larga construcción.",
       "guide": "Cruza la Plaza de la Independencia hacia el eje del templo y mira primero las hornacinas sobre la entrada. Desde un extremo de la plaza se aprecia mejor la profundidad de las torres. Si hay culto, deja la visita interior para después.",
-      "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá."
+      "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá.",
+      "tip": "Haz primero la parada exterior desde la plaza. Si la visita interior coincide con culto, continúa al Museo del Canal y vuelve después.",
+      "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
+      "tagline": "Dos torres claras sobre el corazón cívico de San Felipe"
     },
     "en": {
       "name": "Metropolitan Cathedral of Panama City",
       "lead": "Two pale towers frame a darker stone doorway.",
       "detail": "Two pale towers frame a darker stone doorway. Look around the exterior first, then take the central aisle if the church is open to visitors between services.",
-      "access": "Active church. Check visiting hours and plan around services.",
-      "cost": "",
+      "access": "Active church. Check visiting hours and plan around services. The liturgy schedule lists Sunday Mass at 12:00.",
+      "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -719,18 +900,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Canal Museum."
+        ],
+        [
+          "What should I budget for admission?",
+          "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Make the exterior stop from the square first. If a service coincides with your interior visit, go to the Canal Museum and return afterward."
         ]
       ],
       "history": "After the city moved to today’s Casco Antiguo, the cathedral rose in stages during the colonial era. The stone doorway and pale towers reveal different parts of that long building campaign.",
       "guide": "Cross Independence Square along the cathedral’s central axis and look first at the niches above the doorway. From an edge of the square the depth of the towers is clearer. If a service is in progress, return later for the interior.",
-      "managementNote": "The local parish community of the Archdiocese of Panama oversees worship."
+      "managementNote": "The local parish community of the Archdiocese of Panama oversees worship.",
+      "tip": "Make the exterior stop from the square first. If a service coincides with your interior visit, go to the Canal Museum and return afterward.",
+      "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
+      "tagline": "Twin pale towers above the civic heart of San Felipe"
     },
     "zh": {
       "name": "圣玛丽亚主教座堂",
       "lead": "两座浅色钟塔夹着深色石砌门廊。",
       "detail": "两座浅色钟塔夹着深色石砌门廊。先看外墙，赶上礼拜以外的参观时段，再从中殿向前走。",
-      "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
-      "cost": "",
+      "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。 礼仪时间表列有周日 12:00 弥撒。",
+      "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -759,13 +951,26 @@
         [
           "可以和哪一站一起逛？",
           "接着前往运河博物馆。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "可免费从公共道路看外观。入内参观按教堂现场指引安排。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先从广场看外观。碰上礼拜，可先看运河博物馆，结束后再回教堂。"
         ]
       ],
       "history": "巴拿马城迁到今天的老城区后，主教座堂在殖民时期分阶段建成。石砌门廊和浅色双塔让人从不同角度读到这段漫长的建造史。",
       "guide": "从独立广场沿中轴线靠近，先看大门上方的壁龛。走到广场一端，更容易看清双塔的进深。正在举行礼仪时，先在广场看外观，结束后再入内。",
-      "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。"
+      "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。",
+      "tip": "先从广场看外观。碰上礼拜，可先看运河博物馆，结束后再回教堂。",
+      "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
+      "tagline": "俯瞰圣费利佩市政中心的浅色双塔"
     },
-    "managementSource": "https://www.iglesiascascoantiguo.org/"
+    "managementSource": "https://www.iglesiascascoantiguo.org/",
+    "stayArea": "historic",
+    "visitNotice": "https://www.iglesiascascoantiguo.org/liturgia/"
   },
   {
     "slug": "teatro-nacional",
@@ -807,11 +1012,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza Bolívar."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Según la función o visita programada."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Elige primero entre ver la fachada, hacer una visita programada o asistir a una función. Para las dos últimas, organiza el paseo por la plaza alrededor del horario de entrada."
         ]
       ],
       "history": "El teatro abrió en 1908, en los primeros años de la República. La sala conserva la tradición del teatro a la italiana con balcones superpuestos y el plafón pintado por Roberto Lewis.",
       "guide": "Llega desde Plaza Bolívar y mira la simetría de la fachada antes de entrar. En una visita programada, levanta primero la vista al techo y luego recorre con la mirada el arco del escenario y los palcos. Para una función, usa la entrada indicada en tu boleto.",
-      "managementNote": "Entidad a cargo: Ministerio de Cultura de Panamá."
+      "managementNote": "Entidad a cargo: Ministerio de Cultura de Panamá.",
+      "tip": "Elige primero entre ver la fachada, hacer una visita programada o asistir a una función. Para las dos últimas, organiza el paseo por la plaza alrededor del horario de entrada.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "Fachada republicana, palcos italianos y un techo pintado"
     },
     "en": {
       "name": "National Theatre of Panama",
@@ -847,11 +1063,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Bolívar Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Varies by performance or scheduled visit."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Decide whether you want to see the facade, take a scheduled visit or attend a performance. For the latter two, plan your square visit around the entry time."
         ]
       ],
       "history": "The theatre opened in 1908, in the early Republic. Its Italian-style auditorium has stacked balconies and a painted ceiling by Roberto Lewis.",
       "guide": "Approach from Bolívar Square and look for the symmetry of the facade. On a scheduled visit, look up at the ceiling before tracing the curve of the stage arch and boxes. For a performance, use the entrance shown on your ticket.",
-      "managementNote": "The responsible institution is Panama Ministry of Culture."
+      "managementNote": "The responsible institution is Panama Ministry of Culture.",
+      "tip": "Decide whether you want to see the facade, take a scheduled visit or attend a performance. For the latter two, plan your square visit around the entry time.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "A republican facade, Italian-style boxes and a painted ceiling"
     },
     "zh": {
       "name": "巴拿马国家剧院",
@@ -887,13 +1114,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往玻利瓦尔广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "按演出或参观项目收费。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先决定是看外观、参加安排好的参观，还是看演出。要进场，就围绕入场时间安排广场停留。"
         ]
       ],
       "history": "剧院于 1908 年、巴拿马建国初期开幕。意式观众厅层层叠起的包厢，与罗伯托·刘易斯绘制的天顶画，是室内的两个看点。",
       "guide": "从玻利瓦尔广场过来，先进门前观察立面的对称关系。赶上导览时先抬头看天顶，再沿舞台拱和包厢扫一圈；看演出则按票面指引进场。",
-      "managementNote": "管理或运营机构为巴拿马文化部。"
+      "managementNote": "管理或运营机构为巴拿马文化部。",
+      "tip": "先决定是看外观、参加安排好的参观，还是看演出。要进场，就围绕入场时间安排广场停留。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "共和国初期立面、意式包厢与彩绘天顶"
     },
-    "managementSource": "https://micultura.gob.pa/"
+    "managementSource": "https://micultura.gob.pa/",
+    "stayArea": "historic"
   },
   {
     "slug": "iglesia-san-jose",
@@ -906,7 +1145,7 @@
       "lead": "La portada sobria da paso al Altar de Oro, un retablo de madera tallada y dorada.",
       "detail": "La portada sobria da paso al Altar de Oro, un retablo de madera tallada y dorada. Entra por la nave principal y detente antes del presbiterio para abarcar el conjunto.",
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
-      "cost": "",
+      "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "Parroquia de San José",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -935,18 +1174,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza Herrera."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Si tu objetivo es el Altar de Oro, reserva la parada interior durante el paseo por Avenida A. Desde la entrada puedes continuar hacia Plaza Herrera."
         ]
       ],
       "history": "La iglesia pertenece a la tradición agustina y su retablo dorado es la pieza que organiza la visita. La historia popular sobre cómo se salvó el altar forma parte de la tradición oral del barrio.",
       "guide": "Entra por Avenida A cuando el templo esté abierto. Mira desde la nave central la sucesión de columnas y nichos del retablo; después cambia de lado para ver el relieve de la talla. Sal hacia Plaza Herrera por la misma avenida.",
-      "managementNote": "Entidad a cargo: Parroquia de San José."
+      "managementNote": "Entidad a cargo: Parroquia de San José.",
+      "tip": "Si tu objetivo es el Altar de Oro, reserva la parada interior durante el paseo por Avenida A. Desde la entrada puedes continuar hacia Plaza Herrera.",
+      "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
+      "tagline": "El Altar de Oro en el recorrido de Avenida A"
     },
     "en": {
       "name": "San José Church",
       "lead": "A plain entrance leads to the Golden Altar, a carved and gilded wooden altarpiece.",
       "detail": "A plain entrance leads to the Golden Altar, a carved and gilded wooden altarpiece. Walk up the main aisle and pause before the sanctuary to see it as a whole.",
       "access": "Active church. Check visiting hours and plan around services.",
-      "cost": "",
+      "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "San José Parish",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -975,18 +1225,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Herrera Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "If the Golden Altar is your priority, plan an interior stop on your Avenida A walk. Continue toward Herrera Square from the church entrance."
         ]
       ],
       "history": "The church belongs to the Augustinian tradition, and its gilded altarpiece is the focus of the visit. The story of how the altar was saved is part of the neighbourhood’s oral tradition.",
       "guide": "Enter from Avenida A when the church is open. From the central aisle, trace the columns and niches of the altarpiece, then change sides to see the depth of the carving. Continue to Herrera Square along the same avenue.",
-      "managementNote": "The responsible institution is San José Parish."
+      "managementNote": "The responsible institution is San José Parish.",
+      "tip": "If the Golden Altar is your priority, plan an interior stop on your Avenida A walk. Continue toward Herrera Square from the church entrance.",
+      "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
+      "tagline": "The Golden Altar on the Avenida A walking route"
     },
     "zh": {
       "name": "圣若瑟教堂",
       "lead": "朴素的门面后是木雕镀金的黄金祭坛。",
       "detail": "朴素的门面后是木雕镀金的黄金祭坛。沿中殿往前，到圣所前停一下，能看清整座祭坛的层次。",
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
-      "cost": "",
+      "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "圣若瑟堂区",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1015,13 +1276,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往埃雷拉广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "可免费从公共道路看外观。入内参观按教堂现场指引安排。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "想看黄金祭坛，就在 A 大道步行线里留一站进堂时间。教堂出来可继续走往埃雷拉广场。"
         ]
       ],
       "history": "这座教堂承袭奥斯定会传统，镀金祭坛是参观焦点。有关祭坛如何保存下来的故事，是街区代代相传的传说。",
       "guide": "开放时从 A 大道入内，站在中殿看祭坛上排列的柱子和壁龛，再换到侧边看木雕的起伏。出来沿同一条大道前往埃雷拉广场。",
-      "managementNote": "管理或运营机构为圣若瑟堂区。"
+      "managementNote": "管理或运营机构为圣若瑟堂区。",
+      "tip": "想看黄金祭坛，就在 A 大道步行线里留一站进堂时间。教堂出来可继续走往埃雷拉广场。",
+      "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
+      "tagline": "沿 A 大道步行去看黄金祭坛"
     },
-    "managementSource": "https://www.iglesiascascoantiguo.org/"
+    "managementSource": "https://www.iglesiascascoantiguo.org/",
+    "stayArea": "historic"
   },
   {
     "slug": "iglesia-la-merced",
@@ -1033,8 +1306,8 @@
       "name": "Iglesia de Nuestra Señora de la Merced",
       "lead": "Mira de cerca los bloques de la portada.",
       "detail": "Mira de cerca los bloques de la portada. La fachada de piedra llegó desde la ciudad anterior a la fundación del Casco Antiguo, y su traslado enlaza los dos centros históricos.",
-      "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
-      "cost": "",
+      "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones. La parroquia publica misas a las 07:00 y 17:00 de lunes a sábado, y a las 07:00, 09:00, 11:00, 13:00 y 17:00 el domingo.",
+      "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "Obra Mercedaria de Panamá",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1063,18 +1336,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Museo de la Mola."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Compara la portada con el resto del edificio antes de entrar. Si también vas al museo religioso, organiza esa visita por su propio horario."
         ]
       ],
       "history": "La portada fue trasladada piedra por piedra desde Panamá Viejo a la nueva ciudad. Por eso una visita al Casco permite reconocer material de la primera capital sin salir de San Felipe.",
       "guide": "Desde Plaza Herrera toma Avenida Central y detente frente a la entrada. Busca las juntas y el desgaste del frente antiguo, luego compara esa textura con los muros laterales. Pregunta en la iglesia por el horario del museo si también quieres ver sus piezas religiosas.",
-      "managementNote": "Entidad a cargo: Obra Mercedaria de Panamá."
+      "managementNote": "Entidad a cargo: Obra Mercedaria de Panamá.",
+      "tip": "Compara la portada con el resto del edificio antes de entrar. Si también vas al museo religioso, organiza esa visita por su propio horario.",
+      "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
+      "tagline": "Una portada de piedra trasladada desde Panamá Viejo"
     },
     "en": {
       "name": "Church of La Merced",
       "lead": "Look closely at the blocks around the doorway.",
       "detail": "Look closely at the blocks around the doorway. The stone facade came from the city that preceded Casco Antiguo, linking Panama’s two historic centres.",
-      "access": "Active church. Check visiting hours and plan around services.",
-      "cost": "",
+      "access": "Active church. Check visiting hours and plan around services. Parish Mass is listed at 07:00 and 17:00 Monday to Saturday, and 07:00, 09:00, 11:00, 13:00 and 17:00 on Sundays.",
+      "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "Mercedarian Order of Panama",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1103,18 +1387,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Mola Museum."
+        ],
+        [
+          "What should I budget for admission?",
+          "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Compare the entrance front with the rest of the building before going inside. If you also plan to visit the religious museum, check its separate schedule."
         ]
       ],
       "history": "The facade was moved stone by stone from Panamá Viejo to the new city. That makes it possible to see fabric from the first capital without leaving San Felipe.",
       "guide": "From Herrera Square, take Avenida Central and stop across from the entrance. Look for joints and weathering on the old front, then compare it with the side walls. Ask at the church about museum hours if you want to see the religious collection as well.",
-      "managementNote": "The responsible institution is Mercedarian Order of Panama."
+      "managementNote": "The responsible institution is Mercedarian Order of Panama.",
+      "tip": "Compare the entrance front with the rest of the building before going inside. If you also plan to visit the religious museum, check its separate schedule.",
+      "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
+      "tagline": "A stone facade carried from Panamá Viejo"
     },
     "zh": {
       "name": "慈悲圣母教堂",
       "lead": "近看门廊的石块。",
       "detail": "近看门廊的石块。这面石立面从巴拿马旧城迁来，把今天看到的两个历史城区连在了一起。",
-      "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
-      "cost": "",
+      "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。 堂区公布的弥撒为周一至周六 07:00、17:00，周日 07:00、09:00、11:00、13:00、17:00。",
+      "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "巴拿马慈悲圣母会",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1143,13 +1438,26 @@
         [
           "可以和哪一站一起逛？",
           "接着前往莫拉织艺博物馆。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "可免费从公共道路看外观。入内参观按教堂现场指引安排。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "进堂前先对比正门石立面和其余墙体。若要看宗教展馆，按附馆自己的时段另留时间。"
         ]
       ],
       "history": "这座教堂的石立面是从巴拿马旧城逐块拆运到新城的。在圣费利佩散步时，就能直接看到首座都城留下的建材。",
       "guide": "从埃雷拉广场接中央大道，停在入口对面看石块接缝和磨损，再与侧墙对照。若想看宗教藏品，可进门询问附设博物馆的开放时段。",
-      "managementNote": "管理或运营机构为巴拿马慈悲圣母会。"
+      "managementNote": "管理或运营机构为巴拿马慈悲圣母会。",
+      "tip": "进堂前先对比正门石立面和其余墙体。若要看宗教展馆，按附馆自己的时段另留时间。",
+      "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
+      "tagline": "从巴拿马旧城迁来的石立面"
     },
-    "managementSource": "https://www.iglesiascascoantiguo.org/"
+    "managementSource": "https://www.iglesiascascoantiguo.org/",
+    "stayArea": "historic",
+    "visitNotice": "https://www.iglesiascascoantiguo.org/liturgia/"
   },
   {
     "slug": "iglesia-san-francisco",
@@ -1162,7 +1470,7 @@
       "lead": "La iglesia cierra un lado de Plaza Bolívar con una torre alta que se ve desde las calles cercanas.",
       "detail": "La iglesia cierra un lado de Plaza Bolívar con una torre alta que se ve desde las calles cercanas. Acércate al portal tras cruzar la plaza para distinguir el templo del conjunto cívico contiguo.",
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
-      "cost": "",
+      "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1191,18 +1499,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza Bolívar."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Esta parada funciona bien desde la plaza y con poco tiempo. Añade el interior cuando el templo reciba visitantes, y deja libre la entrada al tomar fotos."
         ]
       ],
       "history": "La iglesia recuerda el conjunto franciscano que dio nombre a la plaza antes de que pasara a llamarse Plaza Bolívar. El complejo histórico de la manzana se relaciona también con el actual Palacio Bolívar.",
       "guide": "Cruza la plaza hacia la entrada y mira la torre desde la base; desde la esquina del Teatro Nacional se aprecia su altura respecto al resto del conjunto. Continúa a pie hacia la Cancillería, dejando libre el acceso al templo.",
-      "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá."
+      "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá.",
+      "tip": "Esta parada funciona bien desde la plaza y con poco tiempo. Añade el interior cuando el templo reciba visitantes, y deja libre la entrada al tomar fotos.",
+      "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
+      "tagline": "El campanario que mira a Plaza Bolívar"
     },
     "en": {
       "name": "Church of San Francisco de Asís",
       "lead": "The church closes off one side of Bolívar Square with a tall tower visible from the approach streets.",
       "detail": "The church closes off one side of Bolívar Square with a tall tower visible from the approach streets. Cross the square to distinguish its doorway from the adjacent civic buildings.",
       "access": "Active church. Check visiting hours and plan around services.",
-      "cost": "",
+      "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1231,18 +1550,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Bolívar Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "This works as a short stop from the square. Add the interior when the church receives visitors, and keep its doorway clear while taking pictures."
         ]
       ],
       "history": "The church recalls the Franciscan complex that gave the square its name before it became Bolívar Square. The historic block also includes the complex now known as Bolívar Palace.",
       "guide": "Cross the square to look up from the foot of the bell tower. From the National Theatre corner, compare its height with neighbouring buildings. Walk on toward the Foreign Ministry, keeping the church entrance clear.",
-      "managementNote": "The local parish community of the Archdiocese of Panama oversees worship."
+      "managementNote": "The local parish community of the Archdiocese of Panama oversees worship.",
+      "tip": "This works as a short stop from the square. Add the interior when the church receives visitors, and keep its doorway clear while taking pictures.",
+      "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
+      "tagline": "The bell tower overlooking Bolívar Square"
     },
     "zh": {
       "name": "圣方济各教堂",
       "lead": "教堂的高塔立在玻利瓦尔广场一侧，从附近街道就能看到。",
       "detail": "教堂的高塔立在玻利瓦尔广场一侧，从附近街道就能看到。横穿广场走到门边，可以分清教堂和相邻的公共建筑。",
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
-      "cost": "",
+      "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1271,13 +1601,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往玻利瓦尔广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "可免费从公共道路看外观。入内参观按教堂现场指引安排。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "从广场看外观，短暂停留便能看清钟塔。教堂接待参观时再入内，拍照时为进出的人留出通道。"
         ]
       ],
       "history": "广场改称玻利瓦尔广场前，名字来自这里的方济各会建筑群。相邻的玻利瓦尔宫也与这座历史街坊相连。",
       "guide": "穿过广场，从钟塔近处向上看，再到国家剧院街角对比钟塔和邻楼的高度。往外交部方向继续走时，把教堂入口留给进出的人。",
-      "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。"
+      "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。",
+      "tip": "从广场看外观，短暂停留便能看清钟塔。教堂接待参观时再入内，拍照时为进出的人留出通道。",
+      "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
+      "tagline": "面对玻利瓦尔广场的钟塔"
     },
-    "managementSource": "https://www.iglesiascascoantiguo.org/"
+    "managementSource": "https://www.iglesiascascoantiguo.org/",
+    "stayArea": "historic"
   },
   {
     "slug": "iglesia-santa-ana",
@@ -1290,7 +1632,7 @@
       "lead": "El templo mira a la plaza del mismo nombre.",
       "detail": "El templo mira a la plaza del mismo nombre. Detente en el atrio después de atravesar la Avenida Central y observa cómo el campanario sobresale sobre el barrio comercial.",
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
-      "cost": "",
+      "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1319,18 +1661,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza Herrera."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Mira la torre desde la plaza antes de cruzar. Después puedes retomar Avenida Central hacia el Metro sin volver por San Felipe."
         ]
       ],
       "history": "El templo se desarrolló en el antiguo arrabal de Santa Ana y dio a la plaza vecina su referencia religiosa. Está protegido como parte del patrimonio histórico del Casco Antiguo.",
       "guide": "Frente al atrio, observa la relación entre el campanario, la portada y la escala de los edificios comerciales. Después vuelve bajo los árboles de la plaza para encuadrar el conjunto desde más lejos. Si hay celebración, reserva el interior para otro momento.",
-      "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá."
+      "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá.",
+      "tip": "Mira la torre desde la plaza antes de cruzar. Después puedes retomar Avenida Central hacia el Metro sin volver por San Felipe.",
+      "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
+      "tagline": "El templo que da escala al antiguo arrabal"
     },
     "en": {
       "name": "Santa Ana Church",
       "lead": "The church faces its namesake square.",
       "detail": "The church faces its namesake square. Pause in front after walking Avenida Central and look up at the bell tower rising above the busy shopping area.",
       "access": "Active church. Check visiting hours and plan around services.",
-      "cost": "",
+      "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1359,18 +1712,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Herrera Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Look at the tower from the square before crossing. Then rejoin Avenida Central toward the Metro without retracing your steps through San Felipe."
         ]
       ],
       "history": "The church developed in the old Santa Ana suburb and became the religious landmark of its square. It is protected as part of the Casco Antiguo historic ensemble.",
       "guide": "From the forecourt, compare the bell tower and doorway with the scale of the commercial buildings. Go back under the trees for a wider view. If there is a service, leave your interior visit for later.",
-      "managementNote": "The local parish community of the Archdiocese of Panama oversees worship."
+      "managementNote": "The local parish community of the Archdiocese of Panama oversees worship.",
+      "tip": "Look at the tower from the square before crossing. Then rejoin Avenida Central toward the Metro without retracing your steps through San Felipe.",
+      "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
+      "tagline": "The church that anchors the former suburb of Santa Ana"
     },
     "zh": {
       "name": "圣安娜教堂",
       "lead": "教堂正对同名广场。",
       "detail": "教堂正对同名广场。沿中央大道走到教堂前，抬头就能看到钟楼从热闹的商业街上方探出来。",
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
-      "cost": "",
+      "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1399,13 +1763,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往埃雷拉广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "可免费从公共道路看外观。入内参观按教堂现场指引安排。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先在广场看塔楼，再横穿到教堂。看完右接中央大道往地铁方向走，无需折回圣费利佩。"
         ]
       ],
       "history": "教堂成长于旧时的圣安娜城郊，成为同名广场的宗教地标，也是巴拿马老城区受保护的一部分。",
       "guide": "站在门前看钟塔、入口和周边商楼的尺度差异，再退回广场树下拍完整立面。遇到礼仪活动，先看外观，稍后再进堂。",
-      "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。"
+      "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。",
+      "tip": "先在广场看塔楼，再横穿到教堂。看完接上中央大道往地铁方向走，无需折回圣费利佩。",
+      "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
+      "tagline": "勾勒圣安娜旧城郊格局的堂区教堂"
     },
-    "managementSource": "https://sicultura.gob.pa/espacios-culturales/monumentos-sitios-declarados-patrimonio/conjunto-monumental-historico-del-casco-antiguo-de-la-ciudad-de-panama"
+    "managementSource": "https://sicultura.gob.pa/espacios-culturales/monumentos-sitios-declarados-patrimonio/conjunto-monumental-historico-del-casco-antiguo-de-la-ciudad-de-panama",
+    "stayArea": "historic"
   },
   {
     "slug": "convento-santo-domingo",
@@ -1418,7 +1794,7 @@
       "lead": "Mira el perfil bajo del Arco Chato dentro de las ruinas del convento.",
       "detail": "Mira el perfil bajo del Arco Chato dentro de las ruinas del convento. Haz la vuelta por la esquina para ver desde otro ángulo cuánto espacio salva el arco entre los muros.",
       "access": "Observación exterior desde la acera. Respeta los cierres y las vallas.",
-      "cost": "Gratis",
+      "cost": "Vista exterior gratuita desde la vía pública.",
       "manager": "",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1447,18 +1823,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Iglesia de San José."
+        ],
+        [
+          "¿Necesito entrada para la parada exterior?",
+          "Vista exterior gratuita desde la vía pública."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Haz dos paradas cortas desde la acera, primero frente al arco y luego en la esquina lateral. La segunda vista permite entender el grosor de los muros."
         ]
       ],
       "history": "Las ruinas conservan parte del convento dominico colonial. Su arco rebajado de ladrillo salvaba más de once metros y sostenía el coro elevado de la iglesia.",
       "guide": "Desde Avenida A mira el arco de frente y luego toma Calle 3a Oeste para ver el grosor de los muros. Busca el arranque del arco a ambos lados: ahí se lee con mayor claridad la baja altura de la curva. Mantente en las áreas abiertas y continúa hacia la plaza principal.",
-      "managementNote": "El Ministerio de Cultura y el Ministerio de Gobierno participan en la restauración del Arco Chato."
+      "managementNote": "El Ministerio de Cultura y el Ministerio de Gobierno participan en la restauración del Arco Chato.",
+      "tip": "Haz dos paradas cortas desde la acera, primero frente al arco y luego en la esquina lateral. La segunda vista permite entender el grosor de los muros.",
+      "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
+      "tagline": "Un arco rebajado de ladrillo entre ruinas dominicas"
     },
     "en": {
       "name": "Santo Domingo Convent and Arco Chato",
       "lead": "Look for the low profile of Arco Chato inside the convent ruins.",
       "detail": "Look for the low profile of Arco Chato inside the convent ruins. Walk around the corner for another view of how far the shallow arch spans between the walls.",
       "access": "View from the pavement. Follow barriers and closures along the site.",
-      "cost": "Free",
+      "cost": "Free exterior viewing from public space.",
       "manager": "",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1487,18 +1874,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward San José Church."
+        ],
+        [
+          "Do I need a ticket for the exterior stop?",
+          "Free exterior viewing from public space."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Make two short pavement stops, first facing the arch and then at the side corner. The second view shows the thickness of the walls."
         ]
       ],
       "history": "The ruins preserve part of the colonial Dominican convent. Its shallow brick arch spanned more than eleven metres and supported the church’s upper choir.",
       "guide": "Look at the arch head-on from Avenida A, then take Calle 3a Oeste to see the thickness of the walls. Find the springing on both sides to make out the low rise of the curve. Keep to the open areas and continue toward the main square.",
-      "managementNote": "The Ministry of Culture and the Ministry of Government are involved in restoring Arco Chato."
+      "managementNote": "The Ministry of Culture and the Ministry of Government are involved in restoring Arco Chato.",
+      "tip": "Make two short pavement stops, first facing the arch and then at the side corner. The second view shows the thickness of the walls.",
+      "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
+      "tagline": "A shallow brick arch among Dominican ruins"
     },
     "zh": {
       "name": "圣多明各修道院遗址与平拱",
       "lead": "在修道院遗址里找那道很平的石拱。",
       "detail": "在修道院遗址里找那道很平的石拱。沿街转过拐角换个角度，就能看清拱跨过了多宽的空间。",
       "access": "可在人行道看外观，按现场围栏和封闭提示通行。",
-      "cost": "免费",
+      "cost": "从公共区域看外观免费。",
       "manager": "",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1527,13 +1925,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往圣若瑟教堂。"
+        ],
+        [
+          "只看外观需要买票吗？",
+          "从公共区域看外观免费。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "在人行道上停两次，先正看平拱，再走到侧面街角。第二个角度能看清墙有多厚。"
         ]
       ],
       "history": "遗址保存了殖民时期道明会修道院的一部分。低弧形砖拱的跨度超过 11 米，原本用来支撑教堂上方的唱诗席。",
       "guide": "先在 A 大道正看拱形，再转入西三街观察墙体厚度。找出两端起拱的位置，就能看清拱顶只升高了一小段。在开放区域观看后，可继续往独立广场走。",
-      "managementNote": "巴拿马文化部与政府事务部共同参与平拱遗址修复。"
+      "managementNote": "巴拿马文化部与政府事务部共同参与平拱遗址修复。",
+      "tip": "在人行道上停两次，先正看平拱，再走到侧面街角。第二个角度能看清墙有多厚。",
+      "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
+      "tagline": "殖民时期道明会修道院遗址里的低弧砖拱"
     },
-    "managementSource": "https://micultura.gob.pa/2025/04/21/panama-da-inicio-a-la-restauracion-del-arco-chato-en-casco-antiguo/"
+    "managementSource": "https://micultura.gob.pa/2025/04/21/panama-da-inicio-a-la-restauracion-del-arco-chato-en-casco-antiguo/",
+    "stayArea": "historic"
   },
   {
     "slug": "palacio-bolivar",
@@ -1546,7 +1956,7 @@
       "lead": "El conjunto alberga la Cancillería y el Salón Bolívar, asociado al Congreso Anfictiónico de 1826.",
       "detail": "El conjunto alberga la Cancillería y el Salón Bolívar, asociado al Congreso Anfictiónico de 1826. Desde la plaza puedes leer la relación con el antiguo conjunto franciscano.",
       "access": "Visita exterior desde la vía pública; consulta con la institución antes de planificar un ingreso.",
-      "cost": "Gratis",
+      "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Ministerio de Relaciones Exteriores",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1575,18 +1985,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Iglesia de San Francisco de Asís."
+        ],
+        [
+          "¿Necesito entrada para la parada exterior?",
+          "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Dedica unos minutos a ubicar el Salón Bolívar en el conjunto. Para un paseo sin reserva, centra la visita en la relación entre palacio, iglesia y plaza."
         ]
       ],
       "history": "El Salón Bolívar ocupa parte del antiguo conjunto franciscano y está ligado al Congreso Anfictiónico de 1826. En la actualidad el complejo es sede del Ministerio de Relaciones Exteriores.",
       "guide": "Empieza en la plaza para ver el palacio junto a la iglesia y confirma allí qué acceso corresponde a la Cancillería. Si piensas entrar al salón, consulta con el ministerio antes de ir. Para una visita exterior, fotografía desde la plaza sin ocupar el paso de la entrada.",
-      "managementNote": "Entidad a cargo: Ministerio de Relaciones Exteriores."
+      "managementNote": "Entidad a cargo: Ministerio de Relaciones Exteriores.",
+      "tip": "Dedica unos minutos a ubicar el Salón Bolívar en el conjunto. Para un paseo sin reserva, centra la visita en la relación entre palacio, iglesia y plaza.",
+      "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
+      "tagline": "El conjunto franciscano ligado al Congreso de 1826"
     },
     "en": {
       "name": "Bolívar Palace",
       "lead": "The complex houses the foreign ministry and Salón Bolívar, associated with the 1826 Congress of Panama.",
       "detail": "The complex houses the foreign ministry and Salón Bolívar, associated with the 1826 Congress of Panama. From the square, you can see how it relates to the former Franciscan complex.",
       "access": "View the exterior from public space. Contact the institution before planning to go inside.",
-      "cost": "Free",
+      "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Ministry of Foreign Affairs",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1615,18 +2036,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Church of San Francisco de Asís."
+        ],
+        [
+          "Do I need a ticket for the exterior stop?",
+          "Free exterior viewing from public space. Check with the institution about interior visits."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Spend a few minutes locating Bolívar Hall within the complex. For a walk without a booking, focus on the relationship between palace, church and square."
         ]
       ],
       "history": "The Bolívar Hall is part of the former Franciscan complex and is associated with the 1826 Congress of Panama. Today the complex houses the Ministry of Foreign Affairs.",
       "guide": "Start in the square to see the palace alongside the church and identify the Foreign Ministry entrance. Check with the ministry before planning a visit to the hall. For a facade photo, stay in the square and leave the entrance clear.",
-      "managementNote": "The responsible institution is Ministry of Foreign Affairs."
+      "managementNote": "The responsible institution is Ministry of Foreign Affairs.",
+      "tip": "Spend a few minutes locating Bolívar Hall within the complex. For a walk without a booking, focus on the relationship between palace, church and square.",
+      "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
+      "tagline": "The Franciscan complex linked to the Congress of 1826"
     },
     "zh": {
       "name": "玻利瓦尔宫",
       "lead": "外交部所在的建筑群里有玻利瓦尔厅，与 1826 年的巴拿马会议有关。",
       "detail": "外交部所在的建筑群里有玻利瓦尔厅，与 1826 年的巴拿马会议有关。从广场看过去，还能看出它与旧方济各会建筑的关系。",
       "access": "可从公共道路看外观，计划入内前请联系主管机构。",
-      "cost": "免费",
+      "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马外交部",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1655,13 +2087,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往圣方济各教堂。"
+        ],
+        [
+          "只看外观需要买票吗？",
+          "从公共道路看外观免费。入内参观请向管理机构查询。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先辨认玻利瓦尔厅在建筑群里的位置。普通步行游览可聚焦宫殿、教堂与广场的关系。"
         ]
       ],
       "history": "玻利瓦尔厅在旧方济各会建筑群内，与 1826 年召开的巴拿马会议相关。这里如今是巴拿马外交部所在地。",
       "guide": "先在广场辨认宫殿和教堂的相对位置，再确认外交部入口。想进会议厅，出门前先查询外交部安排；只看外观时，在广场侧取景并让出入口。",
-      "managementNote": "管理或运营机构为巴拿马外交部。"
+      "managementNote": "管理或运营机构为巴拿马外交部。",
+      "tip": "先辨认玻利瓦尔厅在建筑群里的位置。普通步行游览可聚焦宫殿、教堂与广场的关系。",
+      "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
+      "tagline": "与 1826 年巴拿马会议相连的方济各会建筑群"
     },
-    "managementSource": "https://mire.gob.pa/"
+    "managementSource": "https://mire.gob.pa/",
+    "stayArea": "historic"
   },
   {
     "slug": "palacio-de-las-garzas",
@@ -1674,7 +2118,7 @@
       "lead": "El palacio presidencial mira hacia la bahía.",
       "detail": "El palacio presidencial mira hacia la bahía. Es una parada para leer el Casco como sede de gobierno: observa la fachada desde la vía pública donde lo permita el perímetro de seguridad.",
       "access": "Visita exterior desde la vía pública; consulta con la institución antes de planificar un ingreso.",
-      "cost": "Gratis",
+      "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Presidencia de la República",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1703,18 +2147,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza Bolívar."
+        ],
+        [
+          "¿Necesito entrada para la parada exterior?",
+          "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Toma el palacio como una parada exterior de paso. Si hay un desvío señalizado, enlaza de nuevo con Avenida B y sigue hacia Plaza Bolívar."
         ]
       ],
       "history": "El palacio presidencial ocupa un conjunto remodelado en el siglo XX frente a la bahía. Su nombre alude a las garzas asociadas al patio, que forma parte de un recinto de gobierno.",
       "guide": "Desde Plaza Bolívar baja hacia Avenida Eloy Alfaro y observa los balcones y la galería exterior desde la vía pública donde esté habilitada. Si hay un perímetro de seguridad, vuelve por Avenida B hacia la plaza; el tramo exterior se visita sin esperar un acceso interior.",
-      "managementNote": "Entidad a cargo: Presidencia de la República."
+      "managementNote": "Entidad a cargo: Presidencia de la República.",
+      "tip": "Toma el palacio como una parada exterior de paso. Si hay un desvío señalizado, enlaza de nuevo con Avenida B y sigue hacia Plaza Bolívar.",
+      "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
+      "tagline": "El frente de la sede presidencial sobre la bahía"
     },
     "en": {
       "name": "Palace of the Herons",
       "lead": "The presidential palace faces the bay.",
       "detail": "The presidential palace faces the bay. See how the old quarter still serves as a seat of government by viewing the facade from public space wherever the security perimeter allows.",
       "access": "View the exterior from public space. Contact the institution before planning to go inside.",
-      "cost": "Free",
+      "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Office of the President",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1743,18 +2198,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Bolívar Square."
+        ],
+        [
+          "Do I need a ticket for the exterior stop?",
+          "Free exterior viewing from public space. Check with the institution about interior visits."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Use the palace as an exterior stop along the walk. Follow any posted detour back to Avenida B and continue toward Bolívar Square."
         ]
       ],
       "history": "The presidential palace occupies a complex remodelled in the twentieth century on the bay. Its name refers to the herons associated with its courtyard, part of a working government compound.",
       "guide": "Walk down from Bolívar Square to Avenida Eloy Alfaro and look at the balconies and exterior arcade from the open public street. If a security perimeter is in place, return via Avenida B to the square. Plan this stop around the public exterior.",
-      "managementNote": "The responsible institution is Office of the President."
+      "managementNote": "The responsible institution is Office of the President.",
+      "tip": "Use the palace as an exterior stop along the walk. Follow any posted detour back to Avenida B and continue toward Bolívar Square.",
+      "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
+      "tagline": "The presidential palace frontage on the bay"
     },
     "zh": {
       "name": "白鹭宫",
       "lead": "总统府面朝海湾，提醒人们老城也是今天的政务中心。",
       "detail": "总统府面朝海湾，提醒人们老城也是今天的政务中心。沿公共道路走到安保范围允许的位置，就能看它的外立面。",
       "access": "可从公共道路看外观，计划入内前请联系主管机构。",
-      "cost": "免费",
+      "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马总统府",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1783,13 +2249,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往玻利瓦尔广场。"
+        ],
+        [
+          "只看外观需要买票吗？",
+          "从公共道路看外观免费。入内参观请向管理机构查询。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "把白鹭宫安排为顺路看外观的一站。遇到标示绕行时，接回 B 大道，继续前往玻利瓦尔广场。"
         ]
       ],
       "history": "总统府建筑群面朝海湾，20 世纪经历过改建。白鹭宫的名字来自庭院里的白鹭，庭院属于政务区域。",
       "guide": "从玻利瓦尔广场下行到埃洛伊·阿尔法罗大道，在开放路段观察阳台和外廊。如有安保围栏，就沿 B 大道回广场，按外观停留安排这站。",
-      "managementNote": "管理或运营机构为巴拿马总统府。"
+      "managementNote": "管理或运营机构为巴拿马总统府。",
+      "tip": "把白鹭宫安排为顺路看外观的一站。遇到标示绕行时，接回 B 大道，继续前往玻利瓦尔广场。",
+      "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
+      "tagline": "面朝巴拿马湾的总统府外廊"
     },
-    "managementSource": "https://www.presidencia.gob.pa/"
+    "managementSource": "https://www.presidencia.gob.pa/",
+    "stayArea": "historic"
   },
   {
     "slug": "casa-gongora",
@@ -1802,7 +2280,7 @@
       "lead": "Esta casa colonial conserva un frente doméstico en un tramo de edificios institucionales.",
       "detail": "Esta casa colonial conserva un frente doméstico en un tramo de edificios institucionales. Mira las ventanas, el balcón y el ritmo estrecho de la fachada antes de seguir hacia el teatro.",
       "access": "Observación exterior desde la acera. Respeta los cierres y las vallas.",
-      "cost": "Gratis",
+      "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Municipio de Panamá",
       "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
       "route": [
@@ -1831,18 +2309,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Teatro Nacional."
+        ],
+        [
+          "¿Necesito entrada para la parada exterior?",
+          "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Primero observa el frente completo desde enfrente y luego cambia al ángulo de esquina. Así se distingue la profundidad de la casa en la manzana."
         ]
       ],
       "history": "Esta casa dieciochesca conserva la escala de una residencia colonial en una calle de edificios públicos. El Municipio de Panamá la ha recuperado como inmueble patrimonial.",
       "guide": "Colócate en la acera opuesta de Avenida Central para ver el balcón corrido con sus apoyos. Camina unos pasos hacia Calle 4a Este y compara lo estrecho de la fachada con la profundidad de la casa. La ruta continúa hacia el Teatro Nacional o hacia Plaza de la Independencia.",
-      "managementNote": "Entidad a cargo: Municipio de Panamá."
+      "managementNote": "Entidad a cargo: Municipio de Panamá.",
+      "tip": "Primero observa el frente completo desde enfrente y luego cambia al ángulo de esquina. Así se distingue la profundidad de la casa en la manzana.",
+      "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
+      "tagline": "Una casa colonial que aún conserva la escala doméstica"
     },
     "en": {
       "name": "Casa Góngora",
       "lead": "This colonial house preserves a domestic frontage amid the old quarter’s civic buildings.",
       "detail": "This colonial house preserves a domestic frontage amid the old quarter’s civic buildings. Look at the windows, balcony and narrow proportions on your way to the theatre.",
       "access": "View from the pavement. Follow barriers and closures along the site.",
-      "cost": "Free",
+      "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Municipality of Panama City",
       "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
       "route": [
@@ -1871,18 +2360,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward National Theatre."
+        ],
+        [
+          "Do I need a ticket for the exterior stop?",
+          "Free exterior viewing from public space. Check with the institution about interior visits."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Start across the street with a full view of the front, then move to the corner. The change in angle reveals how far the house extends into the block."
         ]
       ],
       "history": "This eighteenth-century house preserves the scale of a colonial residence on a street of civic buildings. Panama City has worked to restore it as a heritage property.",
       "guide": "Stand across Avenida Central to see the continuous balcony and its supports. Move a few steps toward Calle 4a Este to compare the narrow front with the depth of the house. Continue toward either the National Theatre or Independence Square.",
-      "managementNote": "The responsible institution is Municipality of Panama City."
+      "managementNote": "The responsible institution is Municipality of Panama City.",
+      "tip": "Start across the street with a full view of the front, then move to the corner. The change in angle reveals how far the house extends into the block.",
+      "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
+      "tagline": "A colonial house that retains its domestic scale"
     },
     "zh": {
       "name": "贡戈拉故居",
       "lead": "在一段公共建筑密集的街上，这栋殖民时期民居保留着住宅的尺度。",
       "detail": "在一段公共建筑密集的街上，这栋殖民时期民居保留着住宅的尺度。去剧院之前，停下来看看窄窄的立面、窗格和阳台。",
       "access": "可在人行道看外观，按现场围栏和封闭提示通行。",
-      "cost": "免费",
+      "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马城市政府",
       "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
       "route": [
@@ -1911,13 +2411,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往国家剧院。"
+        ],
+        [
+          "只看外观需要买票吗？",
+          "从公共道路看外观免费。入内参观请向管理机构查询。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先从正对面看整栋立面，再到街角斜看，更容易辨认房屋在街坊里的进深。"
         ]
       ],
       "history": "这栋 18 世纪民宅至今保留殖民住宅的尺度，在周边公共建筑之间很容易辨认。巴拿马城市政府曾对这座历史建筑开展修复。",
       "guide": "站在中央大道对面，先看长阳台和支撑构件，再向东四街挪几步，比较窄立面与房屋进深。看完可继续走国家剧院或独立广场。",
-      "managementNote": "管理或运营机构为巴拿马城市政府。"
+      "managementNote": "管理或运营机构为巴拿马城市政府。",
+      "tip": "先从正对面看整栋立面，再到街角斜看，更容易辨认房屋在街坊里的进深。",
+      "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
+      "tagline": "老城公共建筑之间的一座殖民时期民宅"
     },
-    "managementSource": "https://mupa.gob.pa/46731-2/"
+    "managementSource": "https://mupa.gob.pa/46731-2/",
+    "stayArea": "historic"
   },
   {
     "slug": "museo-de-la-mola",
@@ -1959,11 +2471,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Iglesia de la Merced."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Alterna una pieza geométrica y una figurativa. Mira primero la composición entera y después acércate para reconocer las capas recortadas."
         ]
       ],
       "history": "La mola es un panel cosido que forma parte de la indumentaria guna. El museo reúne piezas históricas y contemporáneas para mostrar cómo cambian los motivos y las decisiones de sus creadoras.",
       "guide": "En El Colegio II, busca primero una pieza de trama geométrica y luego una figurativa. Acércate lo justo para distinguir el contorno recortado y las capas de tela; vuelve a mirar desde lejos para entender el dibujo. Combina la visita con La Merced, que queda en el mismo sector del Casco.",
-      "managementNote": "Entidad a cargo: Iniciativa de la Fundación Alberto Motta."
+      "managementNote": "Entidad a cargo: Iniciativa de la Fundación Alberto Motta.",
+      "tip": "Alterna una pieza geométrica y una figurativa. Mira primero la composición entera y después acércate para reconocer las capas recortadas.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "Capas, puntadas y diseños de la tradición textil guna"
     },
     "en": {
       "name": "Mola Museum",
@@ -1999,11 +2522,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Church of La Merced."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Look at a geometric panel and a figurative one. Read the whole design first, then move closer to see the cut layers."
         ]
       ],
       "history": "A mola is a sewn panel forming part of Guna dress. The museum pairs historical and contemporary pieces to show how motifs and the choices of their makers change over time.",
       "guide": "At El Colegio II, find a geometric panel first and a figurative one next. Get close enough to see the cut edges and layers, then step back to read the whole design. Pair the visit with La Merced in the same part of the old quarter.",
-      "managementNote": "The responsible institution is An initiative of the Alberto Motta Foundation."
+      "managementNote": "The responsible institution is An initiative of the Alberto Motta Foundation.",
+      "tip": "Look at a geometric panel and a figurative one. Read the whole design first, then move closer to see the cut layers.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "Layers, stitches and designs from the Guna textile tradition"
     },
     "zh": {
       "name": "莫拉织艺博物馆",
@@ -2039,13 +2573,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往慈悲圣母教堂。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "选一件几何纹样和一件具象作品来对照。先看整体，再靠近辨认布料裁口和叠层。"
         ]
       ],
       "history": "莫拉是古纳传统服饰上的缝制布片。馆内并陈早期和当代作品，让不同年代的题材和制作者的选择可以相互比较。",
       "guide": "进 El Colegio II 后，先找一件几何纹样，再看一件具象作品。近看剪口和叠层，退远看整体图案。出馆可顺路走到同片区的慈悲圣母教堂。",
-      "managementNote": "管理或运营机构为由阿尔贝托·莫塔基金会发起。"
+      "managementNote": "管理或运营机构为由阿尔贝托·莫塔基金会发起。",
+      "tip": "选一件几何纹样和一件具象作品来对照。先看整体，再靠近辨认布料裁口和叠层。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "从叠层、针脚和图案读懂古纳织物"
     },
-    "managementSource": "https://museodelamola.org/"
+    "managementSource": "https://museodelamola.org/",
+    "stayArea": "historic"
   },
   {
     "slug": "museo-historia-panama",
@@ -2087,11 +2633,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza de la Independencia."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Empieza por la planta baja del Palacio Municipal. Si visitas dos museos el mismo día, reserva una pausa en la plaza entre historia republicana e historia del canal."
         ]
       ],
       "history": "El museo abrió en 1977 en el Palacio Municipal. La colección sitúa episodios de la vida republicana en el mismo entorno donde se organiza buena parte de la memoria cívica de la ciudad.",
       "guide": "Entra por el acceso del museo en planta baja, deja tiempo para leer las fechas y mira después la fachada del palacio desde el centro de la plaza. Distingue esta visita de la del Museo del Canal: el segundo ocupa otro edificio de la misma plaza.",
-      "managementNote": "Entidad a cargo: Ministerio de Cultura, Dirección Nacional de Museos."
+      "managementNote": "Entidad a cargo: Ministerio de Cultura, Dirección Nacional de Museos.",
+      "tip": "Empieza por la planta baja del Palacio Municipal. Si visitas dos museos el mismo día, reserva una pausa en la plaza entre historia republicana e historia del canal.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "Historia republicana en la planta baja del Palacio Municipal"
     },
     "en": {
       "name": "Museum of Panamanian History",
@@ -2127,11 +2684,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Independence Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Start on the ground floor of the Municipal Palace. If you visit both museums in a day, take a break in the square between republican history and canal history."
         ]
       ],
       "history": "The museum opened in the Municipal Palace in 1977. Its collection places episodes of republican life in the setting at the heart of the city’s civic memory.",
       "guide": "Use the museum entrance on the ground floor, leave time to read the dates, and then look back at the palace facade from the centre of the square. The Canal Museum is in a separate building on the same square.",
-      "managementNote": "The responsible institution is Ministry of Culture, National Museums Directorate."
+      "managementNote": "The responsible institution is Ministry of Culture, National Museums Directorate.",
+      "tip": "Start on the ground floor of the Municipal Palace. If you visit both museums in a day, take a break in the square between republican history and canal history.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "Republican history on the ground floor of the Municipal Palace"
     },
     "zh": {
       "name": "巴拿马历史博物馆",
@@ -2167,13 +2735,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往独立广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先到市政宫底层。若当天连看两馆，可以在广场休息片刻，再从共和国历史换到运河主题。"
         ]
       ],
       "history": "这座历史馆于 1977 年在市政宫开设。馆藏讲述共和国时期的城市与国家沿革，展馆本身也位于老城的市政中心。",
       "guide": "从市政宫底层的博物馆入口进入，留点时间读展签上的年份，再回到广场中央看市政宫立面。跨洋运河博物馆在同一广场的另一栋楼里，两个入口可分开找。",
-      "managementNote": "管理或运营机构为巴拿马文化部国家博物馆司。"
+      "managementNote": "管理或运营机构为巴拿马文化部国家博物馆司。",
+      "tip": "先到市政宫底层。若当天连看两馆，可以在广场休息片刻，再从共和国历史换到运河主题。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "在市政宫底层读巴拿马共和国历史"
     },
-    "managementSource": "https://files.sicultura.gob.pa/espacios-culturales/museos-otros-espacios-exhibicion-interpretacion-patrimonial/museo-de-historia-de-panama"
+    "managementSource": "https://files.sicultura.gob.pa/espacios-culturales/museos-otros-espacios-exhibicion-interpretacion-patrimonial/museo-de-historia-de-panama",
+    "stayArea": "historic"
   },
   {
     "slug": "mercado-del-marisco",
@@ -2215,11 +2795,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Cinta Costera."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Acceso gratuito; compras y comidas aparte."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Separa el tiempo de mirar la pesca y el de comer. Antes de sentarte, pregunta por tamaño de la ración y precio total."
         ]
       ],
       "history": "El mercado municipal acerca la cadena pesquera al borde del centro histórico. La separación entre los puestos de producto fresco y el sector donde se come sigue siendo la clave para orientarse.",
       "guide": "Llega por la entrada peatonal de Avenida Balboa, recorre primero los puestos sin bloquear el paso de los compradores y pide el precio antes de sentarte a comer. Al salir, sigue por la Cinta Costera hacia el primer tramo abierto de paseo junto al agua.",
-      "managementNote": "Entidad a cargo: Municipio de Panamá."
+      "managementNote": "Entidad a cargo: Municipio de Panamá.",
+      "tip": "Separa el tiempo de mirar la pesca y el de comer. Antes de sentarte, pregunta por tamaño de la ración y precio total.",
+      "notice": "Mantén el paso libre a los compradores en los pasillos y confirma el total antes de pagar si pides platos al peso.",
+      "tagline": "La pesca y la cocina de la bahía junto al Casco Antiguo"
     },
     "en": {
       "name": "Seafood Market",
@@ -2255,11 +2846,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Cinta Costera."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free entry. Pay separately for purchases and meals."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Set aside separate time to see the catch and sit down to eat. Ask about portion size and the total price before ordering."
         ]
       ],
       "history": "The municipal market brings the fishing trade to the edge of the old quarter. The division between the fresh-fish stalls and the eating area is the easiest way to get your bearings.",
       "guide": "Arrive by the Avenida Balboa pedestrian approach, walk past the stalls without blocking shoppers and check prices before sitting down. Afterward, join the Cinta Costera and continue to the first open waterfront stretch.",
-      "managementNote": "The responsible institution is Municipality of Panama City."
+      "managementNote": "The responsible institution is Municipality of Panama City.",
+      "tip": "Set aside separate time to see the catch and sit down to eat. Ask about portion size and the total price before ordering.",
+      "notice": "Keep market aisles clear for shoppers and confirm the total before paying for dishes sold by weight.",
+      "tagline": "The bay’s fishing trade and seafood counters beside the old quarter"
     },
     "zh": {
       "name": "海鲜市场",
@@ -2295,13 +2897,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往滨海步道。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费进入，购物和用餐另付费。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "把看渔获和吃饭分开安排。坐下点餐前，先问清份量和总价。"
         ]
       ],
       "history": "市立海鲜市场把渔获交易带到老城边缘。生鲜摊位和餐饮区是两个不同区域，进门先分清要逛摊还是用餐。",
       "guide": "从巴尔博亚大道的步行入口进去，先沿摊道看渔获，把通道留给买菜的人；落座前先问份量和价格。出市场后接滨海步道，往开阔水边走。",
-      "managementNote": "管理或运营机构为巴拿马城市政府。"
+      "managementNote": "管理或运营机构为巴拿马城市政府。",
+      "tip": "把看渔获和吃饭分开安排。坐下点餐前，先问清份量和总价。",
+      "notice": "看摊位时让出买菜通道。按重量点单时，付款前确认总价。",
+      "tagline": "老城边的鲜鱼摊和海鲜餐桌"
     },
-    "managementSource": "https://atencion.mupa.gob.pa/mercados-municipales/"
+    "managementSource": "https://atencion.mupa.gob.pa/mercados-municipales/",
+    "stayArea": "waterfront"
   },
   {
     "slug": "cinta-costera",
@@ -2343,11 +2957,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Mercado del Marisco."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Elige un tramo antes de salir. Para un paseo corto parte del Mercado del Marisco, llega a la primera vista despejada y vuelve por el mismo camino."
         ]
       ],
       "history": "La Cinta Costera añadió un corredor recreativo sobre el borde de la bahía, junto a la avenida Balboa. Sus tramos conectan barrios modernos con el borde del Casco Antiguo.",
       "guide": "Desde el Mercado del Marisco camina en dirección a Bella Vista por el carril peatonal. En el primer punto despejado, mira hacia atrás para separar la península del Casco de las torres de la ciudad. Si quieres un paseo corto, regresa por el mismo tramo antes de desviarte hacia Parque Urracá.",
-      "managementNote": "El Ministerio de Obras Públicas supervisa el mantenimiento de la infraestructura pública."
+      "managementNote": "El Ministerio de Obras Públicas supervisa el mantenimiento de la infraestructura pública.",
+      "tip": "Elige un tramo antes de salir. Para un paseo corto parte del Mercado del Marisco, llega a la primera vista despejada y vuelve por el mismo camino.",
+      "notice": "Lleva agua para los tramos expuestos y mantente en la zona peatonal al parar a mirar el agua o hacer fotos.",
+      "tagline": "El paseo de la bahía entre el Casco y las torres de Balboa"
     },
     "en": {
       "name": "Cinta Costera Waterfront",
@@ -2383,11 +3008,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Seafood Market."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Choose a section before setting off. For a short walk, start at the seafood market, reach the first clear view and return along the same path."
         ]
       ],
       "history": "The Cinta Costera added a recreational corridor along the bay beside Avenida Balboa. Its sections connect newer districts to the edge of the historic quarter.",
       "guide": "From the seafood market, head toward Bella Vista along the pedestrian lane. At the first open point, look back to separate the Casco peninsula from the towers behind it. For a short outing, retrace your steps before turning inland toward Urracá Park.",
-      "managementNote": "The Ministry of Public Works oversees maintenance of the public infrastructure."
+      "managementNote": "The Ministry of Public Works oversees maintenance of the public infrastructure.",
+      "tip": "Choose a section before setting off. For a short walk, start at the seafood market, reach the first clear view and return along the same path.",
+      "notice": "Bring water for exposed stretches and stay on the pedestrian side when stopping to look at the water or take photos.",
+      "tagline": "The bay walk between Casco Antiguo and the Balboa skyline"
     },
     "zh": {
       "name": "巴拿马城滨海步道",
@@ -2423,13 +3059,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往海鲜市场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先选想走的区段。短走可从海鲜市场出发，到第一个无遮挡的湾景点，再原路返回。"
         ]
       ],
       "history": "滨海步道是在巴尔博亚大道旁沿湾增建的休闲廊道，各段把新城区与老城边缘接在一起。",
       "guide": "从海鲜市场沿步行道走向贝拉维斯塔，到第一个开阔点回望，让老城半岛与后方高楼在视野中错开。只想短走一段，可以在转往乌拉卡公园之前原路折返。",
-      "managementNote": "公共设施的维护工作由巴拿马公共工程部监督。"
+      "managementNote": "公共设施的维护工作由巴拿马公共工程部监督。",
+      "tip": "先选想走的区段。短走可从海鲜市场出发，到第一个无遮挡的湾景点，再原路返回。",
+      "notice": "开阔路段带上饮水。停下来观景或拍照时，留在行人一侧。",
+      "tagline": "从老城半岛走向现代天际线的滨海步道"
     },
-    "managementSource": "https://www.prensa.com/sociedad/cinta-costera-sin-mantenimiento-el-mop-aguarda-refrendo-de-la-contraloria/"
+    "managementSource": "https://www.prensa.com/sociedad/cinta-costera-sin-mantenimiento-el-mop-aguarda-refrendo-de-la-contraloria/",
+    "stayArea": "waterfront"
   },
   {
     "slug": "parque-urraca",
@@ -2471,11 +3119,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Cinta Costera."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Úsalo como pausa de sombra entre la ciudad y el agua. Si sigues hacia la Cinta Costera, cruza Avenida Balboa por el paso señalizado."
         ]
       ],
       "history": "El parque de Bella Vista lleva el nombre de Urracá, dirigente indígena que resistió la conquista española. Sus árboles y senderos forman una pausa interior frente a la avenida Balboa.",
       "guide": "Llega por el cruce señalizado de Avenida Balboa, elige un sendero bajo los árboles y vuelve por el lado que mira a las torres. Para una foto, usa los troncos como primer plano y deja que la ciudad aparezca entre las copas.",
-      "managementNote": "La Alcaldía de Panamá interviene en el espacio público."
+      "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
+      "tip": "Úsalo como pausa de sombra entre la ciudad y el agua. Si sigues hacia la Cinta Costera, cruza Avenida Balboa por el paso señalizado.",
+      "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
+      "tagline": "Un descanso entre la avenida Balboa y el barrio de Bella Vista"
     },
     "en": {
       "name": "Urracá Park",
@@ -2511,11 +3170,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Cinta Costera."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Use the park as a shaded break between the city and the waterfront. If continuing to Cinta Costera, cross Avenida Balboa at a marked crossing."
         ]
       ],
       "history": "The Bella Vista park takes its name from Urracá, an Indigenous leader who resisted the Spanish conquest. Its paths and trees make a sheltered pause beside Avenida Balboa.",
       "guide": "Use a marked crossing on Avenida Balboa, take a path beneath the trees and loop back on the side facing the towers. Put the trunks in the foreground and let the skyline show through the canopy.",
-      "managementNote": "Panama City’s municipal government oversees work in the public space."
+      "managementNote": "Panama City’s municipal government oversees work in the public space.",
+      "tip": "Use the park as a shaded break between the city and the waterfront. If continuing to Cinta Costera, cross Avenida Balboa at a marked crossing.",
+      "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
+      "tagline": "A shaded stop between Avenida Balboa and Bella Vista"
     },
     "zh": {
       "name": "乌拉卡公园",
@@ -2551,13 +3221,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往滨海步道。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "这里适合在城区和海边之间歇脚乘凉。继续去滨海步道时，从标示的人行横道过巴尔博亚大道。"
         ]
       ],
       "history": "贝拉维斯塔的这座公园以曾抵抗西班牙征服的原住民领袖乌拉卡命名。树荫与小径让巴尔博亚大道旁多了一处可以歇脚的空间。",
       "guide": "走大道的标示人行横道，进园选一条树下路径，再从面向高楼的一侧绕回。拍照时用树干做前景，让高楼从树冠间露出来。",
-      "managementNote": "巴拿马城市政府负责这里的公共空间事务。"
+      "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
+      "tip": "这里适合在城区和海边之间歇脚乘凉。继续去滨海步道时，从标示的人行横道过巴尔博亚大道。",
+      "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
+      "tagline": "巴尔博亚大道旁的贝拉维斯塔树荫"
     },
-    "managementSource": "https://mupa.gob.pa/entregan-orden-de-proceder-para-iluminar-parque-y-emblematicas-plazas-de-la-ciudad/"
+    "managementSource": "https://mupa.gob.pa/entregan-orden-de-proceder-para-iluminar-parque-y-emblematicas-plazas-de-la-ciudad/",
+    "stayArea": "waterfront"
   },
   {
     "slug": "biomuseo",
@@ -2599,11 +3281,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Calzada de Amador."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Adultos residentes permanentes B/. 10; no residentes B/. 20."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Deja unos minutos para rodear el edificio antes de entrar. Después de las galerías, vuelve al paseo si quieres una foto amplia de la cubierta."
         ]
       ],
       "history": "Frank Gehry diseñó el museo para contar cómo el surgimiento del istmo cambió el intercambio de especies y la circulación oceánica. Las cubiertas de colores identifican el edificio desde la entrada de Amador.",
       "guide": "Antes de entrar, da una vuelta por la explanada para ver cómo las cubiertas se cruzan y protegen el atrio. Dentro, empieza por la formación del istmo y pasa después a las salas sobre la vida marina y terrestre. Para una foto amplia, aléjate hacia el paseo, fuera del carril de bicicletas.",
-      "managementNote": "La Fundación Amador está a cargo del Biomuseo."
+      "managementNote": "La Fundación Amador está a cargo del Biomuseo.",
+      "tip": "Deja unos minutos para rodear el edificio antes de entrar. Después de las galerías, vuelve al paseo si quieres una foto amplia de la cubierta.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "El istmo y sus especies bajo las cubiertas de Frank Gehry"
     },
     "en": {
       "name": "Biomuseo",
@@ -2639,11 +3332,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Amador Causeway."
+        ],
+        [
+          "What should I budget for admission?",
+          "Adults: B/. 10 for permanent residents and B/. 20 for non-residents."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Leave a few minutes to walk around the building before entering. After the galleries, return to the promenade for a wide shot of the roof."
         ]
       ],
       "history": "Frank Gehry designed the museum to tell how the rise of the isthmus reshaped the movement of species and ocean circulation. Its coloured roofs mark the entrance to Amador.",
       "guide": "Before going in, circle the forecourt to see how the roof planes cross and shelter the atrium. Inside, begin with the formation of the isthmus before moving to the marine and terrestrial galleries. Step back toward the promenade for a wide photo, keeping clear of the cycle lane.",
-      "managementNote": "Fundación Amador is responsible for the Biomuseo."
+      "managementNote": "Fundación Amador is responsible for the Biomuseo.",
+      "tip": "Leave a few minutes to walk around the building before entering. After the galleries, return to the promenade for a wide shot of the roof.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "The isthmus and its wildlife under Frank Gehry’s roofs"
     },
     "zh": {
       "name": "巴拿马生物多样性博物馆",
@@ -2679,13 +3383,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往阿马多尔堤道。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "成人永久居民 10 巴波亚，非居民 20 巴波亚。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "进馆前留几分钟绕建筑一圈。看完展回到堤道步行区，可以再拍一张屋顶全景。"
         ]
       ],
       "history": "弗兰克·盖里设计的馆舍讲的是地峡形成后，物种迁移与洋流怎样改变。五彩屋顶远远就标出了阿马多尔的入口。",
       "guide": "进馆前先绕前场，看屋顶折面如何交叠、覆盖中庭。馆内先看地峡形成，再去海洋与陆地展区。要拍建筑全景，退向步道即可，给自行车道留出空间。",
-      "managementNote": "巴拿马生物博物馆由阿马多尔基金会负责。"
+      "managementNote": "巴拿马生物博物馆由阿马多尔基金会负责。",
+      "tip": "进馆前留几分钟绕建筑一圈。看完展回到堤道步行区，可以再拍一张屋顶全景。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "在弗兰克·盖里的彩色屋顶下认识巴拿马地峡"
     },
-    "managementSource": "https://www.caf.com/es/actualidad/noticias/amador-y-el-biomuseo-se-preparan-para-una-transformacion-integral/"
+    "managementSource": "https://www.caf.com/es/actualidad/noticias/amador-y-el-biomuseo-se-preparan-para-una-transformacion-integral/",
+    "stayArea": "canal"
   },
   {
     "slug": "calzada-de-amador",
@@ -2727,11 +3443,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Centro Natural Punta Culebra."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Marca tu punto de regreso antes de salir. Desde el Biomuseo puedes hacer una ida y vuelta corta a Naos o reservar más tiempo para seguir hacia Flamenco."
         ]
       ],
       "history": "La calzada se construyó con material extraído durante las obras del canal. Une la península con las islas de la entrada del Pacífico y permite comparar la bahía urbana con la ruta de los barcos hacia el canal.",
       "guide": "Empieza junto al Biomuseo, sigue la acera hacia Naos y escoge antes de salir si quieres llegar hasta Flamenco o regresar desde la primera isla. Para fotografiar el perfil de la ciudad, busca un tramo despejado entre islas. La calzada tiene poca sombra en sus partes abiertas.",
-      "managementNote": "Entre el Biomuseo y Flamenco, el Ministerio de Obras Públicas supervisa el mantenimiento de la infraestructura. La Unidad Administrativa de Bienes Revertidos se ocupa del tramo hacia el giro al Puente de las Américas."
+      "managementNote": "Entre el Biomuseo y Flamenco, el Ministerio de Obras Públicas supervisa el mantenimiento de la infraestructura. La Unidad Administrativa de Bienes Revertidos se ocupa del tramo hacia el giro al Puente de las Américas.",
+      "tip": "Marca tu punto de regreso antes de salir. Desde el Biomuseo puedes hacer una ida y vuelta corta a Naos o reservar más tiempo para seguir hacia Flamenco.",
+      "notice": "Lleva agua para los tramos expuestos y mantente en la zona peatonal al parar a mirar el agua o hacer fotos.",
+      "tagline": "Un paseo entre islas sobre la entrada del Pacífico"
     },
     "en": {
       "name": "Amador Causeway",
@@ -2767,11 +3494,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Punta Culebra Nature Center."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Choose your turnaround point before leaving. From the Biomuseo you can make a short out-and-back to Naos or allow more time to continue toward Flamenco."
         ]
       ],
       "history": "The causeway was built with material excavated during canal construction. It links the mainland to the islands at the Pacific entrance and gives views of both the city bay and the shipping approach.",
       "guide": "Start beside the Biomuseo and follow the pavement toward Naos. Decide before leaving whether to go all the way to Flamenco or turn back from the first island. Find an open stretch between islands for the skyline. Exposed parts of the causeway offer little shade.",
-      "managementNote": "The Ministry of Public Works oversees maintenance between the Biomuseo and Flamenco. The Reverted Assets Administrative Unit is responsible for the stretch toward the turn for the Bridge of the Americas."
+      "managementNote": "The Ministry of Public Works oversees maintenance between the Biomuseo and Flamenco. The Reverted Assets Administrative Unit is responsible for the stretch toward the turn for the Bridge of the Americas.",
+      "tip": "Choose your turnaround point before leaving. From the Biomuseo you can make a short out-and-back to Naos or allow more time to continue toward Flamenco.",
+      "notice": "Bring water for exposed stretches and stay on the pedestrian side when stopping to look at the water or take photos.",
+      "tagline": "An island-linking promenade at the Pacific entrance"
     },
     "zh": {
       "name": "阿马多尔堤道",
@@ -2807,13 +3545,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往蓬塔库莱布拉自然中心。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "出发前先定折返点。从生物博物馆可以短走到纳奥斯岛后返回，也可多留时间继续走到弗拉门科岛。"
         ]
       ],
       "history": "堤道用开凿运河挖出的石料筑成，把陆地与太平洋入口的岛屿串起来。走在堤上，城市海湾和进出运河的航道分居两侧。",
       "guide": "从生物博物馆旁出发，沿步行道向纳奥斯岛走。出发前决定走到弗拉门科岛，还是到第一座岛就折返。岛与岛之间的开阔段适合拍天际线，但遮阴少。",
-      "managementNote": "生物博物馆至弗拉门科岛路段由公共工程部监督维护。通往美洲大桥转向处的另一段则由归还资产管理局负责。"
+      "managementNote": "生物博物馆至弗拉门科岛路段由公共工程部监督维护。通往美洲大桥转向处的另一段则由归还资产管理局负责。",
+      "tip": "出发前先定折返点。从生物博物馆可以短走到纳奥斯岛后返回，也可多留时间继续走到弗拉门科岛。",
+      "notice": "开阔路段带上饮水。停下来观景或拍照时，留在行人一侧。",
+      "tagline": "在运河太平洋入口沿堤走向离岸小岛"
     },
-    "managementSource": "https://www.tvn-2.com/nacionales/responsabilidad-mantenimiento-calzada-amador-dividida_1_2270825.html"
+    "managementSource": "https://www.tvn-2.com/nacionales/responsabilidad-mantenimiento-calzada-amador-dividida_1_2270825.html",
+    "stayArea": "canal"
   },
   {
     "slug": "punta-culebra",
@@ -2855,11 +3605,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Calzada de Amador."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Residentes USD 6; no residentes USD 10; menores de 13 años USD 3."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Visita las salas antes del sendero exterior. La parada al aire libre gana interés cuando ya conoces los ambientes marinos que describe el centro."
         ]
       ],
       "history": "El centro del Smithsonian interpreta el ambiente marino de los dos litorales de Panamá. La combinación de salas, pabellones y senderos mantiene el paisaje costero dentro de la visita.",
       "guide": "Baja en el acceso de Punta Culebra, recorre primero las exhibiciones y después toma el sendero exterior. Contrasta lo que viste bajo techo con la orilla rocosa desde los miradores. Si ves fauna en la vegetación, espera en el sendero en vez de acercarte.",
-      "managementNote": "Entidad a cargo: Instituto Smithsonian de Investigaciones Tropicales."
+      "managementNote": "Entidad a cargo: Instituto Smithsonian de Investigaciones Tropicales.",
+      "tip": "Visita las salas antes del sendero exterior. La parada al aire libre gana interés cuando ya conoces los ambientes marinos que describe el centro.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "Exhibiciones marinas y un sendero junto a la costa"
     },
     "en": {
       "name": "Punta Culebra Nature Center",
@@ -2895,11 +3656,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Amador Causeway."
+        ],
+        [
+          "What should I budget for admission?",
+          "Residents USD 6, non-residents USD 10, under 13 USD 3."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Visit the galleries before the outdoor trail. The shore is easier to interpret once you have seen the marine habitats presented in the centre."
         ]
       ],
       "history": "The Smithsonian centre interprets the marine environments of Panama’s two coasts. Galleries, pavilions and trails bring the shoreline into the visit.",
       "guide": "Get out at the Punta Culebra entrance, visit the exhibits first and then take the outdoor trail. From the overlooks, compare what you saw inside with the rocky shore. If wildlife appears in the vegetation, wait on the trail and give it space.",
-      "managementNote": "The responsible institution is Smithsonian Tropical Research Institute."
+      "managementNote": "The responsible institution is Smithsonian Tropical Research Institute.",
+      "tip": "Visit the galleries before the outdoor trail. The shore is easier to interpret once you have seen the marine habitats presented in the centre.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "Marine galleries and a shoreline trail"
     },
     "zh": {
       "name": "蓬塔库莱布拉自然中心",
@@ -2935,13 +3707,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往阿马多尔堤道。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "居民 6 美元，非居民 10 美元，13 岁以下 3 美元。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先看展厅再走户外步道。了解馆里介绍的海洋生境后，走到岩岸更容易看懂眼前的环境。"
         ]
       ],
       "history": "史密森尼的自然中心介绍巴拿马两侧海岸的海洋环境。展厅、亭子和小径把展品与真实海岸放进同一次参观。",
       "guide": "在自然中心入口下车，先看展陈，再走户外小径。从观景点对照室内学到的内容与眼前的岩岸。看到植被里的动物，在步道上停下来等它出现即可。",
-      "managementNote": "管理或运营机构为史密森尼热带研究所。"
+      "managementNote": "管理或运营机构为史密森尼热带研究所。",
+      "tip": "先看展厅再走户外步道。了解馆里介绍的海洋生境后，走到岩岸更容易看懂眼前的环境。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "把海洋展厅和岩岸步道走在同一程"
     },
-    "managementSource": "https://stri.si.edu/es/visitenos/punta-culebra"
+    "managementSource": "https://stri.si.edu/es/visitenos/punta-culebra",
+    "stayArea": "canal"
   },
   {
     "slug": "puente-de-las-americas",
@@ -2983,11 +3767,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Calzada de Amador."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Escoge la orilla según tu ruta. Para combinar puente y paseo de Amador, quédate junto al agua en Amador. Para la vista más directa, usa el mirador occidental."
         ]
       ],
       "history": "El puente se inauguró en 1962 como enlace vial sobre la entrada pacífica del canal. El vano principal y su entramado de acero se leen con claridad cuando pasa un buque debajo.",
       "guide": "Para la vista cercana, pide que te dejen en el mirador de la ribera oeste. Para combinarlo con Amador, observa el puente desde la orilla y espera a que un barco dé escala al arco. Usa los miradores y las aceras exteriores al puente para preparar las fotos.",
-      "managementNote": "El Ministerio de Obras Públicas supervisa el mantenimiento de la infraestructura pública."
+      "managementNote": "El Ministerio de Obras Públicas supervisa el mantenimiento de la infraestructura pública.",
+      "tip": "Escoge la orilla según tu ruta. Para combinar puente y paseo de Amador, quédate junto al agua en Amador. Para la vista más directa, usa el mirador occidental.",
+      "notice": "Usa un mirador terrestre o el paseo de Amador para las fotos. Haz cualquier bajada del vehículo fuera del tablero y de los carriles activos.",
+      "tagline": "El arco de acero sobre la entrada pacífica del canal"
     },
     "en": {
       "name": "Bridge of the Americas",
@@ -3023,11 +3818,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Amador Causeway."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Choose the bank that fits your route. Stay along the water at Amador to combine bridge and promenade, or use the western lookout for a more direct view."
         ]
       ],
       "history": "The bridge opened in 1962 as a road link across the canal’s Pacific entrance. A passing ship makes the scale of the main span and its steelwork easy to read.",
       "guide": "For a close view, ask to be dropped at the west-bank lookout. To combine the stop with Amador, watch from the shore and wait for a vessel to give the arch scale. Set up your photos from viewpoints and paths off the bridge.",
-      "managementNote": "The Ministry of Public Works oversees maintenance of the public infrastructure."
+      "managementNote": "The Ministry of Public Works oversees maintenance of the public infrastructure.",
+      "tip": "Choose the bank that fits your route. Stay along the water at Amador to combine bridge and promenade, or use the western lookout for a more direct view.",
+      "notice": "Use a shore lookout or the Amador promenade for photos. Leave the vehicle off the bridge deck and away from active lanes.",
+      "tagline": "The steel arch above the canal’s Pacific entrance"
     },
     "zh": {
       "name": "美洲大桥",
@@ -3063,13 +3869,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往阿马多尔堤道。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "按行程选岸边视角。与阿马多尔连游时就在堤道水边看桥，想要更直接的角度则去西岸观景台。"
         ]
       ],
       "history": "大桥于 1962 年启用，让公路跨过运河的太平洋入口。船从桥下通过时，主跨的高度和钢桁结构尤其好辨认。",
       "guide": "想近看可直接坐车到西岸观景台。与阿马多尔连游时，留在岸边等船驶到拱下，更容易拍出尺度。拍照选桥外的观景点或步道。",
-      "managementNote": "公共设施的维护工作由巴拿马公共工程部监督。"
+      "managementNote": "公共设施的维护工作由巴拿马公共工程部监督。",
+      "tip": "按行程选岸边视角。与阿马多尔连游时就在堤道水边看桥，想要更直接的角度则去西岸观景台。",
+      "notice": "在岸上观景点或阿马多尔步道拍照。请在桥面和行车道以外的位置上下车。",
+      "tagline": "跨过运河太平洋入口的钢拱大桥"
     },
-    "managementSource": "https://www.presidencia.gob.pa/index.php/publicacion/mop-puente-de-las-americas-es-seguro-y-se-mantendra-el-paso-a-vehiculos-de-hasta-10-toneladas"
+    "managementSource": "https://www.presidencia.gob.pa/index.php/publicacion/mop-puente-de-las-americas-es-seguro-y-se-mantendra-el-paso-a-vehiculos-de-hasta-10-toneladas",
+    "stayArea": "canal"
   },
   {
     "slug": "miraflores",
@@ -3111,11 +3929,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Edificio de la Administración del Canal."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Adultos no residentes USD 17.22; residentes de 19 años en adelante USD 3. Incluye IMAX."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Ordena primero la visita a la terraza según el tránsito de buques. Aprovecha una pausa entre maniobras para la película o la exposición."
         ]
       ],
       "history": "Miraflores forma parte del sistema original de esclusas del canal. Las cámaras funcionan como escalones de agua entre el Pacífico y el tramo interior.",
       "guide": "Consulta el tránsito de buques antes de salir y llega a la terraza con tiempo. Observa primero el cierre de la compuerta, sigue la variación del nivel y mira por dónde sale el barco. Deja la película para un intervalo sin maniobras; para la foto, encuadra dos compuertas si están a la vista.",
-      "managementNote": "Entidad a cargo: Autoridad del Canal de Panamá."
+      "managementNote": "Entidad a cargo: Autoridad del Canal de Panamá.",
+      "tip": "Ordena primero la visita a la terraza según el tránsito de buques. Aprovecha una pausa entre maniobras para la película o la exposición.",
+      "notice": "Usa las terrazas habilitadas y deja libre el paso junto a las barandas. La visita al mirador se organiza con el tránsito del día.",
+      "tagline": "Buques, compuertas y cámaras en las esclusas originales"
     },
     "en": {
       "name": "Miraflores Visitor Center",
@@ -3151,11 +3980,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Panama Canal Administration Building."
+        ],
+        [
+          "What should I budget for admission?",
+          "Non-resident adults USD 17.22, residents aged 19 and over USD 3. Includes IMAX."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Plan your terrace visit around ship transit. Use the gap between lock operations for the film or exhibition."
         ]
       ],
       "history": "Miraflores is part of the original canal lock system. Its chambers act as water steps between the Pacific and the inland reach.",
       "guide": "Check ship transits before setting out and get to the terrace early. Watch the gate close, follow the change in water level and see where the ship exits. Save the film for a gap in traffic. For a photograph, frame two gates if both are visible.",
-      "managementNote": "The responsible institution is Panama Canal Authority."
+      "managementNote": "The responsible institution is Panama Canal Authority.",
+      "tip": "Plan your terrace visit around ship transit. Use the gap between lock operations for the film or exhibition.",
+      "notice": "Use the open terraces and keep the walkway beside the railings clear. Plan the observation deck around that day’s ship transits.",
+      "tagline": "Ships, gates and chambers at the original canal locks"
     },
     "zh": {
       "name": "米拉弗洛雷斯游客中心",
@@ -3191,13 +4031,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往巴拿马运河管理大楼。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "非居民成人 17.22 美元，19 岁及以上居民 3 美元，含 IMAX。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先按过船时间安排登观景平台，再把影片或展览放在船闸操作的空档。"
         ]
       ],
       "history": "米拉弗洛雷斯是运河原有的船闸系统之一。几座闸室像水上的阶梯，把太平洋和较高的内陆水道接在一起。",
       "guide": "出发前先查当天过船时间，提前到平台。看闸门合拢，再追踪水位变化和船只驶出的方向。两艘船之间的空档可看电影；拍照时，两道闸门同框更能表现结构。",
-      "managementNote": "管理或运营机构为巴拿马运河管理局。"
+      "managementNote": "管理或运营机构为巴拿马运河管理局。",
+      "tip": "先按过船时间安排登观景平台，再把影片或展览放在船闸操作的空档。",
+      "notice": "在开放平台看船，靠栏杆停留时给通道留出空间。以当天过船时刻安排观景。",
+      "tagline": "从观景平台看船只、闸门和水位变化"
     },
-    "managementSource": "https://visitcanaldepanama.com/es/home-en/"
+    "managementSource": "https://visitcanaldepanama.com/es/home-en/",
+    "stayArea": "canal"
   },
   {
     "slug": "panama-viejo",
@@ -3239,11 +4091,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Museo de Historia de Panamá."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Adultos residentes USD 11; no residentes USD 17."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Mira el plano en el Centro de Visitantes antes del recorrido. Priorizando plaza y torre puedes acortar el tramo a pie sin perder la lectura de la antigua ciudad."
         ]
       ],
       "history": "Panamá Viejo corresponde a la ciudad fundada en 1519. Después de su destrucción en 1671, la capital se trasladó al actual Casco Antiguo; quedaron trazas de sus calles, conventos y plaza mayor.",
       "guide": "Entra por el Centro de Visitantes de Vía Cincuentenario. Mira el plano del sitio antes de seguir los senderos hacia la plaza y la torre; al llegar, compara los muros bajos con la altura de la catedral. Los senderos abiertos dan perspectiva para fotografiar la torre sin pisar la mampostería.",
-      "managementNote": "Entidad a cargo: Patronato Panamá Viejo."
+      "managementNote": "Entidad a cargo: Patronato Panamá Viejo.",
+      "tip": "Mira el plano en el Centro de Visitantes antes del recorrido. Priorizando plaza y torre puedes acortar el tramo a pie sin perder la lectura de la antigua ciudad.",
+      "notice": "Lleva agua y protección solar para el recorrido abierto. Observa y fotografía desde los senderos sin subir a los muros arqueológicos.",
+      "tagline": "Las calles, la plaza y la torre de la primera ciudad"
     },
     "en": {
       "name": "Panamá Viejo Archaeological Site",
@@ -3279,11 +4142,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Museum of Panamanian History."
+        ],
+        [
+          "What should I budget for admission?",
+          "Adults: USD 11 for residents and USD 17 for non-residents."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Look at the plan at the visitor centre before walking. Prioritise the square and tower to shorten the route while still understanding the old city."
         ]
       ],
       "history": "Panamá Viejo is the city founded in 1519. After its destruction in 1671 the capital moved to today’s Casco Antiguo, leaving traces of streets, convents and its main square.",
       "guide": "Enter at the visitor centre off Vía Cincuentenario. Study the site plan before walking to the square and tower, where the low walls give a sense of the cathedral’s height. Use the open paths for photos without stepping onto the masonry.",
-      "managementNote": "The responsible institution is Patronato Panamá Viejo."
+      "managementNote": "The responsible institution is Patronato Panamá Viejo.",
+      "tip": "Look at the plan at the visitor centre before walking. Prioritise the square and tower to shorten the route while still understanding the old city.",
+      "notice": "Bring water and sun protection for the exposed route. Look and take photos from the paths without climbing the archaeological walls.",
+      "tagline": "The streets, square and tower of the first city"
     },
     "zh": {
       "name": "巴拿马旧城考古遗址",
@@ -3319,13 +4193,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往巴拿马历史博物馆。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "成人居民 11 美元，非居民 17 美元。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先在游客中心看平面图。想少走一些就优先去主广场和塔楼，仍能看清旧城的格局。"
         ]
       ],
       "history": "巴拿马旧城是 1519 年创立的城市。1671 年遭破坏后，首都迁往今天的老城区，原来的街道、修道院和主广场仍留有遗迹。",
       "guide": "从环城大道旁的游客中心进入，先看遗址平面，再沿小径去广场和塔楼。矮墙和教堂高塔的落差是现场重点，从开放小径拍照即可。",
-      "managementNote": "管理或运营机构为巴拿马旧城遗址理事会。"
+      "managementNote": "管理或运营机构为巴拿马旧城遗址理事会。",
+      "tip": "先在游客中心看平面图。想少走一些就优先去主广场和塔楼，仍能看清旧城的格局。",
+      "notice": "露天遗址要带饮水和防晒用品。沿步道观察和拍照，勿攀爬遗址墙体。",
+      "tagline": "沿旧街与主广场走到首座巴拿马城的塔楼"
     },
-    "managementSource": "https://www.patronatopanamaviejo.org/preguntas-frecuentes/"
+    "managementSource": "https://www.patronatopanamaviejo.org/preguntas-frecuentes/",
+    "stayArea": "central"
   },
   {
     "slug": "parque-natural-metropolitano",
@@ -3337,8 +4223,8 @@
       "name": "Parque Natural Metropolitano",
       "lead": "Desde la entrada, elige un sendero según el calor y el tiempo que tengas.",
       "detail": "Desde la entrada, elige un sendero según el calor y el tiempo que tengas. El bosque urbano ofrece sombra y opciones de mirador; detente a escuchar antes de buscar aves o mamíferos.",
-      "access": "Consulta el horario de visita antes de salir.",
-      "cost": "Entrada de pago; consulta las tarifas por edad y residencia.",
+      "access": "Todos los días de 07:00 a 16:30 para el ingreso, con salida hasta las 17:00.",
+      "cost": "Entrada individual: adultos nacionales y residentes USD 2; menores de 3 a 17 años USD 1. Extranjeros: adultos USD 5; menores de 3 a 17 años USD 3.",
       "manager": "Patronato del Parque Natural Metropolitano",
       "transport": "Desde Plaza de Francia pide un taxi hasta la entrada indicada en el mapa y evita cruzar avenidas rápidas fuera de los pasos peatonales.",
       "route": [
@@ -3354,7 +4240,7 @@
         ],
         [
           "¿Cómo se visita?",
-          "Consulta el horario de visita antes de salir. Entrada de pago; consulta las tarifas por edad y residencia."
+          "Todos los días de 07:00 a 16:30 para el ingreso, con salida hasta las 17:00."
         ],
         [
           "¿Qué pido en el centro de visitantes si llevo poco tiempo?",
@@ -3367,18 +4253,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Cerro Ancón."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Entrada individual: adultos nacionales y residentes USD 2; menores de 3 a 17 años USD 1. Extranjeros: adultos USD 5; menores de 3 a 17 años USD 3."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Regístrate en el centro de visitantes y pide el circuito habilitado que se ajuste a tu tiempo. Deja margen para volver antes de la salida límite."
         ]
       ],
       "history": "El parque conserva bosque tropical dentro de la ciudad. Su red de senderos permite pasar del sotobosque a puntos altos desde los que se ve cuánto terreno separa el dosel de las avenidas.",
-      "guide": "En el centro de visitantes pide el plano y confirma qué senderos están abiertos. Si vas por las vistas, elige el Camino del Mono Tití hacia el mirador y reserva margen para bajar. Para observar aves, haz una pausa en el bosque antes de precipitarte a la cumbre.",
-      "managementNote": "Entidad a cargo: Patronato del Parque Natural Metropolitano."
+      "guide": "En el centro de visitantes pide el plano. Durante el mantenimiento, usa los circuitos habilitados y deja el Camino del Mono Tití y Cerro Cedro para otra visita. Haz una pausa en el bosque para observar aves y reserva margen para la bajada.",
+      "managementNote": "Entidad a cargo: Patronato del Parque Natural Metropolitano.",
+      "tip": "Regístrate en el centro de visitantes y pide el circuito habilitado que se ajuste a tu tiempo. Deja margen para volver antes de la salida límite.",
+      "notice": "Lleva agua y calzado con agarre; usa los caminos abiertos y da espacio a la fauna. En lluvia, cuenta con más tiempo para bajar.",
+      "tagline": "Senderos de bosque tropical dentro de la capital"
     },
     "en": {
       "name": "Metropolitan Natural Park",
       "lead": "At the entrance, choose a trail for the heat and time you have.",
       "detail": "At the entrance, choose a trail for the heat and time you have. The urban forest offers shade and viewpoint options; stop and listen before looking for birds or mammals.",
-      "access": "Check the visitor hours before setting out.",
-      "cost": "Paid entry. Check the rates for your age and residency.",
+      "access": "Daily entry runs from 07:00 to 16:30. Leave by 17:00.",
+      "cost": "Individual admission: Panamanian and resident adults USD 2, ages 3–17 USD 1. Overseas visitors: adults USD 5, ages 3–17 USD 3.",
       "manager": "Metropolitan Natural Park Board of Trustees",
       "transport": "Take a taxi from Plaza de Francia to the entrance shown on the map. Use marked pedestrian crossings on main roads.",
       "route": [
@@ -3394,7 +4291,7 @@
         ],
         [
           "How can I visit?",
-          "Check the visitor hours before setting out. Paid entry. Check the rates for your age and residency."
+          "Daily entry runs from 07:00 to 16:30. Leave by 17:00."
         ],
         [
           "What should I ask at the visitor centre if I am short on time?",
@@ -3407,18 +4304,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Ancón Hill."
+        ],
+        [
+          "What should I budget for admission?",
+          "Individual admission: Panamanian and resident adults USD 2, ages 3–17 USD 1. Overseas visitors: adults USD 5, ages 3–17 USD 3."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Register at the visitor centre and ask for an open loop that fits your time. Allow a margin for returning before the exit cutoff."
         ]
       ],
       "history": "The park preserves tropical forest within the city. Its trails climb from the understory to high points where the canopy and the city’s avenues are visible together.",
-      "guide": "Pick up a map at the visitor centre and check which trails are open. For a view, choose Camino del Mono Tití toward the lookout and allow time for the descent. To watch birds, stop in the forest before hurrying to the top.",
-      "managementNote": "The responsible institution is Metropolitan Natural Park Board of Trustees."
+      "guide": "Pick up a map at the visitor centre. During maintenance, use the open trails and save Camino del Mono Tití and Cerro Cedro for another visit. Stop in the forest to look for birds and allow time for the descent.",
+      "managementNote": "The responsible institution is Metropolitan Natural Park Board of Trustees.",
+      "tip": "Register at the visitor centre and ask for an open loop that fits your time. Allow a margin for returning before the exit cutoff.",
+      "notice": "Bring water and shoes with grip, use open paths and give wildlife space. Allow extra time to descend in rain.",
+      "tagline": "Tropical forest trails within the capital"
     },
     "zh": {
       "name": "巴拿马大都会自然公园",
       "lead": "到入口先按天气和体力选路。",
       "detail": "到入口先按天气和体力选路。城市森林里有树荫，也有通往观景点的路线；停下来先听一听，再寻找鸟和小动物。",
-      "access": "出发前查看馆方开放时段。",
-      "cost": "需购票，票价按年龄和居住身份划分。",
+      "access": "每天 07:00–16:30 入园，最晚 17:00 出园。",
+      "cost": "散客票：巴拿马公民及居民成人 2 美元，3–17 岁 1 美元。外国访客成人 5 美元，3–17 岁 3 美元。",
       "manager": "大都会自然公园理事会",
       "transport": "从法国广场打车到地图标出的入口，穿越主干道请走人行横道。",
       "route": [
@@ -3434,7 +4342,7 @@
         ],
         [
           "怎么安排参观时间？",
-          "出发前查看馆方开放时段。需购票，票价按年龄和居住身份划分。"
+          "每天 07:00–16:30 入园，最晚 17:00 出园。"
         ],
         [
           "时间短，到游客中心该问什么？",
@@ -3447,13 +4355,26 @@
         [
           "可以和哪一站一起逛？",
           "接着前往安孔山。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "散客票：巴拿马公民及居民成人 2 美元，3–17 岁 1 美元。外国访客成人 5 美元，3–17 岁 3 美元。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先在游客中心登记，再问当日开放、适合自己时间的环线，给最晚出园前留出返程余量。"
         ]
       ],
       "history": "公园在城市内部保留了一片热带森林。沿小径从林下爬到高处，能同时看到树冠和城市干道。",
-      "guide": "在游客中心先领图、确认当天开放的路径。想看全景，可走 Camino del Mono Tití 往观景点，并给下坡留足时间；想观鸟，在林下先停一会儿，比急着登顶更好。",
-      "managementNote": "管理或运营机构为大都会自然公园理事会。"
+      "guide": "到游客中心先领图。猴道和雪松丘维护期间，改走开放环线。林下可以留一段时间找鸟，别把下坡时间算得太紧。",
+      "managementNote": "管理或运营机构为大都会自然公园理事会。",
+      "tip": "先在游客中心登记，再问当日开放、适合自己时间的环线，给最晚出园前留出返程余量。",
+      "notice": "带饮水并穿防滑鞋，走开放路径，给动物留出距离。雨天给下坡多留一些时间。",
+      "tagline": "在巴拿马城里走一段热带森林"
     },
-    "managementSource": "https://parquemetropolitano.org/"
+    "managementSource": "https://parquemetropolitano.org/",
+    "stayArea": "canal",
+    "visitNotice": "https://parquemetropolitano.org/informacion-de-cierre-del-camino-de-mono-titi-y-cerro-cedro/"
   },
   {
     "slug": "cerro-ancon",
@@ -3466,7 +4387,7 @@
       "lead": "La subida asciende por una vía arbolada hasta la gran bandera panameña.",
       "detail": "La subida asciende por una vía arbolada hasta la gran bandera panameña. En los claros cambian las vistas entre San Felipe, la bahía y las zonas del canal.",
       "access": "Todos los días, 6:00–18:00. La subida se hace a pie; lleva una botella reutilizable.",
-      "cost": "",
+      "cost": "Para la caminata, utiliza el acceso público del cerro. Mi Pueblito se visita por separado y tiene su propia entrada.",
       "manager": "Ministerio de Ambiente de Panamá",
       "transport": "Desde Plaza de Francia pide un taxi hasta la entrada indicada en el mapa y evita cruzar avenidas rápidas fuera de los pasos peatonales.",
       "route": [
@@ -3495,18 +4416,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Mi Pueblito."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Para la caminata, utiliza el acceso público del cerro. Mi Pueblito se visita por separado y tiene su propia entrada."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Toma el acceso de Mi Pueblito como punto de partida y regreso. Deja las paradas para fotos en los claros, para que la subida y la bajada sigan siendo cómodas."
         ]
       ],
       "history": "El cerro fue un punto de referencia de la antigua Zona del Canal. La bandera en la cima señala hoy su importancia nacional, mientras la subida conserva un corredor de bosque urbano.",
       "guide": "Empieza en el acceso de Mi Pueblito y toma la subida señalizada. Usa los descansos con vistas al Casco para mirar el perfil de la península y reserva la foto de la bandera para arriba. Baja por el mismo camino; Mi Pueblito funciona como segunda parada al pie del cerro.",
-      "managementNote": "Entidad a cargo: Ministerio de Ambiente de Panamá."
+      "managementNote": "Entidad a cargo: Ministerio de Ambiente de Panamá.",
+      "tip": "Toma el acceso de Mi Pueblito como punto de partida y regreso. Deja las paradas para fotos en los claros, para que la subida y la bajada sigan siendo cómodas.",
+      "notice": "Lleva agua y calzado con agarre; usa los caminos abiertos y da espacio a la fauna. En lluvia, cuenta con más tiempo para bajar.",
+      "tagline": "Una subida arbolada hasta la bandera de Panamá"
     },
     "en": {
       "name": "Ancón Hill",
       "lead": "The climb follows a wooded road up to the giant Panamanian flag.",
       "detail": "The climb follows a wooded road up to the giant Panamanian flag. Breaks in the trees reveal different views of San Felipe, the bay and the canal area.",
       "access": "Daily 06:00–18:00. Walk up and bring a reusable water bottle.",
-      "cost": "",
+      "cost": "Use the hill’s public access for the walk. Mi Pueblito is a separate visit with its own admission.",
       "manager": "Panama Ministry of Environment",
       "transport": "Take a taxi from Plaza de Francia to the entrance shown on the map. Use marked pedestrian crossings on main roads.",
       "route": [
@@ -3535,18 +4467,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Mi Pueblito."
+        ],
+        [
+          "What should I budget for admission?",
+          "Use the hill’s public access for the walk. Mi Pueblito is a separate visit with its own admission."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Use the Mi Pueblito entrance as both your start and finish. Make photo stops at openings in the trees to keep the climb and descent manageable."
         ]
       ],
       "history": "The hill was a landmark in the former Canal Zone. The summit flag marks its national significance today, and the climb passes through a corridor of urban forest.",
       "guide": "Start at the Mi Pueblito access and take the marked climb. Use openings toward the old quarter to study the peninsula and save the flag photo for the summit. Descend the same way and make Mi Pueblito a second stop at the foot of the hill.",
-      "managementNote": "The responsible institution is Panama Ministry of Environment."
+      "managementNote": "The responsible institution is Panama Ministry of Environment.",
+      "tip": "Use the Mi Pueblito entrance as both your start and finish. Make photo stops at openings in the trees to keep the climb and descent manageable.",
+      "notice": "Bring water and shoes with grip, use open paths and give wildlife space. Allow extra time to descend in rain.",
+      "tagline": "A wooded climb to the Panamanian flag"
     },
     "zh": {
       "name": "安孔山",
       "lead": "沿林荫坡道上行，山顶有一面很大的巴拿马国旗。",
       "detail": "沿林荫坡道上行，山顶有一面很大的巴拿马国旗。途中从不同树隙看出去，能分别看到圣费利佩、海湾和运河一带。",
       "access": "每天 06:00–18:00，步行上山，携带可重复使用的水瓶。",
-      "cost": "",
+      "cost": "徒步从安孔山公共入口进入。小村民俗园是独立场馆，另按其票务办理。",
       "manager": "巴拿马环境部",
       "transport": "从法国广场打车到地图标出的入口，穿越主干道请走人行横道。",
       "route": [
@@ -3575,13 +4518,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往小村民俗园。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "徒步从安孔山公共入口进入。小村民俗园是独立场馆，另按其票务办理。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "把小村民俗园旁入口设为起终点。拍照留在有视野的树隙处，方便掌握上下坡时间。"
         ]
       ],
       "history": "安孔山曾是旧运河区的地标。山顶国旗标示它今天的国家象征意义，上坡途中则保留了一条穿过城市森林的路线。",
       "guide": "从小村民俗园旁的入口沿标示上坡。有树隙时回望老城半岛，把国旗留到山顶拍。原路下山后，小村民俗园就在山脚，可安排为第二站。",
-      "managementNote": "管理或运营机构为巴拿马环境部。"
+      "managementNote": "管理或运营机构为巴拿马环境部。",
+      "tip": "把小村民俗园旁入口设为起终点。拍照留在有视野的树隙处，方便掌握上下坡时间。",
+      "notice": "带饮水并穿防滑鞋，走开放路径，给动物留出距离。雨天给下坡多留一些时间。",
+      "tagline": "从林荫坡道走向安孔山顶的巴拿马国旗"
     },
-    "managementSource": "https://miambiente.gob.pa/miambiente-informa-nuevo-horario-de-la-reserva-natural-cerro-ancon/"
+    "managementSource": "https://miambiente.gob.pa/miambiente-informa-nuevo-horario-de-la-reserva-natural-cerro-ancon/",
+    "stayArea": "canal"
   },
   {
     "slug": "mi-pueblito",
@@ -3623,11 +4578,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Cerro Ancón."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Nacionales y residentes B/. 1 desde los 6 años; extranjeros B/. 3."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Empieza por una plaza y no cruces de sector hasta reconocer la forma de sus porches. Termina comparándola con las viviendas de otra zona abierta."
         ]
       ],
       "history": "El centro recrea distintas tradiciones arquitectónicas del país. Sus plazas permiten comparar construcciones del interior, caribeñas e indígenas en una misma visita.",
       "guide": "Empieza por la plaza interiorana y mira los aleros y portales. Sigue hacia los sectores afroantillano e indígena que estén abiertos; compara la forma en que cada conjunto levanta el piso o da sombra. Para una foto general, cruza la plaza y encuadra dos fachadas desde un borde.",
-      "managementNote": "Entidad a cargo: Municipio de Panamá."
+      "managementNote": "Entidad a cargo: Municipio de Panamá.",
+      "tip": "Empieza por una plaza y no cruces de sector hasta reconocer la forma de sus porches. Termina comparándola con las viviendas de otra zona abierta.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "Plazas y casas que muestran distintas tradiciones de Panamá"
     },
     "en": {
       "name": "Mi Pueblito Cultural Center",
@@ -3663,11 +4629,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Ancón Hill."
+        ],
+        [
+          "What should I budget for admission?",
+          "Panamanians and residents aged 6 and over B/. 1. Foreign visitors B/. 3."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Start with one square and identify the form of its porches before changing areas. Finish by comparing it with homes in another open sector."
         ]
       ],
       "history": "The centre recreates different building traditions from across Panama. Its squares bring inland, Caribbean and Indigenous architecture into one visit.",
       "guide": "Begin in the interiorana square and look at eaves and porches. Continue to the Afro-Antillean and Indigenous areas that are open and compare how each group lifts floors or gives shade. For a wide photo, cross the square to frame two facades from an edge.",
-      "managementNote": "The responsible institution is Municipality of Panama City."
+      "managementNote": "The responsible institution is Municipality of Panama City.",
+      "tip": "Start with one square and identify the form of its porches before changing areas. Finish by comparing it with homes in another open sector.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "Squares and homes that show Panama’s different building traditions"
     },
     "zh": {
       "name": "小村民俗园",
@@ -3703,13 +4680,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往安孔山。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "本国访客及居民 6 岁起 1 巴波亚，外国访客 3 巴波亚。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "先完整看一座广场的住宅与门廊，再去另一处开放区域对照房屋做法。"
         ]
       ],
       "history": "民俗园复建巴拿马不同地区的营造传统，同一次参观可比较内地、加勒比和原住民建筑。",
       "guide": "先到内地区广场，观察出檐和门廊，再走当天开放的非裔安的列斯区及原住民区，比较抬高地板和遮阴的做法。拍全景时横穿广场，从边缘带入两栋建筑。",
-      "managementNote": "管理或运营机构为巴拿马城市政府。"
+      "managementNote": "管理或运营机构为巴拿马城市政府。",
+      "tip": "先完整看一座广场的住宅与门廊，再去另一处开放区域对照房屋做法。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "在小村广场之间比较巴拿马各地民居"
     },
-    "managementSource": "https://mipueblito.mupa.gob.pa/"
+    "managementSource": "https://mipueblito.mupa.gob.pa/",
+    "stayArea": "canal"
   },
   {
     "slug": "museo-arte-contemporaneo",
@@ -3751,11 +4740,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Museo Afroantillano."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Residentes USD 5; extranjeros USD 10; menores de 12 años gratis."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Consulta qué exposición está montada antes de desplazarte a Ancón. En sala, mira primero el conjunto y vuelve al final a la obra que quieras leer con más calma."
         ]
       ],
       "history": "El MAC continuó el trabajo del Instituto Panameño de Arte. En su sede de Ancón, la programación de exposiciones permite leer el arte panameño en diálogo con otras escenas de la región.",
       "guide": "Baja en Calle San Blas y pregunta qué salas están abiertas. Recorre primero una exposición completa y vuelve a una obra con su cartela en mano; mirar en el orden del montaje suele hacer más clara la relación entre piezas. Fotografía el acceso desde la calle y sigue las reglas de cada sala.",
-      "managementNote": "Entidad a cargo: MAC Panamá."
+      "managementNote": "Entidad a cargo: MAC Panamá.",
+      "tip": "Consulta qué exposición está montada antes de desplazarte a Ancón. En sala, mira primero el conjunto y vuelve al final a la obra que quieras leer con más calma.",
+      "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
+      "tagline": "Exposiciones de arte contemporáneo en Ancón"
     },
     "en": {
       "name": "Museum of Contemporary Art Panama",
@@ -3791,11 +4791,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Afro-Antillean Museum."
+        ],
+        [
+          "What should I budget for admission?",
+          "Residents USD 5, foreign visitors USD 10, under 12 free."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Check the exhibition before travelling to Ancón. Walk through the gallery first and return at the end to a piece you want to consider more closely."
         ]
       ],
       "history": "The MAC continued the work of the Panamanian Art Institute. Its Ancón gallery programme places Panamanian work in conversation with other art scenes in the region.",
       "guide": "Get out on Calle San Blas and ask which galleries are open. Walk through one exhibition end to end, then return to one piece and read its label. The sequence often makes relationships between works clearer. Photograph the entrance from the street and follow gallery rules indoors.",
-      "managementNote": "The responsible institution is MAC Panamá."
+      "managementNote": "The responsible institution is MAC Panamá.",
+      "tip": "Check the exhibition before travelling to Ancón. Walk through the gallery first and return at the end to a piece you want to consider more closely.",
+      "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
+      "tagline": "Contemporary exhibitions in Ancón"
     },
     "zh": {
       "name": "巴拿马当代艺术博物馆",
@@ -3831,13 +4842,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往非裔安的列斯博物馆。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "居民 5 美元，外国访客 10 美元，12 岁以下免费。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "出发去安孔前先看当前展览。进馆可先完整走一圈，再回到想细看作品的展签前。"
         ]
       ],
       "history": "当代艺术博物馆承接了巴拿马艺术学会的工作。安孔馆址的展览让巴拿马艺术与周边国家和地区的创作相互对照。",
       "guide": "在圣布拉斯街下车，先问哪些厅开放。完整看过一个展览后，回到一件作品前读展签；按布展顺序走，更容易理解作品间的联系。入口可在街上拍，进馆按各展厅提示。",
-      "managementNote": "管理或运营机构为巴拿马当代艺术博物馆。"
+      "managementNote": "管理或运营机构为巴拿马当代艺术博物馆。",
+      "tip": "出发去安孔前先看当前展览。进馆可先完整走一圈，再回到想细看作品的展签前。",
+      "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
+      "tagline": "到安孔看巴拿马当代艺术"
     },
-    "managementSource": "https://macpanama.org/visitas/"
+    "managementSource": "https://macpanama.org/visitas/",
+    "stayArea": "central"
   },
   {
     "slug": "museo-afroantillano",
@@ -3850,7 +4873,7 @@
       "lead": "La antigua capilla cuenta la historia de las comunidades caribeñas que participaron en el ferrocarril y el canal.",
       "detail": "La antigua capilla cuenta la historia de las comunidades caribeñas que participaron en el ferrocarril y el canal. Recorre el exterior para observar su estructura de madera de estilo caribeño.",
       "access": "El museo figura cerrado al público. Planea una parada exterior en Calidonia.",
-      "cost": "Gratis",
+      "cost": "Vista exterior gratuita durante el cierre al público.",
       "manager": "Ministerio de Cultura, Dirección Nacional de Museos",
       "transport": "Para llegar en metro, baja en 5 de Mayo, línea 1. Continúa a pie desde la salida hacia Avenida Central.",
       "route": [
@@ -3879,18 +4902,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza 5 de Mayo."
+        ],
+        [
+          "¿Necesito entrada para la parada exterior?",
+          "Vista exterior gratuita durante el cierre al público."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Durante el cierre, sitúa la capilla desde la calle y combínala con el entorno ferroviario de 5 de Mayo. El paseo permite contextualizar las dos paradas."
         ]
       ],
       "history": "Una antigua capilla de madera del barrio de El Marañón alberga el museo. Su historia acompaña la de las comunidades antillanas que trabajaron en el ferrocarril y el canal.",
       "guide": "Desde 5 de Mayo camina hacia Avenida Justo Arosemena. Mira desde la calle la proporción de la capilla y el contraste con el tejido vial que la rodea. Para enlazar con el Casco, vuelve a la plaza y sigue la peatonal de Avenida Central hacia Santa Ana.",
-      "managementNote": "Entidad a cargo: Ministerio de Cultura, Dirección Nacional de Museos."
+      "managementNote": "Entidad a cargo: Ministerio de Cultura, Dirección Nacional de Museos.",
+      "tip": "Durante el cierre, sitúa la capilla desde la calle y combínala con el entorno ferroviario de 5 de Mayo. El paseo permite contextualizar las dos paradas.",
+      "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
+      "tagline": "La capilla de madera que recuerda la historia antillana"
     },
     "en": {
       "name": "Afro-Antillean Museum of Panama",
       "lead": "The former chapel tells the story of Caribbean communities who worked on the railway and canal.",
       "detail": "The former chapel tells the story of Caribbean communities who worked on the railway and canal. Walk past the exterior to take in the Caribbean-style wooden building.",
       "access": "The museum is listed as closed to the public. Plan an exterior stop in Calidonia.",
-      "cost": "Free",
+      "cost": "Free exterior viewing while the museum is closed.",
       "manager": "Ministry of Culture, National Museums Directorate",
       "transport": "On Metro Line 1, get off at 5 de Mayo and walk from the Avenida Central exit.",
       "route": [
@@ -3919,18 +4953,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward 5 de Mayo Square."
+        ],
+        [
+          "Do I need a ticket for the exterior stop?",
+          "Free exterior viewing while the museum is closed."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "During the closure, locate the chapel from the street and pair it with the railway area around 5 de Mayo. The walk puts the two stops in context."
         ]
       ],
       "history": "The museum occupies a former wooden chapel in El Marañón. Its story is tied to the Caribbean communities that worked on the railway and canal.",
       "guide": "Walk from 5 de Mayo toward Avenida Justo Arosemena. From the public street, observe the chapel’s proportions and how it contrasts with the roads around it. To continue to the old quarter, return to the square and follow the Avenida Central pedestrian street toward Santa Ana.",
-      "managementNote": "The responsible institution is Ministry of Culture, National Museums Directorate."
+      "managementNote": "The responsible institution is Ministry of Culture, National Museums Directorate.",
+      "tip": "During the closure, locate the chapel from the street and pair it with the railway area around 5 de Mayo. The walk puts the two stops in context.",
+      "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
+      "tagline": "The wooden chapel that recalls Panama’s Caribbean history"
     },
     "zh": {
       "name": "巴拿马非裔安的列斯博物馆",
       "lead": "旧礼拜堂承载着加勒比移民参与铁路与运河工程的历史。",
       "detail": "旧礼拜堂承载着加勒比移民参与铁路与运河工程的历史。沿街看看馆舍外观，可以辨认加勒比风格的木结构。",
       "access": "馆方列为暂停对外开放，可在卡利多尼亚街区看外观。",
-      "cost": "免费",
+      "cost": "闭馆期间可免费在公共道路看外观。",
       "manager": "巴拿马文化部国家博物馆司",
       "transport": "搭地铁 1 号线到 5 de Mayo 站，从中央大道方向的出口步行。",
       "route": [
@@ -3959,13 +5004,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往五月五日广场。"
+        ],
+        [
+          "只看外观需要买票吗？",
+          "闭馆期间可免费在公共道路看外观。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "闭馆期间可在街上看木造礼拜堂，再走到五月五日广场看旧铁路车站一带，把两处历史联系起来。"
         ]
       ],
       "history": "博物馆馆舍原是马拉尼翁街区的木造小礼拜堂，它与参与铁路和运河工程的加勒比移民社群有关。",
       "guide": "从五月五日广场走向胡斯托·阿罗塞梅纳大道，在街上观察礼拜堂的尺度及它与周围道路的反差。要接老城步行线，可返回广场，沿中央大道步行街去圣安娜。",
-      "managementNote": "管理或运营机构为巴拿马文化部国家博物馆司。"
+      "managementNote": "管理或运营机构为巴拿马文化部国家博物馆司。",
+      "tip": "闭馆期间可在街上看木造礼拜堂，再走到五月五日广场看旧铁路车站一带，把两处历史联系起来。",
+      "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
+      "tagline": "见证加勒比移民故事的木造礼拜堂"
     },
-    "managementSource": "https://sicultura.gob.pa/espacios-culturales/museos-otros-espacios-exhibicion-interpretacion-patrimonial/museo-afroantillano-de-panama"
+    "managementSource": "https://sicultura.gob.pa/espacios-culturales/museos-otros-espacios-exhibicion-interpretacion-patrimonial/museo-afroantillano-de-panama",
+    "stayArea": "central"
   },
   {
     "slug": "iglesia-del-carmen",
@@ -3978,7 +5035,7 @@
       "lead": "Las agujas y arcos apuntados de este templo neogótico destacan sobre Vía España.",
       "detail": "Las agujas y arcos apuntados de este templo neogótico destacan sobre Vía España. Combina la vista exterior con una visita corta a la nave cuando el templo recibe visitantes.",
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
-      "cost": "",
+      "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
       "transport": "Baja en Iglesia del Carmen, línea 1 del Metro, y sal hacia Vía España.",
       "route": [
@@ -4007,18 +5064,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Parque Urracá."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Aprovecha la estación homónima para hacer una parada corta. Toma la vista de conjunto desde enfrente antes de cruzar hacia la portada."
         ]
       ],
       "history": "Los carmelitas descalzos levantaron el templo a mediados del siglo XX. Sus arcos apuntados y agujas son una lectura neogótica en un corredor de edificios modernos.",
       "guide": "Sal del Metro Iglesia del Carmen hacia Vía España y contempla primero las agujas desde la acera opuesta, usando el paso peatonal. Al cruzar, mira el arco de la portada desde el atrio. Si el templo está abierto, entra respetando el culto y busca la repetición de arcos en la nave.",
-      "managementNote": "La parroquia de Nuestra Señora del Carmen pertenece a la tradición de los Carmelitas Descalzos."
+      "managementNote": "La parroquia de Nuestra Señora del Carmen pertenece a la tradición de los Carmelitas Descalzos.",
+      "tip": "Aprovecha la estación homónima para hacer una parada corta. Toma la vista de conjunto desde enfrente antes de cruzar hacia la portada.",
+      "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
+      "tagline": "Agujas neogóticas sobre Vía España"
     },
     "en": {
       "name": "Iglesia del Carmen",
       "lead": "The spires and pointed arches of this Gothic Revival church stand out above Vía España.",
       "detail": "The spires and pointed arches of this Gothic Revival church stand out above Vía España. Pair a look at the facade with a quick walk into the nave when the church is open to visitors.",
       "access": "Active church. Check visiting hours and plan around services.",
-      "cost": "",
+      "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
       "transport": "Get off at Iglesia del Carmen on Metro Line 1 and exit toward Vía España.",
       "route": [
@@ -4047,18 +5115,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Urracá Park."
+        ],
+        [
+          "What should I budget for admission?",
+          "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Use the Metro station of the same name for a short stop. Take in the whole facade from across the road before crossing to the entrance."
         ]
       ],
       "history": "The Discalced Carmelites built the church in the mid-twentieth century. Its pointed arches and spires bring Gothic Revival architecture to a corridor of modern buildings.",
       "guide": "Exit Iglesia del Carmen metro station toward Vía España. Use the crossing for a view of both spires from across the street, then study the pointed doorway from the forecourt. If the church is open, enter quietly and look for the repeated arches in the nave.",
-      "managementNote": "The Parish of Our Lady of Mount Carmel belongs to the Discalced Carmelite tradition."
+      "managementNote": "The Parish of Our Lady of Mount Carmel belongs to the Discalced Carmelite tradition.",
+      "tip": "Use the Metro station of the same name for a short stop. Take in the whole facade from across the road before crossing to the entrance.",
+      "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
+      "tagline": "Gothic Revival spires above Vía España"
     },
     "zh": {
       "name": "卡门圣母教堂",
       "lead": "新哥特式教堂的尖塔和尖拱在西班牙大道上很醒目。",
       "detail": "新哥特式教堂的尖塔和尖拱在西班牙大道上很醒目。先在外面看立面，赶上开放时段再进中殿走一小段。",
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
-      "cost": "",
+      "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
       "transport": "搭地铁 1 号线到 Iglesia del Carmen 站，从西班牙大道方向出站。",
       "route": [
@@ -4087,13 +5166,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往乌拉卡公园。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "可免费从公共道路看外观。入内参观按教堂现场指引安排。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "可从同名地铁站出来短停一站。先在大道对面看完整轮廓，再过街去门廊。"
         ]
       ],
       "history": "赤足加尔默罗会于 20 世纪中期兴建教堂。尖拱与尖塔在现代楼房之间形成鲜明的新哥特式轮廓。",
       "guide": "从卡门教堂站朝西班牙大道出站，经人行横道到对面看两座尖塔，再回门前端详尖拱入口。教堂开放时可安静入内，看中殿里反复出现的尖拱。",
-      "managementNote": "卡门圣母堂区由赤足加尔默罗会创立，教堂仍以该堂区为礼仪场所。"
+      "managementNote": "卡门圣母堂区由赤足加尔默罗会创立，教堂仍以该堂区为礼仪场所。",
+      "tip": "可从同名地铁站出来短停一站。先在大道对面看完整轮廓，再过街去门廊。",
+      "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
+      "tagline": "西班牙大道上的新哥特式尖塔"
     },
-    "managementSource": "https://iglesiadelcarmenviaespana.wordpress.com/iglesia-resena-historica/"
+    "managementSource": "https://iglesiadelcarmenviaespana.wordpress.com/iglesia-resena-historica/",
+    "stayArea": "central"
   },
   {
     "slug": "monumento-vasco-nunez-de-balboa",
@@ -4135,11 +5226,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Parque Urracá."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Integra la estatua en el paseo de Avenida Balboa. Primero mira el pedestal de cerca y luego toma distancia para encuadrar figura y cielo."
         ]
       ],
       "history": "El monumento conmemora a Vasco Núñez de Balboa y su llegada al Pacífico en 1513. La escultura elevada sobre figuras alegóricas se convirtió en un hito de la avenida que lleva su nombre.",
       "guide": "Acércate por el paseo peatonal de la Cinta Costera. Empieza cerca del pedestal para ver las figuras y retrocede hasta separar el perfil de la estatua de los edificios. Sigue hacia Bella Vista para combinar la parada con Parque Urracá.",
-      "managementNote": "El Ministerio de Obras Públicas supervisa el mantenimiento del paseo de la Cinta Costera que da acceso al monumento."
+      "managementNote": "El Ministerio de Obras Públicas supervisa el mantenimiento del paseo de la Cinta Costera que da acceso al monumento.",
+      "tip": "Integra la estatua en el paseo de Avenida Balboa. Primero mira el pedestal de cerca y luego toma distancia para encuadrar figura y cielo.",
+      "notice": "Lleva agua para los tramos expuestos y mantente en la zona peatonal al parar a mirar el agua o hacer fotos.",
+      "tagline": "Un monumento al Pacífico en el paseo de Balboa"
     },
     "en": {
       "name": "Vasco Núñez de Balboa Monument",
@@ -4175,11 +5277,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Urracá Park."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Include the statue in an Avenida Balboa walk. View the pedestal up close first, then step back to frame the figure against the sky."
         ]
       ],
       "history": "The monument commemorates Vasco Núñez de Balboa and his 1513 arrival at the Pacific. The figure raised above allegorical supports became a landmark on the avenue bearing his name.",
       "guide": "Approach on the Cinta Costera pedestrian path. Start near the base to see the figures and step back until the silhouette separates from the buildings. Walk toward Bella Vista to pair the stop with Urracá Park.",
-      "managementNote": "The Ministry of Public Works oversees maintenance of the Cinta Costera promenade that provides access to the monument."
+      "managementNote": "The Ministry of Public Works oversees maintenance of the Cinta Costera promenade that provides access to the monument.",
+      "tip": "Include the statue in an Avenida Balboa walk. View the pedestal up close first, then step back to frame the figure against the sky.",
+      "notice": "Bring water for exposed stretches and stay on the pedestrian side when stopping to look at the water or take photos.",
+      "tagline": "A monument to the Pacific on the Balboa waterfront"
     },
     "zh": {
       "name": "巴尔博亚纪念像",
@@ -4215,13 +5328,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往乌拉卡公园。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "把纪念像放进巴尔博亚大道步行线。先近看底座人物，再退后用天空衬出雕像轮廓。"
         ]
       ],
       "history": "纪念像纪念巴尔博亚于 1513 年抵达太平洋。高举在寓意人物底座上的雕像，也成为同名大道的地标。",
       "guide": "沿滨海步行道靠近，先在底座看人物，再退后让雕像轮廓与楼房错开。继续往贝拉维斯塔走，可与乌拉卡公园连游。",
-      "managementNote": "通往纪念碑的滨海步道由巴拿马公共工程部监督维护。"
+      "managementNote": "通往纪念碑的滨海步道由巴拿马公共工程部监督维护。",
+      "tip": "把纪念像放进巴尔博亚大道步行线。先近看底座人物，再退后用天空衬出雕像轮廓。",
+      "notice": "开阔路段带上饮水。停下来观景或拍照时，留在行人一侧。",
+      "tagline": "滨海步道上纪念太平洋航海史的雕像"
     },
-    "managementSource": "https://www.prensa.com/sociedad/cinta-costera-sin-mantenimiento-el-mop-aguarda-refrendo-de-la-contraloria/"
+    "managementSource": "https://www.prensa.com/sociedad/cinta-costera-sin-mantenimiento-el-mop-aguarda-refrendo-de-la-contraloria/",
+    "stayArea": "waterfront"
   },
   {
     "slug": "plaza-5-de-mayo",
@@ -4263,11 +5388,22 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Plaza de Santa Ana."
+        ],
+        [
+          "¿Qué gastos debo prever?",
+          "Gratis"
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Usa la plaza como inicio del recorrido peatonal a Santa Ana. Antes de seguir, mira dónde termina la salida del Metro y dónde empieza la Avenida Central comercial."
         ]
       ],
       "history": "La plaza se formó junto al antiguo entorno ferroviario y hoy enlaza el Metro con la Avenida Central peatonal. El antiguo edificio de la estación ayuda a leer el cambio entre ambas etapas del transporte urbano.",
       "guide": "Sal del Metro hacia Avenida Central, mira la plaza y el antiguo entorno ferroviario desde la acera y toma la peatonal en dirección a Santa Ana. El paseo sigue escaparates y fachadas estrechas antes de abrirse al parque. Para una foto, espera en el borde de la plaza sin interrumpir la salida de pasajeros.",
-      "managementNote": "La Alcaldía de Panamá interviene en el espacio público."
+      "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
+      "tip": "Usa la plaza como inicio del recorrido peatonal a Santa Ana. Antes de seguir, mira dónde termina la salida del Metro y dónde empieza la Avenida Central comercial.",
+      "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
+      "tagline": "Del antiguo entorno ferroviario a la peatonal de Santa Ana"
     },
     "en": {
       "name": "5 de Mayo Square",
@@ -4303,11 +5439,22 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Santa Ana Square."
+        ],
+        [
+          "What should I budget for admission?",
+          "Free"
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Use the square as the start of the walk to Santa Ana. Before continuing, locate where the Metro exit meets the commercial stretch of Avenida Central."
         ]
       ],
       "history": "The square grew around the old railway district and now links the Metro with pedestrian Avenida Central. The former station building marks the shift between those two eras of urban transport.",
       "guide": "Take the Metro exit toward Avenida Central, look across the square toward the old station area and follow the pedestrian street to Santa Ana. The route passes shopfronts and narrow facades before opening into the park. Take photos from the edge, clear of passengers exiting the station.",
-      "managementNote": "Panama City’s municipal government oversees work in the public space."
+      "managementNote": "Panama City’s municipal government oversees work in the public space.",
+      "tip": "Use the square as the start of the walk to Santa Ana. Before continuing, locate where the Metro exit meets the commercial stretch of Avenida Central.",
+      "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
+      "tagline": "From the old railway district to the Santa Ana pedestrian route"
     },
     "zh": {
       "name": "五月五日广场",
@@ -4343,13 +5490,25 @@
         [
           "可以和哪一站一起逛？",
           "接着前往圣安娜广场。"
+        ],
+        [
+          "参观要预留多少门票费用？",
+          "免费"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "把这里作为步行去圣安娜的起点。出站先辨认中央大道商业街入口，再沿步行线继续走。"
         ]
       ],
       "history": "广场在旧铁路车站一带发展起来，现在把地铁和中央大道步行街接在一起。旧车站建筑让人可以比较城市交通的两个时代。",
       "guide": "从地铁朝中央大道出站，在人行道看旧车站一带，再沿步行街往圣安娜走。沿途先是密集的店面和窄立面，走到公园视野才打开；拍照就站在广场边，让出出站人流。",
-      "managementNote": "巴拿马城市政府负责这里的公共空间事务。"
+      "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
+      "tip": "把这里作为步行去圣安娜的起点。出站先辨认中央大道商业街入口，再沿步行线继续走。",
+      "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
+      "tagline": "从旧铁路车站一带走进圣安娜商业步行街"
     },
-    "managementSource": "https://mupa.gob.pa/la-peatonal-vuelve-a-latir-con-la-recuperacion-de-su-historia/"
+    "managementSource": "https://mupa.gob.pa/la-peatonal-vuelve-a-latir-con-la-recuperacion-de-su-historia/",
+    "stayArea": "central"
   },
   {
     "slug": "administracion-del-canal",
@@ -4362,7 +5521,7 @@
       "lead": "Mira la fachada administrativa desde el eje que sube por las escalinatas de Balboa.",
       "detail": "Mira la fachada administrativa desde el eje que sube por las escalinatas de Balboa. La posición en alto explica por qué el edificio domina el trazado cívico de la antigua Zona del Canal.",
       "access": "Visita exterior desde la vía pública; consulta con la institución antes de planificar un ingreso.",
-      "cost": "Gratis",
+      "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Autoridad del Canal de Panamá",
       "transport": "Desde Plaza de Francia pide un taxi hasta la entrada indicada en el mapa y evita cruzar avenidas rápidas fuera de los pasos peatonales.",
       "route": [
@@ -4391,18 +5550,29 @@
         [
           "¿Qué parada puedo combinar?",
           "Continúa hacia Puente de las Américas."
+        ],
+        [
+          "¿Necesito entrada para la parada exterior?",
+          "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores."
+        ],
+        [
+          "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
+          "Prepara la visita como parada exterior en Balboa. Mira el eje desde el pie de la escalera y luego continúa a Miraflores para ver el canal en funcionamiento."
         ]
       ],
       "history": "El edificio administrativo abrió en 1914, el mismo año que el canal, y sirve de referencia para el trazado cívico de Balboa. Su posición elevada convierte la escalera y el eje de la calle en parte de la composición.",
       "guide": "Empieza en el espacio público al pie de la escalinata y mira el pórtico centrado sobre el eje. Desplázate unos pasos a un lado para ver la altura del basamento. Reserva esta visita para el exterior; continúa a Miraflores si tu prioridad es observar la operación del canal.",
-      "managementNote": "Entidad a cargo: Autoridad del Canal de Panamá."
+      "managementNote": "Entidad a cargo: Autoridad del Canal de Panamá.",
+      "tip": "Prepara la visita como parada exterior en Balboa. Mira el eje desde el pie de la escalera y luego continúa a Miraflores para ver el canal en funcionamiento.",
+      "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
+      "tagline": "La escalinata que ordena el eje cívico de Balboa"
     },
     "en": {
       "name": "Panama Canal Administration Building",
       "lead": "See the administrative facade from the axis that rises up the steps in Balboa.",
       "detail": "See the administrative facade from the axis that rises up the steps in Balboa. The hilltop position explains why the building anchors the civic layout of the former Canal Zone.",
       "access": "View the exterior from public space. Contact the institution before planning to go inside.",
-      "cost": "Free",
+      "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Panama Canal Authority",
       "transport": "Take a taxi from Plaza de Francia to the entrance shown on the map. Use marked pedestrian crossings on main roads.",
       "route": [
@@ -4431,18 +5601,29 @@
         [
           "Which stop can I combine with this one?",
           "Continue toward Bridge of the Americas."
+        ],
+        [
+          "Do I need a ticket for the exterior stop?",
+          "Free exterior viewing from public space. Check with the institution about interior visits."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Plan this as an exterior stop in Balboa. View the axis from the foot of the stairs and continue to Miraflores to see the working canal."
         ]
       ],
       "history": "The administration building opened in 1914, the year the canal opened, and anchors Balboa’s civic layout. Its elevated position makes the staircase and the street axis part of the composition.",
       "guide": "Begin in public space at the foot of the stairs and look up to the portico at the centre. Move a few steps sideways to see the height of the base. Plan for an exterior stop and continue to Miraflores if your priority is watching the canal operate.",
-      "managementNote": "The responsible institution is Panama Canal Authority."
+      "managementNote": "The responsible institution is Panama Canal Authority.",
+      "tip": "Plan this as an exterior stop in Balboa. View the axis from the foot of the stairs and continue to Miraflores to see the working canal.",
+      "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
+      "tagline": "The staircase at the heart of Balboa’s civic axis"
     },
     "zh": {
       "name": "巴拿马运河管理大楼",
       "lead": "从巴尔博亚城的台阶沿中轴线抬头看运河管理大楼。",
       "detail": "从巴尔博亚城的台阶沿中轴线抬头看运河管理大楼。大楼坐在高处，旧运河区的公共建筑布局在这里一目了然。",
       "access": "可从公共道路看外观，计划入内前请联系主管机构。",
-      "cost": "免费",
+      "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马运河管理局",
       "transport": "从法国广场打车到地图标出的入口，穿越主干道请走人行横道。",
       "route": [
@@ -4471,12 +5652,24 @@
         [
           "可以和哪一站一起逛？",
           "接着前往美洲大桥。"
+        ],
+        [
+          "只看外观需要买票吗？",
+          "从公共道路看外观免费。入内参观请向管理机构查询。"
+        ],
+        [
+          "时间短，建议先看哪一段？",
+          "把管理大楼安排为巴尔博亚的一处外观停留点。从台阶底端看完中轴，再去米拉弗洛雷斯看运河运作。"
         ]
       ],
       "history": "管理大楼于 1914 年与运河同年启用，是巴尔博亚城公共建筑布局的中心。楼居高处，台阶和街道中轴都成为建筑构图的一部分。",
       "guide": "先站在台阶底端的公共区域仰看居中的门廊，再横移几步观察台基高度。这站按外观游览安排，若主要想看运河运作，可继续去米拉弗洛雷斯。",
-      "managementNote": "管理或运营机构为巴拿马运河管理局。"
+      "managementNote": "管理或运营机构为巴拿马运河管理局。",
+      "tip": "把管理大楼安排为巴尔博亚的一处外观停留点。从台阶底端看完中轴，再去米拉弗洛雷斯看运河运作。",
+      "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
+      "tagline": "沿巴尔博亚市政中轴仰看运河管理大楼"
     },
-    "managementSource": "https://visitcanaldepanama.com/es/sitios-de-interes/"
+    "managementSource": "https://visitcanaldepanama.com/es/sitios-de-interes/",
+    "stayArea": "canal"
   }
 ]

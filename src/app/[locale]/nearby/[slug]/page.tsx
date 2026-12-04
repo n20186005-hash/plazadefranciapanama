@@ -3,9 +3,12 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { mapFor, nearbyAlternates, nearbyLabels, places, visitLabels } from '@/lib/nearby';
+import { accommodationGuide, guideLabels, mapFor, nearbyAlternates, nearbyLabels, places, visitLabels } from '@/lib/nearby';
+import ratingData from '@/lib/nearbyRatings.json';
 import { BASE_URL } from '@/lib/site';
 import type { Locale } from '@/lib/topics';
+
+const ratings: Partial<Record<string, { score: number; count: number; source: string; date: string }>> = ratingData;
 
 type Params = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -40,6 +43,11 @@ export default async function AttractionPage({ params }: Params) {
   const item = place[locale];
   const map = mapFor(place.es.name, place.address);
   const copy = visitLabels[locale];
+  const guide = guideLabels[locale];
+  const rating = ratings[slug];
+  const ratingValue = rating ? `${rating.score.toFixed(1)}/5 (${rating.count.toLocaleString(locale)})` : '';
+  const ratingDate = rating ? new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(rating.date)) : '';
+  const lodging = guide.lodging[place.stayArea as keyof typeof guide.lodging];
   const mapLabel = copy.map.replace('{name}', item.name);
   const url = nearbyAlternates(locale, `/${slug}`).canonical;
   const related = [places[(places.indexOf(place) + places.length - 1) % places.length], places[(places.indexOf(place) + 1) % places.length]];
@@ -56,9 +64,10 @@ export default async function AttractionPage({ params }: Params) {
           <header>
             <a href={`/${locale}/nearby`} style={{ color: 'var(--accent)' }}>← {labels.nearby}</a>
             <h1 className="font-display text-4xl sm:text-5xl font-semibold mt-4 mb-3">{item.name}</h1>
-            <p className="text-lg mb-4" style={{ color: 'var(--text-secondary)' }}>{item.lead}</p>
+            <p className="text-lg mb-4" style={{ color: 'var(--text-secondary)' }}>{item.tagline}</p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <span>{place.address}</span>
+              <a href="#visitor-reviews" className="underline" style={{ color: 'var(--accent)' }}>{ratingValue || guide.rate}</a>
               <span>{item.access}</span>
               <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{mapLabel}</a>
             </div>
@@ -69,40 +78,76 @@ export default async function AttractionPage({ params }: Params) {
               <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}><a href={place.credit} className="underline">{labels.image} · {new URL(place.credit).hostname.replace(/^www\./, '')}</a></figcaption>
             </figure>
           )}
+          <section className="space-y-3">
+            <h2 className="font-display text-2xl">{guide.intro}</h2>
+            <p>{item.detail}</p>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{labels.plan}</h2>
+            <p>{item.tip}</p>
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{guide.features}</h2>
+            <p>{item.faq[0][1]}</p>
+          </section>
           <section className="rounded-2xl border p-5 sm:p-7 space-y-3" style={{ borderColor: 'var(--border-color)', background: 'var(--bg-secondary)' }}>
             <h2 className="font-display text-2xl">{copy.about}{locale === 'zh' ? '' : ' '}{item.name}</h2>
             <p><strong>{copy.manager}</strong>{' · '}{item.managementNote}</p>
             <p>{item.history}</p>
             <a href={place.managementSource} className="inline-block text-sm underline" style={{ color: 'var(--accent)' }}>{labels.source}</a>
           </section>
-          <section className="space-y-3">
-            <h2 className="font-display text-2xl">{copy.highlights}</h2>
-            <p>{item.detail}</p>
-            <p>{item.guide}</p>
-          </section>
           <section>
             <h2 className="font-display text-2xl mb-3">{labels.info}</h2>
             <dl className="divide-y rounded-2xl border px-4" style={{ borderColor: 'var(--border-color)', background: 'var(--bg-secondary)' }}>
-              {[[labels.address, place.address], [labels.visit, item.access], [labels.cost, item.cost], [labels.management, item.manager]].filter(([, value]) => value).map(([term, value]) => (
+              {[[guide.localName, place.es.name], [guide.city, locale === 'zh' ? '巴拿马城' : 'Ciudad de Panamá'], [labels.address, place.address], [labels.visit, item.access], [labels.cost, item.cost], [labels.management, item.managementNote], [guide.rate, ratingValue]].filter(([, value]) => value).map(([term, value]) => (
                 <div key={term} className="grid sm:grid-cols-[1fr_2fr] gap-1 py-3"><dt className="font-semibold">{term}</dt><dd>{value}</dd></div>
               ))}
             </dl>
           </section>
           <section>
+            <h2 className="font-display text-2xl mb-3">{guide.hours}</h2>
+            <p>{item.access}</p>
+            {place.visitNotice && <a href={place.visitNotice} className="underline" style={{ color: 'var(--accent)' }}>{labels.source}</a>}
+          </section>
+          <section>
+            <h2 className="font-display text-2xl mb-3">{guide.admission}</h2>
+            <p>{item.cost}</p>
+          </section>
+          <section>
             <h2 className="font-display text-2xl mb-3">{labels.transport}</h2>
             <p>{item.transport}</p>
+          </section>
+          <section className="space-y-3">
+            <h2 className="font-display text-2xl">{copy.highlights}</h2>
+            <p>{item.guide}</p>
           </section>
           <section>
             <h2 className="font-display text-2xl mb-3">{labels.route}</h2>
             <ol className="list-decimal pl-6 space-y-2">{item.route.map((step) => <li key={step}>{step}</li>)}</ol>
           </section>
           <section>
+            <h2 className="font-display text-2xl mb-3">{guide.notices}</h2>
+            <p>{item.notice}</p>
+          </section>
+          <section>
             <h2 className="font-display text-2xl mb-3">{labels.photo}</h2>
             <p>{item.photo}</p>
           </section>
           <section>
+            <h2 className="font-display text-2xl mb-3">{guide.stay}</h2>
+            <p>{lodging}</p>
+            <a href={accommodationGuide} className="underline" style={{ color: 'var(--accent)' }}>{guide.staySource}</a>
+          </section>
+          <section id="visitor-reviews">
             <h2 className="font-display text-2xl mb-3">{labels.reviews}</h2>
-            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{labels.open}</a>
+            {rating && (
+              <p className="mb-2">
+                <strong>{ratingValue}</strong>{' · '}
+                <a href={rating.source} className="underline">{guide.scoreSource}</a>{' · '}
+                <time dateTime={rating.date}>{ratingDate}</time>
+              </p>
+            )}
+            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{guide.readReviews}</a>
           </section>
           <section>
             <h2 className="font-display text-2xl mb-3">{labels.faq}</h2>
@@ -113,9 +158,9 @@ export default async function AttractionPage({ params }: Params) {
             </div>
           </section>
           <section>
-            <h2 className="font-display text-2xl mb-3">{mapLabel}</h2>
+            <h2 className="font-display text-2xl mb-3">{guide.directions}</h2>
             <p className="mb-2">{place.address}, Ciudad de Panamá</p>
-            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>Google Maps</a>
+            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{mapLabel}</a>
             {place.source && <a href={place.source} className="ml-5 underline" style={{ color: 'var(--accent)' }}>{labels.source}</a>}
           </section>
           <section>
