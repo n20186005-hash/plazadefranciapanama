@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { mapFor, nearbyAlternates, nearbyLabels, places } from '@/lib/nearby';
+import { mapFor, nearbyAlternates, nearbyLabels, places, visitLabels } from '@/lib/nearby';
 import { BASE_URL } from '@/lib/site';
 import type { Locale } from '@/lib/topics';
 
@@ -38,7 +38,9 @@ export default async function AttractionPage({ params }: Params) {
   const place = findPlace(slug);
   const labels = nearbyLabels[locale];
   const item = place[locale];
-  const map = mapFor(place.es.name);
+  const map = mapFor(place.es.name, place.address);
+  const copy = visitLabels[locale];
+  const mapLabel = copy.map.replace('{name}', item.name);
   const url = nearbyAlternates(locale, `/${slug}`).canonical;
   const related = [places[(places.indexOf(place) + places.length - 1) % places.length], places[(places.indexOf(place) + 1) % places.length]];
   const structured = {
@@ -58,7 +60,7 @@ export default async function AttractionPage({ params }: Params) {
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <span>{place.address}</span>
               <span>{item.access}</span>
-              <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{labels.map}</a>
+              <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{mapLabel}</a>
             </div>
           </header>
           {place.image && (
@@ -67,9 +69,16 @@ export default async function AttractionPage({ params }: Params) {
               <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}><a href={place.credit} className="underline">{labels.image} · {new URL(place.credit).hostname.replace(/^www\./, '')}</a></figcaption>
             </figure>
           )}
-          <section>
-            <h2 className="font-display text-2xl mb-3">{labels.plan}</h2>
+          <section className="rounded-2xl border p-5 sm:p-7 space-y-3" style={{ borderColor: 'var(--border-color)', background: 'var(--bg-secondary)' }}>
+            <h2 className="font-display text-2xl">{copy.about}{locale === 'zh' ? '' : ' '}{item.name}</h2>
+            <p><strong>{copy.manager}</strong>{' · '}{item.managementNote}</p>
+            <p>{item.history}</p>
+            <a href={place.managementSource} className="inline-block text-sm underline" style={{ color: 'var(--accent)' }}>{labels.source}</a>
+          </section>
+          <section className="space-y-3">
+            <h2 className="font-display text-2xl">{copy.highlights}</h2>
             <p>{item.detail}</p>
+            <p>{item.guide}</p>
           </section>
           <section>
             <h2 className="font-display text-2xl mb-3">{labels.info}</h2>
@@ -104,7 +113,7 @@ export default async function AttractionPage({ params }: Params) {
             </div>
           </section>
           <section>
-            <h2 className="font-display text-2xl mb-3">{labels.map}</h2>
+            <h2 className="font-display text-2xl mb-3">{mapLabel}</h2>
             <p className="mb-2">{place.address}, Ciudad de Panamá</p>
             <a href={map} className="underline" style={{ color: 'var(--accent)' }}>Google Maps</a>
             {place.source && <a href={place.source} className="ml-5 underline" style={{ color: 'var(--accent)' }}>{labels.source}</a>}
