@@ -167,6 +167,14 @@ export default async function AttractionPage({ params }: Params) {
           <section>
             <h2 className="font-display text-2xl mb-3">{labels.photo}</h2>
             <p>{item.photo}</p>
+            {place.gallery?.map(({ image, credit, caption }) => (
+              <figure key={image} className="mt-4">
+                <img src={image} alt={caption[locale]} loading="lazy" className="w-full max-h-96 object-cover rounded-2xl" />
+                <figcaption className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}>
+                  <a href={credit} className="underline">{caption[locale]}</a>
+                </figcaption>
+              </figure>
+            ))}
           </section>
           <section>
             <h2 className="font-display text-2xl mb-3">{guide.stay}</h2>
