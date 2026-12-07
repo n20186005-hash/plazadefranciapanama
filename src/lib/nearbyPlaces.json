@@ -7125,5 +7125,291 @@
       "notice": "携带饮水，走标示步道，把园内的植物与种子留在原处。",
       "features": "植物步道和动物解说点可组合成短线，入园先通过导览图找出回入口的路线。"
     }
+  },
+  {
+    "slug": "parque-nacional-soberania",
+    "address": "Carretera Gaillard y Camino del Oleoducto, corredor hacia Gamboa",
+    "mapName": "Parque Nacional Soberanía MiAmbiente",
+    "image": "/nearby/parque-nacional-soberania.webp",
+    "credit": "https://aztecacecropia.com/study-sites",
+    "source": "https://es.tourismpanama.com/aire-libre-y-naturaleza/parques-naturales/parques-nacionales/parque-nacional-soberania/",
+    "managementSource": "https://miambiente.gob.pa/miambiente-reinaugura-nueva-sede-y-centro-de-visitantes-del-parque-nacional-soberania/",
+    "stayArea": "canal",
+    "visitNotice": "https://es.tourismpanama.com/aire-libre-y-naturaleza/parques-naturales/parques-nacionales/parque-nacional-soberania/",
+    "es": {
+      "name": "Parque Nacional Soberanía",
+      "lead": "Selva del corredor canalero y observación de aves en el Camino del Oleoducto.",
+      "tagline": "Selva del corredor canalero y observación de aves en el Camino del Oleoducto.",
+      "detail": "Entra temprano para escuchar el bosque antes de elegir cuánto caminar. La sede del parque y el comienzo del Camino del Oleoducto son paradas distintas; usa el acceso que corresponda a tu recorrido.",
+      "access": "MiAMBIENTE publica atención diaria de 06:30 a 16:00 y solicita registro al llegar o en línea.",
+      "cost": "Consulta la tarifa y el registro vigentes en MiAMBIENTE.",
+      "manager": "El Ministerio de Ambiente de Panamá administra el parque y su centro de visitantes.",
+      "managementNote": "El Ministerio de Ambiente de Panamá administra el parque y su centro de visitantes.",
+      "transport": "Desde la ciudad sigue la vía hacia Gamboa. Regístrate con MiAMBIENTE y, para observar aves en el Camino del Oleoducto, fija ese inicio de sendero como punto de llegada.",
+      "route": [
+        "Registra la visita antes de entrar al sendero.",
+        "Camina despacio al inicio del Camino del Oleoducto y detente a escuchar desde el camino.",
+        "Da la vuelta con margen para volver al acceso antes del cierre."
+      ],
+      "photo": "Busca un tramo abierto del camino para encuadrar el dosel; usa un objetivo largo para aves y mantente en la senda.",
+      "history": "El parque se creó en 1980 y protege parte del bosque tropical en el entorno del Canal de Panamá.",
+      "features": "Alterna los claros con los tramos de dosel cerrado: los claros permiten mirar hacia la copa de los árboles y el bosque cerrado favorece la escucha.",
+      "guide": "Alterna los claros con los tramos de dosel cerrado: los claros permiten mirar hacia la copa de los árboles y el bosque cerrado favorece la escucha.",
+      "tip": "Dedica la primera parte de la mañana a un solo sendero. Si vas en taxi, acuerda el regreso antes de entrar.",
+      "notice": "Lleva agua, repelente y calzado con agarre. MiAMBIENTE no permite ingresar con mascotas.",
+      "faq": [
+        [
+          "¿Por dónde empiezo a observar aves?",
+          "El Camino del Oleoducto es una buena primera opción; localiza el inicio del sendero antes de salir."
+        ],
+        [
+          "¿Debo registrarme?",
+          "Sí, MiAMBIENTE indica registrarse en la sede o en línea."
+        ],
+        [
+          "¿Puedo recorrer solo un tramo?",
+          "Sí, haz un recorrido de ida y vuelta con una hora de retorno definida."
+        ],
+        [
+          "¿Se admiten mascotas?",
+          "No, el parque no admite mascotas."
+        ],
+        [
+          "¿Cómo regreso a la ciudad?",
+          "Acuerda con tu conductor un punto y una hora de recogida en el acceso."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Soberanía National Park",
+      "lead": "Canal corridor rainforest and birdwatching along Pipeline Road.",
+      "tagline": "Canal corridor rainforest and birdwatching along Pipeline Road.",
+      "detail": "Arrive early to listen to the forest before deciding how far to walk. The park visitor centre and Pipeline Road trailhead are different stops, so choose the entrance for your walk.",
+      "access": "MiAMBIENTE lists daily hours of 6:30 am–4 pm and asks visitors to register on arrival or online.",
+      "cost": "Check MiAMBIENTE for the admission fee and registration arrangements.",
+      "manager": "Panama’s Ministry of Environment administers the national park and its visitor centre.",
+      "managementNote": "Panama’s Ministry of Environment administers the national park and its visitor centre.",
+      "transport": "Follow the road towards Gamboa from Panama City. Register with MiAMBIENTE and use the Pipeline Road trailhead as your drop-off if birdwatching there.",
+      "route": [
+        "Register your visit before taking the trail.",
+        "Walk slowly along the first stretch of Pipeline Road and pause on the path to listen.",
+        "Turn back with time to reach your entrance before closing."
+      ],
+      "photo": "Frame the canopy from an open stretch of path. Use a long lens for birds and stay on the trail.",
+      "history": "Established in 1980, the park protects tropical forest around the Panama Canal.",
+      "features": "Open stretches give views into the treetops, while closed-canopy sections are good places to stop and listen.",
+      "guide": "Open stretches give views into the treetops, while closed-canopy sections are good places to stop and listen.",
+      "tip": "Give one trail the first part of the morning. Arrange your return before entering if you arrive by taxi.",
+      "notice": "Bring water, insect repellent and shoes with grip. MiAMBIENTE does not allow pets.",
+      "faq": [
+        [
+          "Where should I start birdwatching?",
+          "Pipeline Road is a good first stop. Locate its trailhead before setting out."
+        ],
+        [
+          "Do I need to register?",
+          "Yes. MiAMBIENTE asks visitors to register at the park office or online."
+        ],
+        [
+          "Can I walk only part of the trail?",
+          "Yes. Plan an out-and-back walk with a set turnaround time."
+        ],
+        [
+          "Are pets allowed?",
+          "The park does not allow pets."
+        ],
+        [
+          "How do I get back to the city?",
+          "Agree on a pickup point and time at the entrance with your driver."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "索韦拉尼亚国家公园",
+      "lead": "沿运河森林走上输油管道步道，清晨听鸟、看树冠。",
+      "tagline": "沿运河森林走上输油管道步道，清晨听鸟、看树冠。",
+      "detail": "清晨抵达后，先听一会儿林中的鸟声，再决定往返走多远。公园游客中心和输油管道步道入口是不同的停靠点，按徒步计划选下车位置。",
+      "access": "巴拿马环境部公布每日 06:30–16:00 开放，入园前需在线登记或到公园办公室登记。",
+      "cost": "入园费用和登记方式请查看巴拿马环境部的保护区信息。",
+      "manager": "巴拿马环境部管理国家公园及其游客中心。",
+      "managementNote": "巴拿马环境部管理国家公园及其游客中心。",
+      "transport": "从巴拿马城沿公路往甘博阿方向走。先办理入园登记，计划观鸟时将输油管道步道入口设为下车点。",
+      "route": [
+        "进入步道前完成登记。",
+        "沿输油管道步道起始路段慢走，在步道上停下听鸟。",
+        "预留回到入口的时间，在闭园前折返。"
+      ],
+      "photo": "从步道开阔处拍树冠。拍鸟可用长焦镜头，站在步道上取景。",
+      "history": "公园设立于 1980 年，保护巴拿马运河周边的一片热带森林。",
+      "features": "在林间开阔处抬头看树梢，到树冠密闭处可放慢脚步听鸟声。",
+      "guide": "在林间开阔处抬头看树梢，到树冠密闭处可放慢脚步听鸟声。",
+      "tip": "把上午较早的一段时间留给一条步道。搭车到访时，入园前约好返程接送。",
+      "notice": "带上饮水、驱虫用品和防滑鞋。公园禁止携带宠物入内。",
+      "faq": [
+        [
+          "第一次观鸟从哪条步道开始？",
+          "可先走输油管道步道，出发前找准它的入口。"
+        ],
+        [
+          "需要登记吗？",
+          "需要，环境部要求访客到公园办公室或在线登记。"
+        ],
+        [
+          "可以只走一段吗？",
+          "可以做短程往返，先定好折返时间。"
+        ],
+        [
+          "可以带宠物吗？",
+          "公园禁止宠物入内。"
+        ],
+        [
+          "怎么回巴拿马城？",
+          "与司机提前约好在入口接车的时间和位置。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "panama-rainforest-discovery-center",
+    "address": "Camino del Oleoducto, Gamboa",
+    "mapName": "Panama Rainforest Discovery Center Gamboa",
+    "image": "/nearby/panama-rainforest-discovery-center.webp",
+    "credit": "https://www.tripadvisor.es/Attraction_Review-g1193053-d1841830-Reviews-Panama_Rainforest_Discovery_Center-Gamboa_Colon_Province.html",
+    "source": "https://pipelineroad.org/en/pricing",
+    "managementSource": "https://pipelineroad.org/en/",
+    "stayArea": "canal",
+    "visitNotice": "https://pipelineroad.org/en/pricing",
+    "es": {
+      "name": "Panama Rainforest Discovery Center",
+      "lead": "Una torre de observación y un mirador sobre el lago Calamito en Gamboa.",
+      "tagline": "Una torre de observación y un mirador sobre el lago Calamito en Gamboa.",
+      "detail": "Desde la entrada, sigue los senderos a la torre, a la terraza del centro de visitantes y al mirador del lago. Cada nivel ofrece un ángulo distinto para observar el bosque.",
+      "access": "Todos los días, 07:00–17:00. La boletería cierra a las 16:00.",
+      "cost": "Tarifa regular: USD 30 para extranjeros, USD 12 para nacionales y residentes y USD 5 para niños de 6 a 12 años.",
+      "manager": "La Fundación Avifauna de Panamá desarrolla el centro como espacio de observación y educación ambiental.",
+      "managementNote": "La Fundación Avifauna de Panamá desarrolla el centro como espacio de observación y educación ambiental.",
+      "transport": "Desde Gamboa sigue el Camino del Oleoducto hasta el acceso señalizado del centro. Pide al conductor que te deje en su boletería.",
+      "route": [
+        "Compra la entrada y recoge el mapa.",
+        "Sube a la torre por las plataformas de descanso.",
+        "Pasa por la terraza y termina en el mirador del lago Calamito."
+      ],
+      "photo": "Desde la torre encuadra la continuidad del dosel. En el lago, usa un objetivo largo para fotografiar aves desde el mirador en sombra.",
+      "history": "El centro incorpora estructuras para observar el dosel y los bordes del lago sin abandonar los recorridos habilitados.",
+      "features": "Compara la vista a nivel del suelo con la panorámica de la torre. En Calamito baja la voz y espera sentado a que se muevan las aves acuáticas.",
+      "guide": "Compara la vista a nivel del suelo con la panorámica de la torre. En Calamito baja la voz y espera sentado a que se muevan las aves acuáticas.",
+      "tip": "Si vas por las aves, llega a primera hora. Si prefieres evitar escaleras, pregunta en la entrada por el recorrido hacia el lago.",
+      "notice": "El boleto se compra en la entrada. Lleva agua, repelente y calzado para senderos húmedos.",
+      "faq": [
+        [
+          "¿Necesito reservar?",
+          "La visita regular es autoguiada y el boleto se compra en la entrada."
+        ],
+        [
+          "¿A qué hora cierra la boletería?",
+          "A las 16:00, una hora antes del cierre."
+        ],
+        [
+          "¿Qué hago si no quiero subir la torre?",
+          "Visita la terraza y el mirador del lago, según el recorrido abierto."
+        ],
+        [
+          "¿Dónde se observan colibríes?",
+          "En la terraza del centro de visitantes hay bebederos para colibríes."
+        ],
+        [
+          "¿Cuánto cuesta la entrada de adulto extranjero?",
+          "La tarifa regular publicada es de USD 30."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Panama Rainforest Discovery Center",
+      "lead": "A canopy tower and a lookout over Calamito Lake in Gamboa.",
+      "tagline": "A canopy tower and a lookout over Calamito Lake in Gamboa.",
+      "detail": "From the entrance, take the trails to the tower, visitor deck and lake lookout. The different levels give you different ways to see the forest.",
+      "access": "Daily 7 am–5 pm. The ticket office closes at 4 pm.",
+      "cost": "Regular admission: USD 30 for foreign visitors, USD 12 for nationals and residents, and USD 5 for children aged 6–12.",
+      "manager": "Fundación Avifauna de Panamá developed the centre for wildlife observation and environmental education.",
+      "managementNote": "Fundación Avifauna de Panamá developed the centre for wildlife observation and environmental education.",
+      "transport": "From Gamboa, follow Pipeline Road to the marked centre entrance. Ask your driver for the Discovery Center ticket office.",
+      "route": [
+        "Buy admission and collect the map.",
+        "Climb the tower using the rest platforms along the way.",
+        "Stop at the visitor deck and finish at Calamito Lake lookout."
+      ],
+      "photo": "From the tower, frame the continuous canopy. At the lake, use a long lens from the shaded lookout to photograph waterbirds.",
+      "history": "The centre uses built vantage points to let visitors see the canopy and lakeshore from designated paths.",
+      "features": "Compare the ground-level forest with the view from the tower. At Calamito Lake, sit quietly and give waterbirds time to move into view.",
+      "guide": "Compare the ground-level forest with the view from the tower. At Calamito Lake, sit quietly and give waterbirds time to move into view.",
+      "tip": "Arrive early for birds. If you prefer to avoid stairs, ask at the entrance about the lake route.",
+      "notice": "Tickets are sold at the entrance. Bring water, repellent and shoes suitable for damp trails.",
+      "faq": [
+        [
+          "Do I need to book?",
+          "Regular visits are self-guided and tickets are sold at the entrance."
+        ],
+        [
+          "When does the ticket office close?",
+          "At 4 pm, one hour before the centre closes."
+        ],
+        [
+          "What can I do without climbing the tower?",
+          "Visit the deck and the lake lookout using the open paths."
+        ],
+        [
+          "Where can I watch hummingbirds?",
+          "Look for the feeders by the visitor centre deck."
+        ],
+        [
+          "How much is regular foreign adult admission?",
+          "The published rate is USD 30."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "巴拿马雨林探索中心",
+      "lead": "在甘博阿登观景塔看树冠，再到卡拉米托湖边观鸟。",
+      "tagline": "在甘博阿登观景塔看树冠，再到卡拉米托湖边观鸟。",
+      "detail": "从入口顺着步道走向观景塔、游客中心露台和湖边观景台。塔上、林下与湖边各有不同的观察角度。",
+      "access": "每日 07:00–17:00，售票处 16:00 关闭。",
+      "cost": "常规票价为外国访客 30 美元，巴拿马公民及居民 12 美元，6 至 12 岁儿童 5 美元。",
+      "manager": "巴拿马鸟类基金会（Fundación Avifauna de Panamá）建设该中心，用于自然观察和环境教育。",
+      "managementNote": "巴拿马鸟类基金会（Fundación Avifauna de Panamá）建设该中心，用于自然观察和环境教育。",
+      "transport": "从甘博阿沿输油管道步道方向走，按标牌前往探索中心的独立入口。乘车时把售票处设为下车点。",
+      "route": [
+        "在入口买票并领取地图。",
+        "沿各层休息平台登上观景塔。",
+        "回到游客中心露台，再走到卡拉米托湖观景台。"
+      ],
+      "photo": "在塔上拍连片树冠。到了湖边，可从有树荫的观景台用长焦拍水鸟。",
+      "history": "中心通过观景塔、露台和湖边平台，把树冠与湿地观察接入同一条参观线路。",
+      "features": "先对照塔上和地面看到的森林，再到湖边轻声坐一会儿，等水鸟进入视野。",
+      "guide": "先对照塔上和地面看到的森林，再到湖边轻声坐一会儿，等水鸟进入视野。",
+      "tip": "为观鸟可安排一早到访。不想爬楼梯，可在入口问清通往湖边的路线。",
+      "notice": "现场售票。带上饮水、驱虫用品和适合湿滑步道的鞋。",
+      "faq": [
+        [
+          "常规参观要预约吗？",
+          "常规参观为自助游览，门票在入口购买。"
+        ],
+        [
+          "最晚几点能买票？",
+          "16:00 停止售票，中心在 17:00 关闭。"
+        ],
+        [
+          "不登塔还能看什么？",
+          "可沿开放步道去游客中心露台和湖边观景台。"
+        ],
+        [
+          "哪里容易看到蜂鸟？",
+          "游客中心露台附近设有蜂鸟喂食器，可以在那里停留观察。"
+        ],
+        [
+          "外国成人常规门票是多少？",
+          "园方公布的常规价格为 30 美元。"
+        ]
+      ]
+    }
   }
 ]
