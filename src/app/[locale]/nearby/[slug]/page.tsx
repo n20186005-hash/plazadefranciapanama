@@ -11,6 +11,9 @@ import type { Locale } from '@/lib/topics';
 const ratings: Partial<Record<string, { score: number; count: number; source: string; date: string }>> = ratingData;
 
 const walkingConnections: Partial<Record<string, string[]>> = {
+  'parque-recreativo-omar': ['parque-urraca', 'iglesia-del-carmen'],
+  'parque-urraca': ['parque-recreativo-omar'],
+  'parque-nacional-altos-de-campana': ['parque-nacional-soberania', 'parque-municipal-summit'],
   'museo-orden-de-la-merced': ['iglesia-la-merced', 'plaza-herrera', 'plaza-santa-ana'],
   'iglesia-la-merced': ['museo-orden-de-la-merced', 'plaza-santa-ana', 'casa-de-la-municipalidad'],
   'casa-de-la-municipalidad': ['iglesia-la-merced', 'museo-orden-de-la-merced', 'plaza-santa-ana'],

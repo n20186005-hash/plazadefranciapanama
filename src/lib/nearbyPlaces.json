@@ -7411,5 +7411,291 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "parque-recreativo-omar",
+    "address": "Vía Porras, San Francisco",
+    "mapName": "Parque Recreativo y Cultural Omar Vía Porras",
+    "image": "/nearby/parque-recreativo-omar.webp",
+    "credit": "https://www.tripadvisor.es/Attraction_Review-g294480-d7726789-Reviews-Parque_Recreativo_Omar_Torrijos-Panama_City_Panama_Province.html",
+    "source": "https://parqueomar.gob.pa/",
+    "managementSource": "https://www.gacetaoficial.gob.pa/storage/gacetas/2022/10/29637/GacetaNo_29637_20221005.pdf#page=4",
+    "stayArea": "canal",
+    "visitNotice": "https://parqueomar.gob.pa/",
+    "es": {
+      "name": "Parque Recreativo y Cultural Omar",
+      "lead": "Senderos bajo árboles, deporte y actividades culturales en San Francisco.",
+      "tagline": "Senderos bajo árboles, deporte y actividades culturales en San Francisco.",
+      "detail": "Desde Vía Porras entra al circuito peatonal y elige entre caminar bajo los árboles o acercarte al domo y al anfiteatro. Es una visita urbana que se puede ajustar al calor y al tiempo disponible.",
+      "access": "El sitio oficial indica 04:00–22:00 de lunes a viernes para el público general. La piscina tiene horario separado.",
+      "cost": "Acceso general gratuito; consulta las condiciones propias de instalaciones y actividades.",
+      "manager": "El Ministerio de la Presidencia administra el parque, con el apoyo de su Dirección de Recreación y Deporte.",
+      "managementNote": "El Ministerio de la Presidencia administra el parque, con el apoyo de su Dirección de Recreación y Deporte.",
+      "transport": "Desde el Casco Antiguo, usa taxi hacia la entrada de Vía Porras, en el corregimiento de San Francisco. Para la vuelta, fija el encuentro en la misma entrada.",
+      "route": [
+        "Entra por Vía Porras y localiza el plano.",
+        "Recorre un tramo sombreado del circuito y sigue hacia el domo o el anfiteatro.",
+        "Vuelve por el circuito señalizado hasta la salida."
+      ],
+      "photo": "Al llegar, fotografía el rótulo con la vegetación detrás. Dentro del parque busca un tramo donde se vean los árboles y el sendero juntos.",
+      "history": "Este espacio se consolidó como parque urbano con zonas para ejercicio, recreación y actividades culturales en el centro de la ciudad.",
+      "features": "Alterna los tramos arbolados con los espacios abiertos alrededor del domo y el anfiteatro.",
+      "guide": "Alterna los tramos arbolados con los espacios abiertos alrededor del domo y el anfiteatro.",
+      "tip": "Para caminar con menos calor, ve a primera hora o hacia el final de la tarde.",
+      "notice": "Lleva agua y mantén libres las zonas de paso en eventos o actividades deportivas.",
+      "faq": [
+        [
+          "¿Por dónde entro?",
+          "Por Vía Porras, en San Francisco."
+        ],
+        [
+          "¿Hay que pagar por caminar?",
+          "El acceso general al parque es gratuito."
+        ],
+        [
+          "¿La piscina sigue el horario general?",
+          "No, el sitio oficial publica un horario específico para la piscina."
+        ],
+        [
+          "¿Qué hago si tengo poco tiempo?",
+          "Haz un tramo sombreado de ida y vuelta desde Vía Porras."
+        ],
+        [
+          "¿Dónde veo actividades culturales?",
+          "Consulta la programación oficial del domo y el anfiteatro."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Omar Recreational and Cultural Park",
+      "lead": "Tree-lined paths, sports and cultural events in San Francisco.",
+      "tagline": "Tree-lined paths, sports and cultural events in San Francisco.",
+      "detail": "Enter from Vía Porras and choose a walk under the trees or a route towards the dome and amphitheatre. This is an urban outing you can adapt to the heat and the time available.",
+      "access": "The official site lists public hours of 4 am–10 pm Monday through Friday. The pool has separate hours.",
+      "cost": "General park entry is free. Check individual facilities and activities for their own arrangements.",
+      "manager": "Panama’s Ministry of the Presidency administers the park with the support of its Recreation and Sports Directorate.",
+      "managementNote": "Panama’s Ministry of the Presidency administers the park with the support of its Recreation and Sports Directorate.",
+      "transport": "From Casco Antiguo, take a taxi to the Vía Porras entrance in San Francisco. Arrange to meet there again for the return.",
+      "route": [
+        "Enter from Vía Porras and find the park map.",
+        "Take a shaded stretch of path towards the dome or amphitheatre.",
+        "Follow the marked paths back to the exit."
+      ],
+      "photo": "Photograph the entrance sign against the greenery. Inside, look for a section of path framed by trees.",
+      "history": "The grounds developed into an urban park with areas for exercise, recreation and cultural activities.",
+      "features": "Alternate tree-lined paths with the open areas around the dome and amphitheatre.",
+      "guide": "Alternate tree-lined paths with the open areas around the dome and amphitheatre.",
+      "tip": "Walk early in the morning or late in the afternoon if you want less heat.",
+      "notice": "Bring water and keep walkways clear during events and sporting activities.",
+      "faq": [
+        [
+          "Where do I enter?",
+          "Use the Vía Porras entrance in San Francisco."
+        ],
+        [
+          "Does it cost anything to walk in the park?",
+          "General park access is free."
+        ],
+        [
+          "Does the pool follow park hours?",
+          "The official site lists separate pool hours."
+        ],
+        [
+          "What if I only have a short visit?",
+          "Take an out-and-back walk along a shaded path from Vía Porras."
+        ],
+        [
+          "Where are cultural events held?",
+          "Check the official programme for the dome and amphitheatre."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "奥马尔休闲文化公园",
+      "lead": "从波拉斯大道走进树荫步道、运动场和露天剧场。",
+      "tagline": "从波拉斯大道走进树荫步道、运动场和露天剧场。",
+      "detail": "进入公园后可按时间和天气挑走法。想避开日晒就走树荫路段，想看城市活动空间就往穹顶场馆与露天剧场方向走。",
+      "access": "官网列出的公众开放时间为周一至周五 04:00–22:00，泳池另有开放时间。",
+      "cost": "公园一般入场免费，具体设施与活动按各自安排开放。",
+      "manager": "巴拿马总统事务部在公园休闲与体育部门协助下负责运营与维护。",
+      "managementNote": "巴拿马总统事务部在公园休闲与体育部门协助下负责运营与维护。",
+      "transport": "从老城搭车到圣弗朗西斯科区的波拉斯大道公园入口，离开时也可约在同一入口上车。",
+      "route": [
+        "从波拉斯大道进园，先看园区图。",
+        "沿树荫路段走向穹顶场馆或露天剧场。",
+        "顺标示步道回到入口。"
+      ],
+      "photo": "入口招牌可与后方植被同框。园内可从步道一侧取景，把树列和弯曲的路面一起拍进去。",
+      "history": "公园逐步发展成巴拿马城市中心的公共休闲空间，包含运动、散步和文化活动场地。",
+      "features": "可对照步道的林荫段与场馆周边的开阔空间，感受当地居民散步、运动和参加活动的不同动线。",
+      "guide": "可对照步道的林荫段与场馆周边的开阔空间，感受当地居民散步、运动和参加活动的不同动线。",
+      "tip": "想走得凉快，宜安排在清晨或傍晚。",
+      "notice": "带饮水，遇体育活动或演出时给其他游客留出通道。",
+      "faq": [
+        [
+          "从哪里进园？",
+          "从圣弗朗西斯科区波拉斯大道入口进入。"
+        ],
+        [
+          "散步需要买门票吗？",
+          "公园一般入场免费。"
+        ],
+        [
+          "泳池和公园开放时间一样吗？",
+          "泳池有单独时段，可在公园官网查。"
+        ],
+        [
+          "只有一点时间怎么逛？",
+          "从入口挑一段树荫步道做短程往返。"
+        ],
+        [
+          "在哪里看文化活动安排？",
+          "看公园官网的穹顶场馆和露天剧场节目。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "parque-nacional-altos-de-campana",
+    "address": "Carretera hacia Chicá, Panamá Oeste",
+    "mapName": "Parque Nacional Altos de Campana Puesto de Control Los Pinos",
+    "image": "/nearby/parque-nacional-altos-de-campana.webp",
+    "credit": "https://miambiente.gob.pa/el-sendero-cerro-de-la-cruz-del-parque-nacional-altos-de-campana-vuelve-a-recibir-visitantes/",
+    "source": "https://miambiente.gob.pa/el-sendero-cerro-de-la-cruz-del-parque-nacional-altos-de-campana-vuelve-a-recibir-visitantes/",
+    "managementSource": "https://miambiente.gob.pa/el-sendero-cerro-de-la-cruz-del-parque-nacional-altos-de-campana-vuelve-a-recibir-visitantes/",
+    "stayArea": "canal",
+    "visitNotice": "https://miambiente.gob.pa/el-sendero-cerro-de-la-cruz-del-parque-nacional-altos-de-campana-vuelve-a-recibir-visitantes/",
+    "es": {
+      "name": "Parque Nacional Altos de Campana",
+      "lead": "Bosque de altura y miradores hacia el Pacífico en Panamá Oeste.",
+      "tagline": "Bosque de altura y miradores hacia el Pacífico en Panamá Oeste.",
+      "detail": "En Altos de Campana, las nubes pueden alternar con claros que abren la vista hacia el Pacífico. Empieza en el puesto de control y elige un sendero abierto según el tiempo disponible.",
+      "access": "MiAMBIENTE publica 08:00–16:00 como horario general del parque. Consulta la disponibilidad del sendero en la plataforma de reservas.",
+      "cost": "Consulta y paga la admisión en reservasap.miambiente.gob.pa.",
+      "manager": "MiAMBIENTE administra el parque y la reserva biológica y rehabilitó el sendero Cerro de La Cruz.",
+      "managementNote": "MiAMBIENTE administra el parque y la reserva biológica y rehabilitó el sendero Cerro de La Cruz.",
+      "transport": "Sal de Ciudad de Panamá por la Panamericana hacia Panamá Oeste y toma el desvío a Chicá. Usa el puesto de control Los Pinos como referencia para registrarte.",
+      "route": [
+        "Regístrate al llegar al puesto de control.",
+        "Pregunta por el recorrido habilitado y sigue el sendero marcado hacia el mirador.",
+        "Regresa al acceso con margen suficiente antes del cierre."
+      ],
+      "photo": "Desde el punto de observación habilitado, encuadra una loma cercana como primer plano y deja que las nubes separen los planos del paisaje.",
+      "history": "Altos de Campana conserva bosques de montaña en Panamá Oeste y forma parte del sistema nacional de áreas protegidas.",
+      "features": "Observa cómo cambia la vegetación entre los tramos de bosque cerrado y las vistas desde los puntos altos. En un día despejado, el Pacífico aparece al fondo.",
+      "guide": "Observa cómo cambia la vegetación entre los tramos de bosque cerrado y las vistas desde los puntos altos. En un día despejado, el Pacífico aparece al fondo.",
+      "tip": "Llega temprano y reserva tiempo para el trayecto por carretera. Si vas principalmente por la vista, espera en un lugar habilitado a que pase la nube.",
+      "notice": "Lleva agua, protección para lluvia y calzado con agarre. Mantente en los senderos abiertos.",
+      "faq": [
+        [
+          "¿Dónde se compra la entrada?",
+          "En la plataforma de reservas de áreas protegidas de MiAMBIENTE."
+        ],
+        [
+          "¿Dónde se registra la llegada?",
+          "En el puesto de control correspondiente; usa Los Pinos como referencia."
+        ],
+        [
+          "¿Se puede caminar hacia La Cruz?",
+          "El sendero reabrió en mayo de 2026; consulta su disponibilidad al reservar."
+        ],
+        [
+          "¿Qué pasa si hay nubes bajas?",
+          "Conserva tiempo para el bosque y evita salir de la senda para conseguir una vista."
+        ],
+        [
+          "¿Cómo llego desde la capital?",
+          "Toma la Panamericana hacia Panamá Oeste y el desvío a Chicá."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Altos de Campana National Park",
+      "lead": "Highland forest and Pacific viewpoints in Panamá Oeste.",
+      "tagline": "Highland forest and Pacific viewpoints in Panamá Oeste.",
+      "detail": "Clouds and clear spells alternate above Altos de Campana. Start at the control post and choose an open trail that fits your time.",
+      "access": "MiAMBIENTE lists general park hours of 8 am–4 pm. Check trail availability on the booking platform.",
+      "cost": "Check and pay admission on reservasap.miambiente.gob.pa.",
+      "manager": "MiAMBIENTE manages the park and biological reserve and led restoration work on the Cerro de La Cruz trail.",
+      "managementNote": "MiAMBIENTE manages the park and biological reserve and led restoration work on the Cerro de La Cruz trail.",
+      "transport": "Take the Pan-American Highway west from Panama City and turn towards Chicá. Use the Los Pinos control post as your check-in reference.",
+      "route": [
+        "Check in at the control post.",
+        "Ask which trail is open and follow the marked route to the viewpoint.",
+        "Leave enough time to return to the entrance before closing."
+      ],
+      "photo": "From a designated viewpoint, put a nearby ridge in the foreground and let clouds separate the layers of the landscape.",
+      "history": "Altos de Campana protects Panamá Oeste’s highland forest as part of Panama’s national system of protected areas.",
+      "features": "Watch the transition between closed forest and open views from higher points. On a clear day the Pacific is visible in the distance.",
+      "guide": "Watch the transition between closed forest and open views from higher points. On a clear day the Pacific is visible in the distance.",
+      "tip": "Arrive early and allow time for the road journey. If you chiefly want the view, wait at a designated viewpoint for a break in the cloud.",
+      "notice": "Bring water, rain protection and shoes with grip. Stay on open, marked trails.",
+      "faq": [
+        [
+          "Where do I buy admission?",
+          "Use the protected areas booking platform run by MiAMBIENTE."
+        ],
+        [
+          "Where do I check in?",
+          "At the applicable control point; use Los Pinos as your reference."
+        ],
+        [
+          "Can I hike to La Cruz?",
+          "The trail reopened in May 2026; check its availability when booking."
+        ],
+        [
+          "What if low clouds block the view?",
+          "Spend time in the forest and stay on the trail while waiting for a clear spell."
+        ],
+        [
+          "How do I get there from Panama City?",
+          "Drive west on the Pan-American Highway and turn towards Chicá."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "阿尔托斯德坎帕纳国家公园",
+      "lead": "在西巴拿马的山地林间徒步，从高处看向太平洋。",
+      "tagline": "在西巴拿马的山地林间徒步，从高处看向太平洋。",
+      "detail": "山区的云雾和晴空会交替出现。到检查站后先了解哪些步道开放，再按自己的时间选一条线路。",
+      "access": "巴拿马环境部公布的一般开放时间为 08:00–16:00，步道开放情况可在预约平台查询。",
+      "cost": "通过巴拿马环境部保护区预约平台 reservasap.miambiente.gob.pa 查询并支付门票。",
+      "manager": "国家公园和生物保护区由巴拿马环境部管理，十字山步道也由该部门组织修缮。",
+      "managementNote": "国家公园和生物保护区由巴拿马环境部管理，十字山步道也由该部门组织修缮。",
+      "transport": "从巴拿马城沿泛美公路去西巴拿马，转入通往奇卡的道路，以洛斯皮诺斯检查站作为报到参考点。",
+      "route": [
+        "抵达检查站后先登记。",
+        "问清开放步道，沿标示路线前往观景处。",
+        "给折返留足时间，在闭园前回到入口。"
+      ],
+      "photo": "站在开放的观景点，把近处山脊作为前景，利用云层表现远近不同的山势。",
+      "history": "阿尔托斯德坎帕纳保护着西巴拿马的山地森林，是巴拿马国家保护区体系的一部分。",
+      "features": "留意密林和高处开阔地之间的植被变化，能见度好时可以远眺太平洋。",
+      "guide": "留意密林和高处开阔地之间的植被变化，能见度好时可以远眺太平洋。",
+      "tip": "宜早出发，给公路行程留足时间。专程来看景时，可在开放的观景点等云散开。",
+      "notice": "带饮水、雨具和防滑鞋，沿开放的标示步道行走。",
+      "faq": [
+        [
+          "在哪里买门票？",
+          "在巴拿马环境部的保护区预约平台购买。"
+        ],
+        [
+          "到哪里登记？",
+          "到对应的检查站登记，洛斯皮诺斯检查站可作为导航参考。"
+        ],
+        [
+          "十字山步道能去吗？",
+          "步道在 2026 年 5 月重新开放，预约时可查当天的开放情况。"
+        ],
+        [
+          "云层太低看不见远景怎么办？",
+          "可先观察林间植被，在开放观景处等云散，避免离开步道。"
+        ],
+        [
+          "从首都怎么去？",
+          "沿泛美公路向西，再转往奇卡。"
+        ]
+      ]
+    }
   }
 ]
