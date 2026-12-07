@@ -1429,7 +1429,7 @@
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones. La parroquia publica misas a las 07:00 y 17:00 de lunes a sábado, y a las 07:00, 09:00, 11:00, 13:00 y 17:00 el domingo.",
       "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "Obra Mercedaria de Panamá",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza Herrera, toma Calle 9a Oeste hacia Avenida Central y sigue al cruce con Calle 10a Oeste. La entrada del templo da a la calle.",
       "route": [
         "Empieza en Avenida Central y Calle 10a Oeste, San Felipe.",
         "Desde la acera opuesta, encuadra el relieve de la portada y deja espacio para las dos torres.",
@@ -1464,6 +1464,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Compara la portada con el resto del edificio antes de entrar. Si también vas al museo religioso, organiza esa visita por su propio horario."
+        ],
+        [
+          "¿La visita al museo es la misma que la visita al templo?",
+          "El museo tiene su propio recorrido en el conjunto de La Merced. Consulta las salas por separado si también quieres ver los libros y la platería."
         ]
       ],
       "history": "La portada fue trasladada piedra por piedra desde Panamá Viejo a la nueva ciudad. Por eso una visita al Casco permite reconocer material de la primera capital sin salir de San Felipe.",
@@ -1471,7 +1475,8 @@
       "managementNote": "Entidad a cargo: Obra Mercedaria de Panamá.",
       "tip": "Compara la portada con el resto del edificio antes de entrar. Si también vas al museo religioso, organiza esa visita por su propio horario.",
       "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
-      "tagline": "Una portada de piedra trasladada desde Panamá Viejo"
+      "tagline": "Una portada de piedra trasladada desde Panamá Viejo",
+      "features": "Compara la piedra de la portada trasladada desde Panamá Viejo con los paños laterales. Las juntas visibles ayudan a leer la fachada como un conjunto ensamblado en el nuevo emplazamiento."
     },
     "en": {
       "name": "Church of La Merced",
@@ -1480,7 +1485,7 @@
       "access": "Active church. Check visiting hours and plan around services. Parish Mass is listed at 07:00 and 17:00 Monday to Saturday, and 07:00, 09:00, 11:00, 13:00 and 17:00 on Sundays.",
       "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "Mercedarian Order of Panama",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza Herrera, take Calle 9a Oeste towards Avenida Central and continue to Calle 10a Oeste. The church doorway faces the street.",
       "route": [
         "Start at Avenida Central y Calle 10a Oeste, San Felipe.",
         "Frame the carved doorway from the opposite pavement, leaving room for both towers.",
@@ -1515,6 +1520,10 @@
         [
           "What should I prioritise on a short visit?",
           "Compare the entrance front with the rest of the building before going inside. If you also plan to visit the religious museum, check its separate schedule."
+        ],
+        [
+          "Is the museum visit the same as the church visit?",
+          "The museum has its own route within the La Merced complex. Ask about the separate galleries if you also want to see the books and silverwork."
         ]
       ],
       "history": "The facade was moved stone by stone from Panamá Viejo to the new city. That makes it possible to see fabric from the first capital without leaving San Felipe.",
@@ -1522,7 +1531,8 @@
       "managementNote": "The responsible institution is Mercedarian Order of Panama.",
       "tip": "Compare the entrance front with the rest of the building before going inside. If you also plan to visit the religious museum, check its separate schedule.",
       "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
-      "tagline": "A stone facade carried from Panamá Viejo"
+      "tagline": "A stone facade carried from Panamá Viejo",
+      "features": "Compare the stone portal brought from Panamá Viejo with the side walls. The visible joints help you read the façade as a structure reassembled on its new site."
     },
     "zh": {
       "name": "慈悲圣母教堂",
@@ -1531,7 +1541,7 @@
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。 堂区公布的弥撒为周一至周六 07:00、17:00，周日 07:00、09:00、11:00、13:00、17:00。",
       "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "巴拿马慈悲圣母会",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从埃雷拉广场沿西九街接中央大道，再走到西十街交叉口。教堂入口朝街开放。",
       "route": [
         "先到Avenida Central y Calle 10a Oeste, San Felipe。",
         "从对面人行道取景，既能带到门廊的浮雕，也能留出双塔的位置。",
@@ -1566,6 +1576,10 @@
         [
           "时间短，建议先看哪一段？",
           "进堂前先对比正门石立面和其余墙体。若要看宗教展馆，按附馆自己的时段另留时间。"
+        ],
+        [
+          "博物馆和教堂是同一条参观路线吗？",
+          "博物馆在慈悲圣母教堂建筑群内另有游览动线。想看堂区簿册和银器，可单独询问展厅安排。"
         ]
       ],
       "history": "这座教堂的石立面是从巴拿马旧城逐块拆运到新城的。在圣费利佩散步时，就能直接看到首座都城留下的建材。",
@@ -1573,7 +1587,8 @@
       "managementNote": "管理或运营机构为巴拿马慈悲圣母会。",
       "tip": "进堂前先对比正门石立面和其余墙体。若要看宗教展馆，按附馆自己的时段另留时间。",
       "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
-      "tagline": "从巴拿马旧城迁来的石立面"
+      "tagline": "从巴拿马旧城迁来的石立面",
+      "features": "把从巴拿马旧城迁来的石门面与两侧墙体对照着看，石块间的接缝能帮助辨认这座立面在新址重新组装的痕迹。"
     },
     "managementSource": "https://www.iglesiascascoantiguo.org/",
     "stayArea": "historic",
@@ -1592,7 +1607,7 @@
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
       "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia, toma Avenida A y Calle 3a Este hacia Avenida B. Al llegar a Plaza Bolívar, localiza la iglesia por su torre junto al conjunto del Palacio Bolívar.",
       "route": [
         "Empieza en Plaza Bolívar, San Felipe.",
         "Toma el campanario desde el borde lejano de la plaza para evitar tener que inclinar demasiado la cámara.",
@@ -1627,6 +1642,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Esta parada funciona bien desde la plaza y con poco tiempo. Añade el interior cuando el templo reciba visitantes, y deja libre la entrada al tomar fotos."
+        ],
+        [
+          "¿Desde dónde distingo mejor la torre y la fachada?",
+          "Empieza en el borde opuesto de Plaza Bolívar y acércate solo después de ver el conjunto entre los edificios vecinos."
         ]
       ],
       "history": "La iglesia recuerda el conjunto franciscano que dio nombre a la plaza antes de que pasara a llamarse Plaza Bolívar. El complejo histórico de la manzana se relaciona también con el actual Palacio Bolívar.",
@@ -1634,7 +1653,8 @@
       "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá.",
       "tip": "Esta parada funciona bien desde la plaza y con poco tiempo. Añade el interior cuando el templo reciba visitantes, y deja libre la entrada al tomar fotos.",
       "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
-      "tagline": "El campanario que mira a Plaza Bolívar"
+      "tagline": "El campanario que mira a Plaza Bolívar",
+      "features": "La torre sirve de referencia sobre un entorno de fachadas más bajas. Desde Plaza Bolívar puedes leer en conjunto el templo, el antiguo recinto conventual y los edificios cívicos vecinos."
     },
     "en": {
       "name": "Church of San Francisco de Asís",
@@ -1643,7 +1663,7 @@
       "access": "Active church. Check visiting hours and plan around services.",
       "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, take Avenida A and Calle 3a Este towards Avenida B. At Plaza Bolívar, look for the church tower beside the Palacio Bolívar complex.",
       "route": [
         "Start at Plaza Bolívar, San Felipe.",
         "Shoot the bell tower from the far edge of the square to avoid pointing the camera too steeply upward.",
@@ -1678,6 +1698,10 @@
         [
           "What should I prioritise on a short visit?",
           "This works as a short stop from the square. Add the interior when the church receives visitors, and keep its doorway clear while taking pictures."
+        ],
+        [
+          "Where should I stand to see both the tower and façade?",
+          "Start across Plaza Bolívar and only move closer after taking in how the church sits among its neighbours."
         ]
       ],
       "history": "The church recalls the Franciscan complex that gave the square its name before it became Bolívar Square. The historic block also includes the complex now known as Bolívar Palace.",
@@ -1685,7 +1709,8 @@
       "managementNote": "The local parish community of the Archdiocese of Panama oversees worship.",
       "tip": "This works as a short stop from the square. Add the interior when the church receives visitors, and keep its doorway clear while taking pictures.",
       "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
-      "tagline": "The bell tower overlooking Bolívar Square"
+      "tagline": "The bell tower overlooking Bolívar Square",
+      "features": "The tower rises above the surrounding lower façades. From Plaza Bolívar, take in the church, the former convent grounds and the neighbouring civic buildings together."
     },
     "zh": {
       "name": "圣方济各教堂",
@@ -1694,7 +1719,7 @@
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
       "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场走 A 大道，接东三街往 B 大道。到玻利瓦尔广场后，找玻利瓦尔宫旁的教堂钟塔。",
       "route": [
         "先到Plaza Bolívar, San Felipe。",
         "到广场远侧拍钟塔，镜头不用仰得太高。",
@@ -1729,6 +1754,10 @@
         [
           "时间短，建议先看哪一段？",
           "从广场看外观，短暂停留便能看清钟塔。教堂接待参观时再入内，拍照时为进出的人留出通道。"
+        ],
+        [
+          "从哪里能同时看清钟塔和立面？",
+          "先站到玻利瓦尔广场的对侧，比较教堂与相邻建筑的关系，再靠近看门面。"
         ]
       ],
       "history": "广场改称玻利瓦尔广场前，名字来自这里的方济各会建筑群。相邻的玻利瓦尔宫也与这座历史街坊相连。",
@@ -1736,7 +1765,8 @@
       "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。",
       "tip": "从广场看外观，短暂停留便能看清钟塔。教堂接待参观时再入内，拍照时为进出的人留出通道。",
       "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
-      "tagline": "面对玻利瓦尔广场的钟塔"
+      "tagline": "面对玻利瓦尔广场的钟塔",
+      "features": "钟塔从周围较低的立面中升起。站在玻利瓦尔广场，可把教堂、原修道院建筑群与相邻的公共建筑放在一起看。"
     },
     "managementSource": "https://www.iglesiascascoantiguo.org/",
     "stayArea": "historic"
@@ -1754,7 +1784,7 @@
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
       "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde La Merced, sigue Avenida Central hacia el oeste hasta que la calle se abra en Plaza Santa Ana. Cruza la plaza hacia la fachada del templo.",
       "route": [
         "Empieza en Plaza de Santa Ana, Avenida Central.",
         "Usa el borde de la plaza para encuadrar la entrada sin bloquear a quienes van al culto.",
@@ -1789,6 +1819,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Mira la torre desde la plaza antes de cruzar. Después puedes retomar Avenida Central hacia el Metro sin volver por San Felipe."
+        ],
+        [
+          "¿Puedo combinar la visita con la cafetería histórica?",
+          "Sí. Desde la plaza sigue por Avenida Central hasta Calle 12 Oeste para llegar al Café Coca Cola."
         ]
       ],
       "history": "El templo se desarrolló en el antiguo arrabal de Santa Ana y dio a la plaza vecina su referencia religiosa. Está protegido como parte del patrimonio histórico del Casco Antiguo.",
@@ -1796,7 +1830,8 @@
       "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá.",
       "tip": "Mira la torre desde la plaza antes de cruzar. Después puedes retomar Avenida Central hacia el Metro sin volver por San Felipe.",
       "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
-      "tagline": "El templo que da escala al antiguo arrabal"
+      "tagline": "El templo que da escala al antiguo arrabal",
+      "features": "La torre y la portada se leen mejor juntas desde el parque. El contraste con las tiendas a lo largo de Avenida Central muestra cómo el templo organiza el espacio del antiguo arrabal."
     },
     "en": {
       "name": "Santa Ana Church",
@@ -1805,7 +1840,7 @@
       "access": "Active church. Check visiting hours and plan around services.",
       "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From La Merced, follow Avenida Central west until it opens into Plaza Santa Ana. Cross the square towards the church façade.",
       "route": [
         "Start at Plaza de Santa Ana, Avenida Central.",
         "Use the square’s edge to frame the doorway without blocking people on their way to worship.",
@@ -1840,6 +1875,10 @@
         [
           "What should I prioritise on a short visit?",
           "Look at the tower from the square before crossing. Then rejoin Avenida Central toward the Metro without retracing your steps through San Felipe."
+        ],
+        [
+          "Can I pair the church with the historic café?",
+          "Yes. From the square, follow Avenida Central to Calle 12 Oeste for Café Coca Cola."
         ]
       ],
       "history": "The church developed in the old Santa Ana suburb and became the religious landmark of its square. It is protected as part of the Casco Antiguo historic ensemble.",
@@ -1847,7 +1886,8 @@
       "managementNote": "The local parish community of the Archdiocese of Panama oversees worship.",
       "tip": "Look at the tower from the square before crossing. Then rejoin Avenida Central toward the Metro without retracing your steps through San Felipe.",
       "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
-      "tagline": "The church that anchors the former suburb of Santa Ana"
+      "tagline": "The church that anchors the former suburb of Santa Ana",
+      "features": "The tower and doorway are easiest to see together from the park. The contrast with the shops along Avenida Central shows how the church shapes the former suburb’s public space."
     },
     "zh": {
       "name": "圣安娜教堂",
@@ -1856,7 +1896,7 @@
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
       "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从慈悲圣母教堂沿中央大道向西，走到街道展开的圣安娜广场，再横过广场到教堂门前。",
       "route": [
         "先到Plaza de Santa Ana, Avenida Central。",
         "从广场边远拍门口，给前来做礼拜的人留出通道。",
@@ -1891,6 +1931,10 @@
         [
           "时间短，建议先看哪一段？",
           "先在广场看塔楼，再横穿到教堂。看完右接中央大道往地铁方向走，无需折回圣费利佩。"
+        ],
+        [
+          "能顺路去历史咖啡馆吗？",
+          "可以。从广场继续沿中央大道走到西十二街，就会到可口可乐老咖啡馆。"
         ]
       ],
       "history": "教堂成长于旧时的圣安娜城郊，成为同名广场的宗教地标，也是巴拿马老城区受保护的一部分。",
@@ -1898,7 +1942,8 @@
       "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。",
       "tip": "先在广场看塔楼，再横穿到教堂。看完接上中央大道往地铁方向走，无需折回圣费利佩。",
       "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
-      "tagline": "勾勒圣安娜旧城郊格局的堂区教堂"
+      "tagline": "勾勒圣安娜旧城郊格局的堂区教堂",
+      "features": "从公园里能把钟塔和入口一起看清。再对照中央大道沿线的店面，可以看出教堂在旧城墙外街区如何组织公共空间。"
     },
     "managementSource": "https://sicultura.gob.pa/espacios-culturales/monumentos-sitios-declarados-patrimonio/conjunto-monumental-historico-del-casco-antiguo-de-la-ciudad-de-panama",
     "stayArea": "historic"
@@ -1916,7 +1961,7 @@
       "access": "Observación exterior desde la acera. Respeta los cierres y las vallas.",
       "cost": "Vista exterior gratuita desde la vía pública.",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia, sube hasta Avenida A y sigue al cruce con Calle 3a Oeste. Busca el arco de ladrillo dentro de las ruinas, junto al antiguo edificio de la capilla.",
       "route": [
         "Empieza en Av. A y Calle 3a Oeste, San Felipe.",
         "Desde la acera, busca un ángulo lateral que separe el arco de los muros del fondo.",
@@ -1951,6 +1996,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Haz dos paradas cortas desde la acera, primero frente al arco y luego en la esquina lateral. La segunda vista permite entender el grosor de los muros."
+        ],
+        [
+          "¿Desde la calle se distingue el arco?",
+          "Sí. Empieza en Avenida A y desplázate por la acera para buscar un ángulo abierto, siempre fuera del vallado."
         ]
       ],
       "history": "Las ruinas conservan parte del convento dominico colonial. Su arco rebajado de ladrillo salvaba más de once metros y sostenía el coro elevado de la iglesia.",
@@ -1958,7 +2007,8 @@
       "managementNote": "El Ministerio de Cultura y el Ministerio de Gobierno participan en la restauración del Arco Chato.",
       "tip": "Haz dos paradas cortas desde la acera, primero frente al arco y luego en la esquina lateral. La segunda vista permite entender el grosor de los muros.",
       "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
-      "tagline": "Un arco rebajado de ladrillo entre ruinas dominicas"
+      "tagline": "Un arco rebajado de ladrillo entre ruinas dominicas",
+      "features": "Mira dónde el arco se apoya en los muros: su perfil bajo contrasta con las paredes altas que quedan del conjunto. La capilla vecina tiene un uso museístico y una entrada distinta."
     },
     "en": {
       "name": "Santo Domingo Convent and Arco Chato",
@@ -1967,7 +2017,7 @@
       "access": "View from the pavement. Follow barriers and closures along the site.",
       "cost": "Free exterior viewing from public space.",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, walk up to Avenida A and reach Calle 3a Oeste. Look for the brick arch set within the ruins beside the former chapel.",
       "route": [
         "Start at Av. A y Calle 3a Oeste, San Felipe.",
         "From the pavement, take a side angle so the arch stands out from the walls behind it.",
@@ -2002,6 +2052,10 @@
         [
           "What should I prioritise on a short visit?",
           "Make two short pavement stops, first facing the arch and then at the side corner. The second view shows the thickness of the walls."
+        ],
+        [
+          "Can I see the arch from the street?",
+          "Yes. Start on Avenida A and move along the sidewalk for a clear angle while staying outside the barriers."
         ]
       ],
       "history": "The ruins preserve part of the colonial Dominican convent. Its shallow brick arch spanned more than eleven metres and supported the church’s upper choir.",
@@ -2009,7 +2063,8 @@
       "managementNote": "The Ministry of Culture and the Ministry of Government are involved in restoring Arco Chato.",
       "tip": "Make two short pavement stops, first facing the arch and then at the side corner. The second view shows the thickness of the walls.",
       "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
-      "tagline": "A shallow brick arch among Dominican ruins"
+      "tagline": "A shallow brick arch among Dominican ruins",
+      "features": "Look at where the arch rests on the walls. Its low profile contrasts with the surviving tall walls. The neighbouring chapel houses a museum with a separate entrance."
     },
     "zh": {
       "name": "圣多明各修道院遗址与平拱",
@@ -2018,7 +2073,7 @@
       "access": "可在人行道看外观，按现场围栏和封闭提示通行。",
       "cost": "从公共区域看外观免费。",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场走上 A 大道，到西三街交叉口，在旧礼拜堂旁的修道院遗址里找砖拱。",
       "route": [
         "先到Av. A y Calle 3a Oeste, San Felipe。",
         "从人行道斜拍，让平拱和后方的石墙错开。",
@@ -2053,6 +2108,10 @@
         [
           "时间短，建议先看哪一段？",
           "在人行道上停两次，先正看平拱，再走到侧面街角。第二个角度能看清墙有多厚。"
+        ],
+        [
+          "站在街上看得到平拱吗？",
+          "可以。从 A 大道人行道找开阔角度，留在围栏外观看。"
         ]
       ],
       "history": "遗址保存了殖民时期道明会修道院的一部分。低弧形砖拱的跨度超过 11 米，原本用来支撑教堂上方的唱诗席。",
@@ -2060,7 +2119,8 @@
       "managementNote": "巴拿马文化部与政府事务部共同参与平拱遗址修复。",
       "tip": "在人行道上停两次，先正看平拱，再走到侧面街角。第二个角度能看清墙有多厚。",
       "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
-      "tagline": "殖民时期道明会修道院遗址里的低弧砖拱"
+      "tagline": "殖民时期道明会修道院遗址里的低弧砖拱",
+      "features": "看砖拱两端落在墙体何处，低矮的拱线与遗址残存的高墙正好形成对照。旁边改作博物馆的礼拜堂有独立入口。"
     },
     "managementSource": "https://micultura.gob.pa/2025/04/21/panama-da-inicio-a-la-restauracion-del-arco-chato-en-casco-antiguo/",
     "stayArea": "historic"
@@ -2078,7 +2138,7 @@
       "access": "Visita exterior desde la vía pública; consulta con la institución antes de planificar un ingreso.",
       "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Ministerio de Relaciones Exteriores",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia, enlaza Avenida A con Calle 3a Este y llega a Plaza Bolívar. Localiza el acceso del Ministerio de Relaciones Exteriores junto a la iglesia de San Francisco.",
       "route": [
         "Empieza en Calle 3a Este, San Felipe.",
         "Fotografía la fachada desde el espacio público de Plaza Bolívar, dejando libre el acceso.",
@@ -2113,6 +2173,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Dedica unos minutos a ubicar el Salón Bolívar en el conjunto. Para un paseo sin reserva, centra la visita en la relación entre palacio, iglesia y plaza."
+        ],
+        [
+          "¿Puedo entrar al salón como parte de un paseo libre?",
+          "Planifica una visita por separado con el Ministerio de Relaciones Exteriores. Desde la plaza puedes ver el exterior durante el paseo."
         ]
       ],
       "history": "El Salón Bolívar ocupa parte del antiguo conjunto franciscano y está ligado al Congreso Anfictiónico de 1826. En la actualidad el complejo es sede del Ministerio de Relaciones Exteriores.",
@@ -2120,7 +2184,8 @@
       "managementNote": "Entidad a cargo: Ministerio de Relaciones Exteriores.",
       "tip": "Dedica unos minutos a ubicar el Salón Bolívar en el conjunto. Para un paseo sin reserva, centra la visita en la relación entre palacio, iglesia y plaza.",
       "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
-      "tagline": "El conjunto franciscano ligado al Congreso de 1826"
+      "tagline": "El conjunto franciscano ligado al Congreso de 1826",
+      "features": "El salón histórico forma parte del antiguo conjunto franciscano. Desde la plaza se ve que el templo y las dependencias del palacio son edificios contiguos con funciones distintas."
     },
     "en": {
       "name": "Bolívar Palace",
@@ -2129,7 +2194,7 @@
       "access": "View the exterior from public space. Contact the institution before planning to go inside.",
       "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Ministry of Foreign Affairs",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, connect Avenida A with Calle 3a Este and walk to Plaza Bolívar. Find the Foreign Ministry entrance beside San Francisco Church.",
       "route": [
         "Start at Calle 3a Este, San Felipe.",
         "Photograph the facade from Bolívar Square and keep the entrance clear.",
@@ -2164,6 +2229,10 @@
         [
           "What should I prioritise on a short visit?",
           "Spend a few minutes locating Bolívar Hall within the complex. For a walk without a booking, focus on the relationship between palace, church and square."
+        ],
+        [
+          "Can I enter the hall during a casual walk?",
+          "Arrange a separate visit with the Foreign Ministry. The exterior can be viewed from the square during your walk."
         ]
       ],
       "history": "The Bolívar Hall is part of the former Franciscan complex and is associated with the 1826 Congress of Panama. Today the complex houses the Ministry of Foreign Affairs.",
@@ -2171,7 +2240,8 @@
       "managementNote": "The responsible institution is Ministry of Foreign Affairs.",
       "tip": "Spend a few minutes locating Bolívar Hall within the complex. For a walk without a booking, focus on the relationship between palace, church and square.",
       "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
-      "tagline": "The Franciscan complex linked to the Congress of 1826"
+      "tagline": "The Franciscan complex linked to the Congress of 1826",
+      "features": "The historic hall is part of the former Franciscan complex. From the square, you can see how the church and palace buildings sit side by side while serving different functions."
     },
     "zh": {
       "name": "玻利瓦尔宫",
@@ -2180,7 +2250,7 @@
       "access": "可从公共道路看外观，计划入内前请联系主管机构。",
       "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马外交部",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场经 A 大道接东三街到玻利瓦尔广场，外交部入口在圣方济各教堂旁。",
       "route": [
         "先到Calle 3a Este, San Felipe。",
         "从玻利瓦尔广场的公共区域拍立面，把入口留给出入人员。",
@@ -2215,6 +2285,10 @@
         [
           "时间短，建议先看哪一段？",
           "先辨认玻利瓦尔厅在建筑群里的位置。普通步行游览可聚焦宫殿、教堂与广场的关系。"
+        ],
+        [
+          "散步经过时可以直接进会议厅吗？",
+          "参观会议厅可另向外交部查询安排。步行路线上可先从广场看外观。"
         ]
       ],
       "history": "玻利瓦尔厅在旧方济各会建筑群内，与 1826 年召开的巴拿马会议相关。这里如今是巴拿马外交部所在地。",
@@ -2222,7 +2296,8 @@
       "managementNote": "管理或运营机构为巴拿马外交部。",
       "tip": "先辨认玻利瓦尔厅在建筑群里的位置。普通步行游览可聚焦宫殿、教堂与广场的关系。",
       "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
-      "tagline": "与 1826 年巴拿马会议相连的方济各会建筑群"
+      "tagline": "与 1826 年巴拿马会议相连的方济各会建筑群",
+      "features": "历史会议厅属于原方济各会建筑群。在广场上可看出教堂和宫殿建筑紧邻，但分别承担宗教与政务功能。"
     },
     "managementSource": "https://mire.gob.pa/",
     "stayArea": "historic"
@@ -2240,7 +2315,7 @@
       "access": "Visita exterior desde la vía pública; consulta con la institución antes de planificar un ingreso.",
       "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Presidencia de la República",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza Bolívar sigue el tramo abierto hacia Avenida Eloy Alfaro para acercarte al exterior del palacio. Regresa por Avenida B si hay controles en el descenso.",
       "route": [
         "Empieza en Avenida Eloy Alfaro, San Felipe.",
         "Deja distancia entre tú y el acceso oficial y encuadra las líneas de la fachada desde la calle.",
@@ -2275,6 +2350,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Toma el palacio como una parada exterior de paso. Si hay un desvío señalizado, enlaza de nuevo con Avenida B y sigue hacia Plaza Bolívar."
+        ],
+        [
+          "¿Cómo sigo si la calle tiene un control de acceso?",
+          "Respeta el control, vuelve a Avenida B y utiliza Plaza Bolívar como punto de referencia para retomar tu paseo."
         ]
       ],
       "history": "El palacio presidencial ocupa un conjunto remodelado en el siglo XX frente a la bahía. Su nombre alude a las garzas asociadas al patio, que forma parte de un recinto de gobierno.",
@@ -2282,7 +2361,8 @@
       "managementNote": "Entidad a cargo: Presidencia de la República.",
       "tip": "Toma el palacio como una parada exterior de paso. Si hay un desvío señalizado, enlaza de nuevo con Avenida B y sigue hacia Plaza Bolívar.",
       "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
-      "tagline": "El frente de la sede presidencial sobre la bahía"
+      "tagline": "El frente de la sede presidencial sobre la bahía",
+      "features": "Los balcones y galerías se aprecian desde la vía pública cuando el tramo está abierto. La orientación hacia la bahía es más clara al acercarte desde la parte baja del barrio."
     },
     "en": {
       "name": "Palace of the Herons",
@@ -2291,7 +2371,7 @@
       "access": "View the exterior from public space. Contact the institution before planning to go inside.",
       "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Office of the President",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza Bolívar, follow the open street towards Avenida Eloy Alfaro to view the palace exterior. Return along Avenida B if controls are in place downhill.",
       "route": [
         "Start at Avenida Eloy Alfaro, San Felipe.",
         "Leave space around the official entrance and frame the facade from the street.",
@@ -2326,6 +2406,10 @@
         [
           "What should I prioritise on a short visit?",
           "Use the palace as an exterior stop along the walk. Follow any posted detour back to Avenida B and continue toward Bolívar Square."
+        ],
+        [
+          "What if there is an access checkpoint?",
+          "Follow the instructions, return to Avenida B and use Plaza Bolívar to get your bearings before continuing."
         ]
       ],
       "history": "The presidential palace occupies a complex remodelled in the twentieth century on the bay. Its name refers to the herons associated with its courtyard, part of a working government compound.",
@@ -2333,7 +2417,8 @@
       "managementNote": "The responsible institution is Office of the President.",
       "tip": "Use the palace as an exterior stop along the walk. Follow any posted detour back to Avenida B and continue toward Bolívar Square.",
       "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
-      "tagline": "The presidential palace frontage on the bay"
+      "tagline": "The presidential palace frontage on the bay",
+      "features": "The balconies and galleries are visible from the public street when that section is open. The palace’s orientation towards the bay becomes clearer from the lower part of the district."
     },
     "zh": {
       "name": "白鹭宫",
@@ -2342,7 +2427,7 @@
       "access": "可从公共道路看外观，计划入内前请联系主管机构。",
       "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马总统府",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从玻利瓦尔广场沿开放路段往埃洛伊·阿尔法罗大道走，看总统府外观。下行街道有管制时，从 B 大道回到广场。",
       "route": [
         "先到Avenida Eloy Alfaro, San Felipe。",
         "与政务入口保持距离，从街上拍建筑立面的线条。",
@@ -2377,6 +2462,10 @@
         [
           "时间短，建议先看哪一段？",
           "把白鹭宫安排为顺路看外观的一站。遇到标示绕行时，接回 B 大道，继续前往玻利瓦尔广场。"
+        ],
+        [
+          "街上有安保检查点怎么走？",
+          "按现场指引通行，必要时退回 B 大道，以玻利瓦尔广场为参照继续游览。"
         ]
       ],
       "history": "总统府建筑群面朝海湾，20 世纪经历过改建。白鹭宫的名字来自庭院里的白鹭，庭院属于政务区域。",
@@ -2384,7 +2473,8 @@
       "managementNote": "管理或运营机构为巴拿马总统府。",
       "tip": "把白鹭宫安排为顺路看外观的一站。遇到标示绕行时，接回 B 大道，继续前往玻利瓦尔广场。",
       "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
-      "tagline": "面朝巴拿马湾的总统府外廊"
+      "tagline": "面朝巴拿马湾的总统府外廊",
+      "features": "开放街段可看见阳台和外廊。走到街区较低的位置，更容易理解建筑朝向海湾的布局。"
     },
     "managementSource": "https://www.presidencia.gob.pa/",
     "stayArea": "historic"
@@ -2402,7 +2492,7 @@
       "access": "Observación exterior desde la acera. Respeta los cierres y las vallas.",
       "cost": "Vista exterior gratuita desde la vía pública. Consulta con la entidad para visitas interiores.",
       "manager": "Municipio de Panamá",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia, sigue Avenida A hacia Calle 4a Este y busca la esquina con Avenida Central. La casa se distingue por su balcón largo de madera.",
       "route": [
         "Empieza en Av. Central y Calle 4a Este, San Felipe.",
         "Colócate en la acera contraria y enmarca la casa completa, desde el umbral hasta el alero.",
@@ -2437,6 +2527,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Primero observa el frente completo desde enfrente y luego cambia al ángulo de esquina. Así se distingue la profundidad de la casa en la manzana."
+        ],
+        [
+          "¿Dónde me coloco para comparar las dos fachadas?",
+          "Usa la acera de la esquina de Avenida Central y Calle 4a Este, dejando libre el tránsito peatonal."
         ]
       ],
       "history": "Esta casa dieciochesca conserva la escala de una residencia colonial en una calle de edificios públicos. El Municipio de Panamá la ha recuperado como inmueble patrimonial.",
@@ -2444,7 +2538,8 @@
       "managementNote": "Entidad a cargo: Municipio de Panamá.",
       "tip": "Primero observa el frente completo desde enfrente y luego cambia al ángulo de esquina. Así se distingue la profundidad de la casa en la manzana.",
       "notice": "Haz la visita exterior desde la vía pública. Respeta las barreras, los accesos de trabajo y la señalización de las zonas cerradas.",
-      "tagline": "Una casa colonial que aún conserva la escala doméstica"
+      "tagline": "Una casa colonial que aún conserva la escala doméstica",
+      "features": "El balcón se proyecta sobre la calle y marca la planta alta de una vivienda de escala más estrecha que los edificios públicos vecinos. Desde la esquina se distingue mejor la profundidad de la casa."
     },
     "en": {
       "name": "Casa Góngora",
@@ -2453,7 +2548,7 @@
       "access": "View from the pavement. Follow barriers and closures along the site.",
       "cost": "Free exterior viewing from public space. Check with the institution about interior visits.",
       "manager": "Municipality of Panama City",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, follow Avenida A towards Calle 4a Este and find the corner with Avenida Central. Look for the long wooden balcony.",
       "route": [
         "Start at Av. Central y Calle 4a Este, San Felipe.",
         "Stand on the opposite pavement and frame the house from its doorstep to the eaves.",
@@ -2488,6 +2583,10 @@
         [
           "What should I prioritise on a short visit?",
           "Start across the street with a full view of the front, then move to the corner. The change in angle reveals how far the house extends into the block."
+        ],
+        [
+          "Where can I compare the two street fronts?",
+          "Stand on the sidewalk at Avenida Central and Calle 4a Este, keeping the pedestrian route clear."
         ]
       ],
       "history": "This eighteenth-century house preserves the scale of a colonial residence on a street of civic buildings. Panama City has worked to restore it as a heritage property.",
@@ -2495,7 +2594,8 @@
       "managementNote": "The responsible institution is Municipality of Panama City.",
       "tip": "Start across the street with a full view of the front, then move to the corner. The change in angle reveals how far the house extends into the block.",
       "notice": "View the exterior from public space. Keep clear of barriers, working entrances and marked closed areas.",
-      "tagline": "A colonial house that retains its domestic scale"
+      "tagline": "A colonial house that retains its domestic scale",
+      "features": "The projecting balcony marks the upper floor of a house narrower in scale than the surrounding public buildings. Its depth is easier to see from the corner."
     },
     "zh": {
       "name": "贡戈拉故居",
@@ -2504,7 +2604,7 @@
       "access": "可在人行道看外观，按现场围栏和封闭提示通行。",
       "cost": "从公共道路看外观免费。入内参观请向管理机构查询。",
       "manager": "巴拿马城市政府",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场沿 A 大道到东四街，找它与中央大道的交叉口。带长木阳台的房子就是这站。",
       "route": [
         "先到Av. Central y Calle 4a Este, San Felipe。",
         "站在对面人行道，从门槛到屋檐拍一张完整立面。",
@@ -2539,6 +2639,10 @@
         [
           "时间短，建议先看哪一段？",
           "先从正对面看整栋立面，再到街角斜看，更容易辨认房屋在街坊里的进深。"
+        ],
+        [
+          "站在哪里可以比较两个街面的立面？",
+          "在中央大道与东四街交会处的人行道观察，给经过的行人留出通道。"
         ]
       ],
       "history": "这栋 18 世纪民宅至今保留殖民住宅的尺度，在周边公共建筑之间很容易辨认。巴拿马城市政府曾对这座历史建筑开展修复。",
@@ -2546,7 +2650,8 @@
       "managementNote": "管理或运营机构为巴拿马城市政府。",
       "tip": "先从正对面看整栋立面，再到街角斜看，更容易辨认房屋在街坊里的进深。",
       "notice": "在公共道路上看外观，避开围栏、办公入口及标示关闭的区域。",
-      "tagline": "老城公共建筑之间的一座殖民时期民宅"
+      "tagline": "老城公共建筑之间的一座殖民时期民宅",
+      "features": "突出的木阳台标示着这栋民宅的上层，和附近的公共建筑相比，房屋面宽更窄。站在转角更容易看出住宅进深。"
     },
     "managementSource": "https://mupa.gob.pa/46731-2/",
     "stayArea": "historic"
@@ -2564,7 +2669,7 @@
       "access": "Martes a viernes 10:00–16:30; sábado y domingo 10:00–17:00. Lunes cerrado.",
       "cost": "Gratis",
       "manager": "Iniciativa de la Fundación Alberto Motta",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza Herrera camina hacia La Merced y busca la entrada de El Colegio II por Calle José D. de la Obaldía. Confirma el nombre del museo en esa entrada.",
       "route": [
         "Empieza en El Colegio II, Calle José D. de la Obaldía, San Felipe.",
         "Usa la entrada con el nombre MuMo para identificar el museo en tu foto de ruta.",
@@ -2599,6 +2704,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Alterna una pieza geométrica y una figurativa. Mira primero la composición entera y después acércate para reconocer las capas recortadas."
+        ],
+        [
+          "¿Qué piezas conviene comparar si tengo poco tiempo?",
+          "Busca una composición geométrica y otra figurativa. Compara en qué zonas se revelan las capas de color."
         ]
       ],
       "history": "La mola es un panel cosido que forma parte de la indumentaria guna. El museo reúne piezas históricas y contemporáneas para mostrar cómo cambian los motivos y las decisiones de sus creadoras.",
@@ -2606,7 +2715,8 @@
       "managementNote": "Entidad a cargo: Iniciativa de la Fundación Alberto Motta.",
       "tip": "Alterna una pieza geométrica y una figurativa. Mira primero la composición entera y después acércate para reconocer las capas recortadas.",
       "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
-      "tagline": "Capas, puntadas y diseños de la tradición textil guna"
+      "tagline": "Capas, puntadas y diseños de la tradición textil guna",
+      "features": "Las molas cambian según la distancia de observación. Desde lejos se aprecia la composición; cerca, los cortes dejan ver capas de tela de distintos colores que forman el dibujo."
     },
     "en": {
       "name": "Mola Museum",
@@ -2615,7 +2725,7 @@
       "access": "Tuesday–Friday 10:00–16:30, weekends 10:00–17:00. Closed Monday.",
       "cost": "Free",
       "manager": "An initiative of the Alberto Motta Foundation",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza Herrera, walk towards La Merced and find the El Colegio II entrance on Calle José D. de la Obaldía. Look for the museum name at that entrance.",
       "route": [
         "Start at El Colegio II, Calle José D. de la Obaldía, San Felipe.",
         "Use the MuMo sign at the entrance to identify the museum in your route photos.",
@@ -2650,6 +2760,10 @@
         [
           "What should I prioritise on a short visit?",
           "Look at a geometric panel and a figurative one. Read the whole design first, then move closer to see the cut layers."
+        ],
+        [
+          "Which pieces should I compare on a short visit?",
+          "Find one geometric design and one figurative work. Compare where the layers of colour show through."
         ]
       ],
       "history": "A mola is a sewn panel forming part of Guna dress. The museum pairs historical and contemporary pieces to show how motifs and the choices of their makers change over time.",
@@ -2657,7 +2771,8 @@
       "managementNote": "The responsible institution is An initiative of the Alberto Motta Foundation.",
       "tip": "Look at a geometric panel and a figurative one. Read the whole design first, then move closer to see the cut layers.",
       "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
-      "tagline": "Layers, stitches and designs from the Guna textile tradition"
+      "tagline": "Layers, stitches and designs from the Guna textile tradition",
+      "features": "Molas look different at different distances. Step back for the composition, then look closely at how cuts reveal layers of coloured cloth to form the design."
     },
     "zh": {
       "name": "莫拉织艺博物馆",
@@ -2666,7 +2781,7 @@
       "access": "周二至周五 10:00–16:30，周末 10:00–17:00，周一闭馆。",
       "cost": "免费",
       "manager": "由阿尔贝托·莫塔基金会发起",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从埃雷拉广场往慈悲圣母教堂方向走，在何塞·德拉奥瓦尔迪亚街找到 El Colegio II 的入口，再看博物馆标示。",
       "route": [
         "先到El Colegio II, Calle José D. de la Obaldía, San Felipe。",
         "拍行程记录时，把入口的 MuMo 标识带进画面。",
@@ -2701,6 +2816,10 @@
         [
           "时间短，建议先看哪一段？",
           "选一件几何纹样和一件具象作品来对照。先看整体，再靠近辨认布料裁口和叠层。"
+        ],
+        [
+          "时间短，建议比较哪两类作品？",
+          "选一件几何纹样和一件具象作品，对照它们在哪些区域露出不同颜色的布层。"
         ]
       ],
       "history": "莫拉是古纳传统服饰上的缝制布片。馆内并陈早期和当代作品，让不同年代的题材和制作者的选择可以相互比较。",
@@ -2708,7 +2827,8 @@
       "managementNote": "管理或运营机构为由阿尔贝托·莫塔基金会发起。",
       "tip": "选一件几何纹样和一件具象作品来对照。先看整体，再靠近辨认布料裁口和叠层。",
       "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
-      "tagline": "从叠层、针脚和图案读懂古纳织物"
+      "tagline": "从叠层、针脚和图案读懂古纳织物",
+      "features": "莫拉织艺远看是完整构图，走近能发现不同色布料的叠层如何从剪口露出，共同组成图案。"
     },
     "managementSource": "https://museodelamola.org/",
     "stayArea": "historic"
