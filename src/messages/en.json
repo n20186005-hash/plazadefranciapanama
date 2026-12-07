@@ -1,4 +1,14 @@
 {
+  "accessibility": {
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle color theme",
+    "breadcrumb": "Breadcrumb",
+    "closeGallery": "Close photo viewer",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "rating": "{count} out of 5",
+    "mapFrame": "Google Maps for Plaza de Francia, Panama City"
+  },
   "meta": {
     "title": "Plaza de Francia Panama 2026: Restoration & Visitor Guide",
     "description": "Explore Plaza de Francia in Panama City's Casco Viejo. Check restoration updates, current access information, history, directions and nearby landmarks."

@@ -1,10 +1,10 @@
-import { useTranslations } from 'next-intl';
+import { useFormatter, useTranslations } from 'next-intl';
 import { ATTRACTION } from '@/lib/site';
 
-function Stars({ count }: { count: number }) {
+function Stars({ count, label }: { count: number; label: string }) {
   const full = Math.round(count);
   return (
-    <div className="flex gap-1" aria-label={`${count} out of 5`}>
+    <div className="flex gap-1" role="img" aria-label={label}>
       {[1, 2, 3, 4, 5].map((i) => (
         <svg
           key={i}
@@ -23,9 +23,11 @@ function Stars({ count }: { count: number }) {
 
 export default function Reviews() {
   const t = useTranslations('reviews');
+  const a11y = useTranslations('accessibility');
+  const format = useFormatter();
   const mapsUrl = ATTRACTION.mapsShareUrl;
   const rating = ATTRACTION.googleRating;
-  const reviewCount = ATTRACTION.googleReviewCount.toLocaleString('en-US');
+  const reviewCount = format.number(ATTRACTION.googleReviewCount);
 
   return (
     <section id="reviews" className="section-padding">
@@ -49,9 +51,9 @@ export default function Reviews() {
           className="rounded-2xl p-8 sm:p-10 flex flex-col items-center text-center"
           style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
         >
-          <Stars count={rating} />
+          <Stars count={rating} label={a11y('rating', { count: format.number(rating) })} />
           <p className="mt-3 text-2xl font-bold" style={{ color: 'var(--text-primary)' }}>
-            {rating}
+            {format.number(rating)}
             <span className="text-base font-normal" style={{ color: 'var(--text-muted)' }}>
               {' '}/ 5
             </span>

@@ -1,4 +1,14 @@
 {
+  "accessibility": {
+    "switchLanguage": "Cambiar idioma",
+    "toggleTheme": "Cambiar tema de color",
+    "breadcrumb": "Ruta de navegación",
+    "closeGallery": "Cerrar galería ampliada",
+    "previousPhoto": "Foto anterior",
+    "nextPhoto": "Foto siguiente",
+    "rating": "{count} de 5",
+    "mapFrame": "Mapa de Google de la Plaza de Francia, Ciudad de Panamá"
+  },
   "meta": {
     "title": "Plaza de Francia Panamá 2026: Restauración y Guía de Visita",
     "description": "Conoce la Plaza de Francia en el Casco Antiguo de Panamá: estado de acceso durante su restauración, historia, ubicación y consejos para planificar tu visita."

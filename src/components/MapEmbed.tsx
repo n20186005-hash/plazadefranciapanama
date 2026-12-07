@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const a11y = useTranslations('accessibility');
   const mapsUrl = "https://maps.app.goo.gl/ty2EReDUHkHxLERm9";
 
   return (
@@ -33,7 +34,7 @@ export default function MapEmbed() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="strict-origin-when-cross-origin"
-            title="Google Maps - Plaza de Francia, C. 2a Oeste 85-81, Panamá, Provincia de Panamá, Panama"
+            title={a11y('mapFrame')}
           />
         </div>
 

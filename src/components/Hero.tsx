@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           src="/gallery/plaza-de-francia-11.jpg"
-          alt={t.has('imageAlt') ? t('imageAlt') : 'Plaza de Francia - Main view in Panama City, Panama'}
+          alt={t('imageAlt')}
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />

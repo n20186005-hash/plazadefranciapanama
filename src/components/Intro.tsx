@@ -13,6 +13,7 @@ export default function Intro() {
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const seo = useTranslations('seo');
+  const a11y = useTranslations('accessibility');
   const messages = useMessages() as any;
   const items: string[] = messages?.intro?.visitGuide?.items || [];
   const alsoKnownAsItems: string[] = messages?.intro?.alsoKnownAs?.items || [];
@@ -23,7 +24,7 @@ export default function Intro() {
       <div className="max-w-4xl mx-auto">
         {/* Geographic hierarchy (breadcrumb / 归属层级) */}
         {hierarchy.length > 0 && (
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm mb-6">
+          <nav aria-label={a11y('breadcrumb')} className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm mb-6">
             {hierarchy.map((step, i) => (
               <span key={i} className="flex items-center gap-x-2">
                 {i > 0 && (

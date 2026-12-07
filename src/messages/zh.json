@@ -1,4 +1,14 @@
 {
+  "accessibility": {
+    "switchLanguage": "切换语言",
+    "toggleTheme": "切换配色主题",
+    "breadcrumb": "面包屑导航",
+    "closeGallery": "关闭大图浏览",
+    "previousPhoto": "上一张照片",
+    "nextPhoto": "下一张照片",
+    "rating": "{count} 分，满分 5 分",
+    "mapFrame": "巴拿马城法国广场的 Google 地图"
+  },
   "meta": {
     "title": "Plaza de Francia（法国广场）巴拿马城 2026：修复工程与游览指南",
     "description": "了解位于巴拿马城老城区 (Casco Antiguo) 的 Plaza de Francia（法国广场）：修复期间的参观状态、历史、位置以及行程规划建议。"
