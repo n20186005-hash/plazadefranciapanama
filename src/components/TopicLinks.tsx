@@ -8,7 +8,12 @@ export default function TopicLinks() {
   const locale = useLocale();
   const t = useTranslations('topics');
   const language = locale as keyof typeof nearbyLabels;
-  const featured = places.filter(({ slug }) => ['plaza-bolivar', 'museo-del-canal', 'biomuseo'].includes(slug));
+  const featuredSlugs = [
+    'plaza-bolivar', 'museo-del-canal', 'biomuseo',
+    'museo-arte-religioso-colonial', 'casa-del-soldado', 'oratorio-san-felipe-neri',
+    'museo-orden-de-la-merced', 'cafe-coca-cola', 'monumento-goethals', 'monumento-martires-9-enero',
+  ];
+  const featured = places.filter(({ slug }) => featuredSlugs.includes(slug));
 
   return (
     <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>

@@ -1,4 +1,22 @@
 {
+  "cafe-coca-cola": {
+    "score": 4.3,
+    "count": 1977,
+    "source": "https://wanderlog.com/es/place/details/770859/caf%C3%A9-coca-cola",
+    "date": "2026-12-07"
+  },
+  "oratorio-san-felipe-neri": {
+    "score": 4.8,
+    "count": 181,
+    "source": "https://wanderlog.com/es/place/details/163071/oratorio-san-felipe-de-neri",
+    "date": "2026-12-07"
+  },
+  "plaza-bolivar": {
+    "score": 4.6,
+    "count": 4126,
+    "source": "https://wanderlog.com/es/place/details/14280/plaza-sim%C3%B3n-bol%C3%ADvar",
+    "date": "2026-12-07"
+  },
   "administracion-del-canal": {
     "score": 4.8,
     "count": 318,
@@ -34,6 +52,12 @@
     "count": 594,
     "source": "https://wanderlog.com/es/place/details/23364/cerro-anc%C3%B3n",
     "date": "2026-12-04"
+  },
+  "cinta-costera": {
+    "score": 4.8,
+    "count": 167,
+    "source": "https://wanderlog.com/place/details/6869357/cinta-costera",
+    "date": "2026-12-07"
   },
   "convento-santo-domingo": {
     "score": 4.6,
