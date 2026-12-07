@@ -6886,10 +6886,18 @@
         [
           "¿Qué parada queda cerca?",
           "La iglesia y el museo de La Merced se pueden visitar en el mismo paseo."
+        ],
+        [
+          "¿Se puede recorrer si hay un acto municipal?",
+          "Sigue el circuito que el personal tenga abierto ese día. Si el salón está ocupado, empieza por la fachada desde Avenida Central."
+        ],
+        [
+          "¿Dónde está el mejor punto para fotografiar la fachada?",
+          "Desde la acera de enfrente se ven juntos el balcón central, las columnas y la cornisa."
         ]
       ],
       "history": "Ramón Arias-Feraud construyó la residencia en 1881. En 1993 se adquirió para su preservación y pasó a la gestión municipal.",
-      "guide": "Compara el trazado de la muralla bajo el suelo con el ritmo de pilastras y balaustres de la mansión. El recorrido pasa de defensa urbana a arquitectura doméstica.",
+      "guide": "Después de ver la muralla, fíjate en cómo la escalera principal y el patio organizaban la antigua residencia. En el patio, la noria y la zona de carruajes cuentan cómo funcionaba la casa a diario.",
       "tip": "Visita la casa antes de seguir hacia Santa Ana: la muralla ayuda a entender el antiguo límite entre ambos sectores.",
       "notice": "Sigue el recorrido señalizado, especialmente si hay un acto municipal.",
       "features": "Busca los frisos, los balaustres y las pilastras de la fachada; dentro, el tramo de muralla conserva la huella de la ciudad fortificada."
@@ -6930,10 +6938,18 @@
         [
           "What can I visit nearby?",
           "La Merced Church and its museum fit into the same walk."
+        ],
+        [
+          "Can I visit during a municipal event?",
+          "Use the visitor route staff have open that day. If a room is occupied, start with the façade on Avenida Central."
+        ],
+        [
+          "Where can I photograph the full façade?",
+          "The opposite sidewalk gives you the central balcony, columns and cornice in one view."
         ]
       ],
       "history": "Ramón Arias-Feraud built the residence in 1881. It was acquired for preservation in 1993 and placed under municipal management.",
-      "guide": "Compare the course of the wall beneath the floor with the mansion’s pilasters and balustrades. The visit moves from city defences to domestic architecture.",
+      "guide": "After seeing the wall, notice how the main stair and courtyard organized the old residence. The courtyard’s water wheel and carriage area show how the household worked from day to day.",
       "tip": "Visit before walking on to Santa Ana. The wall helps explain the former boundary between the districts.",
       "notice": "Follow the posted visitor route when municipal events are underway.",
       "features": "Look for friezes, balustrades and pilasters on the façade, then see the traces of the fortified city under the floor."
@@ -6974,10 +6990,18 @@
         [
           "附近还能搭配哪一站？",
           "慈悲圣母教堂和博物馆可排进同一段步行路线。"
+        ],
+        [
+          "遇到市政活动还能参观吗？",
+          "以当天工作人员开放的动线为准。厅室用于活动时，可先从中央大道看外观。"
+        ],
+        [
+          "从哪里拍得到完整立面？",
+          "站在对侧人行道，可把中央阳台、立柱和檐口一起拍进去。"
         ]
       ],
       "history": "拉蒙·阿里亚斯－费罗于 1881 年兴建府邸。建筑于 1993 年被收购保护，随后交由市政府管理。",
-      "guide": "先辨认地板下的城墙走向，再看立面的壁柱和栏杆，同一次参观就能对照老城防御设施与后来的住宅建筑。",
+      "guide": "看完地板下的城墙后，可留意主楼梯与庭院如何连接旧宅内外。庭院的取水装置和马车停放区，能看出府邸当年的日常用途。",
       "tip": "去圣安娜前可先来这里，看过城墙遗迹后更容易理解两个街区之间过去的界线。",
       "notice": "市政活动期间沿现场开放动线参观。",
       "features": "在街上先看檐饰、栏杆和壁柱。室内的城墙残段则保留了老城原有的防御轮廓。"
@@ -7029,10 +7053,18 @@
         [
           "¿Cómo se organiza el regreso?",
           "Si llegas en taxi, acuerda antes el punto y la hora de recogida."
+        ],
+        [
+          "¿El alquiler de un gazebo está incluido?",
+          "El parque cobra por separado el alquiler de gazebos y espacios para eventos."
+        ],
+        [
+          "¿Cómo hago una visita corta?",
+          "Elige un tramo de los caminos principales en el plano de entrada y vuelve antes del último tramo hacia áreas más alejadas."
         ]
       ],
       "history": "El recinto se desarrolló como jardín botánico en el área canalera. Su gestión municipal lo orienta hoy a la conservación y la educación ambiental.",
-      "guide": "Observa el cambio entre las áreas ajardinadas y los tramos con sombra de árboles. En las áreas de fauna, usa la señalización para entender el papel del parque.",
+      "guide": "Empieza por las plantas de los caminos principales y detente en los carteles que explican su papel en el bosque. En las áreas de fauna, observa desde la barrera y espera a que el animal se mueva por su cuenta.",
       "tip": "Reserva un bloque propio en el itinerario y sal con tiempo para regresar antes del cierre.",
       "notice": "Lleva agua, usa los senderos señalizados y evita recoger plantas o semillas.",
       "features": "Los senderos combinan plantaciones tropicales y zonas de interpretación. El plano de ingreso permite seleccionar un circuito corto."
@@ -7073,10 +7105,18 @@
         [
           "How do I get back to the city?",
           "If arriving by taxi, agree on a pickup point and time in advance."
+        ],
+        [
+          "Does admission include gazebo rental?",
+          "The park charges separately for gazebos and event spaces."
+        ],
+        [
+          "How do I make a short visit?",
+          "Choose a stretch of the main paths on the entrance map and turn around before the route takes you farther from the entrance."
         ]
       ],
       "history": "The grounds developed as a botanical garden in the canal area. Today the municipality uses them for conservation and environmental education.",
-      "guide": "Watch the transition from cultivated planting to shaded tree-lined paths. In the wildlife areas, read the signage to understand the park’s role.",
+      "guide": "Start with the plants along the main paths and stop at the signs that explain their role in the forest. In the wildlife areas, watch from behind the barrier and give animals time to move on their own.",
       "tip": "Give Summit its own block in the itinerary and allow time to return before closing.",
       "notice": "Carry water, follow marked paths and leave plants and seeds in place.",
       "features": "The paths combine tropical plantings with interpretation areas. Use the entrance map to select a short circuit."
@@ -7117,10 +7157,18 @@
         [
           "怎么安排回城？",
           "搭出租车到访时，可先约好接车位置和时间。"
+        ],
+        [
+          "门票包含凉亭租用吗？",
+          "凉亭和活动场地由园方另行收费。"
+        ],
+        [
+          "只有一点时间，怎么走？",
+          "先看入口导览图，选主步道上的一段往返，把离入口较远的区域留给下次。"
         ]
       ],
       "history": "园区在运河区发展为植物园，如今由市政府用于自然保护与环境教育。",
-      "guide": "走过人工栽植的植物区后，留意树荫步道的变化。到动物解说区时，可从标牌了解园区承担的保护工作。",
+      "guide": "先看主步道旁的植物，并读解说牌了解它们在森林中的作用。进入动物观察区域后站在护栏外，留些时间让动物自己活动。",
       "tip": "建议单独留出一段游览时间，出发时为回城安排好交通。",
       "notice": "携带饮水，走标示步道，把园内的植物与种子留在原处。",
       "features": "植物步道和动物解说点可组合成短线，入园先通过导览图找出回入口的路线。"
@@ -7154,7 +7202,7 @@
       "photo": "Busca un tramo abierto del camino para encuadrar el dosel; usa un objetivo largo para aves y mantente en la senda.",
       "history": "El parque se creó en 1980 y protege parte del bosque tropical en el entorno del Canal de Panamá.",
       "features": "Alterna los claros con los tramos de dosel cerrado: los claros permiten mirar hacia la copa de los árboles y el bosque cerrado favorece la escucha.",
-      "guide": "Alterna los claros con los tramos de dosel cerrado: los claros permiten mirar hacia la copa de los árboles y el bosque cerrado favorece la escucha.",
+      "guide": "En el Camino del Oleoducto, la vegetación junto a la pista ofrece observaciones distintas a las del dosel. Mira primero a media altura y luego sigue el movimiento hacia las copas, sin salir del camino.",
       "tip": "Dedica la primera parte de la mañana a un solo sendero. Si vas en taxi, acuerda el regreso antes de entrar.",
       "notice": "Lleva agua, repelente y calzado con agarre. MiAMBIENTE no permite ingresar con mascotas.",
       "faq": [
@@ -7177,6 +7225,14 @@
         [
           "¿Cómo regreso a la ciudad?",
           "Acuerda con tu conductor un punto y una hora de recogida en el acceso."
+        ],
+        [
+          "¿Puedo usar el centro de visitantes como destino del Camino del Oleoducto?",
+          "Usa la sede para el registro si te corresponde y configura el inicio del Camino del Oleoducto como parada aparte."
+        ],
+        [
+          "¿Qué llevo si voy a observar aves sin guía?",
+          "Lleva binoculares, agua y un mapa; fija una hora de retorno antes de internarte más en el sendero."
         ]
       ]
     },
@@ -7198,7 +7254,7 @@
       "photo": "Frame the canopy from an open stretch of path. Use a long lens for birds and stay on the trail.",
       "history": "Established in 1980, the park protects tropical forest around the Panama Canal.",
       "features": "Open stretches give views into the treetops, while closed-canopy sections are good places to stop and listen.",
-      "guide": "Open stretches give views into the treetops, while closed-canopy sections are good places to stop and listen.",
+      "guide": "On Pipeline Road the vegetation along the track offers a different view from the canopy. Scan at middle height first, then follow movement up into the treetops without leaving the road.",
       "tip": "Give one trail the first part of the morning. Arrange your return before entering if you arrive by taxi.",
       "notice": "Bring water, insect repellent and shoes with grip. MiAMBIENTE does not allow pets.",
       "faq": [
@@ -7221,6 +7277,14 @@
         [
           "How do I get back to the city?",
           "Agree on a pickup point and time at the entrance with your driver."
+        ],
+        [
+          "Should I use the visitor centre as the Pipeline Road destination?",
+          "Use the park office for registration when appropriate and set the Pipeline Road trailhead as a separate stop."
+        ],
+        [
+          "What should I take for an unguided birdwatching trip?",
+          "Take binoculars, water and a map, and set a turnaround time before going farther along the trail."
         ]
       ]
     },
@@ -7242,7 +7306,7 @@
       "photo": "从步道开阔处拍树冠。拍鸟可用长焦镜头，站在步道上取景。",
       "history": "公园设立于 1980 年，保护巴拿马运河周边的一片热带森林。",
       "features": "在林间开阔处抬头看树梢，到树冠密闭处可放慢脚步听鸟声。",
-      "guide": "在林间开阔处抬头看树梢，到树冠密闭处可放慢脚步听鸟声。",
+      "guide": "走输油管道步道时，路缘灌木和高处树冠是两个不同的观察层次。先看视线附近的枝叶，再向树梢追踪动静，站在步道上即可。",
       "tip": "把上午较早的一段时间留给一条步道。搭车到访时，入园前约好返程接送。",
       "notice": "带上饮水、驱虫用品和防滑鞋。公园禁止携带宠物入内。",
       "faq": [
@@ -7265,6 +7329,14 @@
         [
           "怎么回巴拿马城？",
           "与司机提前约好在入口接车的时间和位置。"
+        ],
+        [
+          "导航到游客中心就能直接走输油管道步道吗？",
+          "可按需要到游客中心登记，再把输油管道步道入口设为另一站。"
+        ],
+        [
+          "自行观鸟带什么？",
+          "带望远镜、饮水和步道地图，往林中深入前先定好折返时间。"
         ]
       ]
     }
@@ -7297,7 +7369,7 @@
       "photo": "Desde la torre encuadra la continuidad del dosel. En el lago, usa un objetivo largo para fotografiar aves desde el mirador en sombra.",
       "history": "El centro incorpora estructuras para observar el dosel y los bordes del lago sin abandonar los recorridos habilitados.",
       "features": "Compara la vista a nivel del suelo con la panorámica de la torre. En Calamito baja la voz y espera sentado a que se muevan las aves acuáticas.",
-      "guide": "Compara la vista a nivel del suelo con la panorámica de la torre. En Calamito baja la voz y espera sentado a que se muevan las aves acuáticas.",
+      "guide": "Usa las plataformas de descanso de la torre para comparar el sotobosque con las copas. En el mirador de Calamito cambia el ritmo: siéntate bajo la sombra y recorre con la vista la orilla antes de mirar el agua abierta.",
       "tip": "Si vas por las aves, llega a primera hora. Si prefieres evitar escaleras, pregunta en la entrada por el recorrido hacia el lago.",
       "notice": "El boleto se compra en la entrada. Lleva agua, repelente y calzado para senderos húmedos.",
       "faq": [
@@ -7320,6 +7392,14 @@
         [
           "¿Cuánto cuesta la entrada de adulto extranjero?",
           "La tarifa regular publicada es de USD 30."
+        ],
+        [
+          "¿La entrada al centro es la misma que el registro del parque nacional?",
+          "El centro tiene su propia boletería. Para otros senderos de Soberanía sigue el registro indicado por MiAMBIENTE."
+        ],
+        [
+          "¿Cómo coordino una visita escolar?",
+          "Escribe al centro a reservas@avifauna.org.pa para consultar horarios y tarifas de grupo."
         ]
       ]
     },
@@ -7341,7 +7421,7 @@
       "photo": "From the tower, frame the continuous canopy. At the lake, use a long lens from the shaded lookout to photograph waterbirds.",
       "history": "The centre uses built vantage points to let visitors see the canopy and lakeshore from designated paths.",
       "features": "Compare the ground-level forest with the view from the tower. At Calamito Lake, sit quietly and give waterbirds time to move into view.",
-      "guide": "Compare the ground-level forest with the view from the tower. At Calamito Lake, sit quietly and give waterbirds time to move into view.",
+      "guide": "Use the tower’s rest platforms to compare the understorey with the canopy. At the Calamito lookout, sit in the shade and scan the near bank before looking across the open water.",
       "tip": "Arrive early for birds. If you prefer to avoid stairs, ask at the entrance about the lake route.",
       "notice": "Tickets are sold at the entrance. Bring water, repellent and shoes suitable for damp trails.",
       "faq": [
@@ -7364,6 +7444,14 @@
         [
           "How much is regular foreign adult admission?",
           "The published rate is USD 30."
+        ],
+        [
+          "Is the centre ticket the same as national park registration?",
+          "The centre has its own ticket office. For other Soberanía trails, follow MiAMBIENTE’s park registration instructions."
+        ],
+        [
+          "How do I arrange a school visit?",
+          "Email reservas@avifauna.org.pa to ask about group prices and available times."
         ]
       ]
     },
@@ -7385,7 +7473,7 @@
       "photo": "在塔上拍连片树冠。到了湖边，可从有树荫的观景台用长焦拍水鸟。",
       "history": "中心通过观景塔、露台和湖边平台，把树冠与湿地观察接入同一条参观线路。",
       "features": "先对照塔上和地面看到的森林，再到湖边轻声坐一会儿，等水鸟进入视野。",
-      "guide": "先对照塔上和地面看到的森林，再到湖边轻声坐一会儿，等水鸟进入视野。",
+      "guide": "登塔时可利用中途平台对照林下植被与高处树冠。到了卡拉米托湖观景台，坐在树荫下，先看近岸水边的动静，再把视线移向开阔水面。",
       "tip": "为观鸟可安排一早到访。不想爬楼梯，可在入口问清通往湖边的路线。",
       "notice": "现场售票。带上饮水、驱虫用品和适合湿滑步道的鞋。",
       "faq": [
@@ -7408,6 +7496,14 @@
         [
           "外国成人常规门票是多少？",
           "园方公布的常规价格为 30 美元。"
+        ],
+        [
+          "探索中心门票和国家公园登记是一回事吗？",
+          "中心有独立售票处，前往索韦拉尼亚其他步道则按环境部要求办理登记。"
+        ],
+        [
+          "学校团体怎样安排参观？",
+          "可发邮件至 reservas@avifauna.org.pa，咨询团体票价和可安排的时段。"
         ]
       ]
     }
@@ -7440,7 +7536,7 @@
       "photo": "Al llegar, fotografía el rótulo con la vegetación detrás. Dentro del parque busca un tramo donde se vean los árboles y el sendero juntos.",
       "history": "Este espacio se consolidó como parque urbano con zonas para ejercicio, recreación y actividades culturales en el centro de la ciudad.",
       "features": "Alterna los tramos arbolados con los espacios abiertos alrededor del domo y el anfiteatro.",
-      "guide": "Alterna los tramos arbolados con los espacios abiertos alrededor del domo y el anfiteatro.",
+      "guide": "El recorrido cambia con el uso del parque: en los tramos bajo árboles se camina con calma, mientras que alrededor del domo y el anfiteatro se concentran encuentros y actividades. Alterna ambos para ver cómo se usa el parque a diario.",
       "tip": "Para caminar con menos calor, ve a primera hora o hacia el final de la tarde.",
       "notice": "Lleva agua y mantén libres las zonas de paso en eventos o actividades deportivas.",
       "faq": [
@@ -7463,6 +7559,14 @@
         [
           "¿Dónde veo actividades culturales?",
           "Consulta la programación oficial del domo y el anfiteatro."
+        ],
+        [
+          "¿Cómo compruebo el horario de fin de semana?",
+          "Consulta el horario público en el sitio oficial o llama al parque antes de ir. El horario de oficinas no es el horario de ingreso."
+        ],
+        [
+          "¿Cuál es un buen punto para encontrarnos al salir?",
+          "Usa el acceso de Vía Porras como punto fijo y acuerda de qué lado de la entrada se encontrarán."
         ]
       ]
     },
@@ -7484,7 +7588,7 @@
       "photo": "Photograph the entrance sign against the greenery. Inside, look for a section of path framed by trees.",
       "history": "The grounds developed into an urban park with areas for exercise, recreation and cultural activities.",
       "features": "Alternate tree-lined paths with the open areas around the dome and amphitheatre.",
-      "guide": "Alternate tree-lined paths with the open areas around the dome and amphitheatre.",
+      "guide": "The walk changes with the way the park is used. Tree-lined stretches suit a quiet stroll, while activity gathers around the dome and amphitheatre. Take in both to see how the park fits into daily life.",
       "tip": "Walk early in the morning or late in the afternoon if you want less heat.",
       "notice": "Bring water and keep walkways clear during events and sporting activities.",
       "faq": [
@@ -7507,6 +7611,14 @@
         [
           "Where are cultural events held?",
           "Check the official programme for the dome and amphitheatre."
+        ],
+        [
+          "How do I check weekend hours?",
+          "Use the public-hours listing or call the park before leaving. Administrative office hours are separate."
+        ],
+        [
+          "Where is a good place to meet on the way out?",
+          "Use the Vía Porras entrance and agree which side of the gate to meet on."
         ]
       ]
     },
@@ -7528,7 +7640,7 @@
       "photo": "入口招牌可与后方植被同框。园内可从步道一侧取景，把树列和弯曲的路面一起拍进去。",
       "history": "公园逐步发展成巴拿马城市中心的公共休闲空间，包含运动、散步和文化活动场地。",
       "features": "可对照步道的林荫段与场馆周边的开阔空间，感受当地居民散步、运动和参加活动的不同动线。",
-      "guide": "可对照步道的林荫段与场馆周边的开阔空间，感受当地居民散步、运动和参加活动的不同动线。",
+      "guide": "林荫段适合慢走，穹顶场馆与露天剧场周边则更容易遇到集会和活动。把两段串起来走，能看出这个公园怎样融入附近居民的日常。",
       "tip": "想走得凉快，宜安排在清晨或傍晚。",
       "notice": "带饮水，遇体育活动或演出时给其他游客留出通道。",
       "faq": [
@@ -7551,6 +7663,14 @@
         [
           "在哪里看文化活动安排？",
           "看公园官网的穹顶场馆和露天剧场节目。"
+        ],
+        [
+          "周末开放时间在哪里看？",
+          "出发前看官网的公众开放时间或致电园方，行政办公室时段和入园时段各有安排。"
+        ],
+        [
+          "同行分开走，最后在哪集合？",
+          "可定在波拉斯大道入口，出发前约好在大门哪一侧会合。"
         ]
       ]
     }
@@ -7583,7 +7703,7 @@
       "photo": "Desde el punto de observación habilitado, encuadra una loma cercana como primer plano y deja que las nubes separen los planos del paisaje.",
       "history": "Altos de Campana conserva bosques de montaña en Panamá Oeste y forma parte del sistema nacional de áreas protegidas.",
       "features": "Observa cómo cambia la vegetación entre los tramos de bosque cerrado y las vistas desde los puntos altos. En un día despejado, el Pacífico aparece al fondo.",
-      "guide": "Observa cómo cambia la vegetación entre los tramos de bosque cerrado y las vistas desde los puntos altos. En un día despejado, el Pacífico aparece al fondo.",
+      "guide": "En el bosque cerrado, fíjate en el cambio de luz y en la vegetación húmeda de los bordes del camino. Al llegar a un mirador abierto, compara la ladera cercana con la llanura y la costa cuando se despejen las nubes.",
       "tip": "Llega temprano y reserva tiempo para el trayecto por carretera. Si vas principalmente por la vista, espera en un lugar habilitado a que pase la nube.",
       "notice": "Lleva agua, protección para lluvia y calzado con agarre. Mantente en los senderos abiertos.",
       "faq": [
@@ -7606,6 +7726,14 @@
         [
           "¿Cómo llego desde la capital?",
           "Toma la Panamericana hacia Panamá Oeste y el desvío a Chicá."
+        ],
+        [
+          "¿La ruta empieza en el mirador?",
+          "Primero pasa por el puesto de control para el registro y pide allí indicaciones al comienzo del sendero que esté abierto."
+        ],
+        [
+          "¿Conviene esperar a última hora para fotografiar?",
+          "Deja margen para volver al control antes del cierre y para bajar por carretera con luz."
         ]
       ]
     },
@@ -7627,7 +7755,7 @@
       "photo": "From a designated viewpoint, put a nearby ridge in the foreground and let clouds separate the layers of the landscape.",
       "history": "Altos de Campana protects Panamá Oeste’s highland forest as part of Panama’s national system of protected areas.",
       "features": "Watch the transition between closed forest and open views from higher points. On a clear day the Pacific is visible in the distance.",
-      "guide": "Watch the transition between closed forest and open views from higher points. On a clear day the Pacific is visible in the distance.",
+      "guide": "In the closed forest, notice the change in light and the damp vegetation beside the trail. At an open viewpoint, compare the near slopes with the plain and the coast when the clouds lift.",
       "tip": "Arrive early and allow time for the road journey. If you chiefly want the view, wait at a designated viewpoint for a break in the cloud.",
       "notice": "Bring water, rain protection and shoes with grip. Stay on open, marked trails.",
       "faq": [
@@ -7650,6 +7778,14 @@
         [
           "How do I get there from Panama City?",
           "Drive west on the Pan-American Highway and turn towards Chicá."
+        ],
+        [
+          "Does the hike start at the viewpoint?",
+          "Check in at the control post first and ask for directions to the trailhead that is open."
+        ],
+        [
+          "Should I stay until late to take photos?",
+          "Leave time to get back to the control point before closing and to descend by road in daylight."
         ]
       ]
     },
@@ -7671,7 +7807,7 @@
       "photo": "站在开放的观景点，把近处山脊作为前景，利用云层表现远近不同的山势。",
       "history": "阿尔托斯德坎帕纳保护着西巴拿马的山地森林，是巴拿马国家保护区体系的一部分。",
       "features": "留意密林和高处开阔地之间的植被变化，能见度好时可以远眺太平洋。",
-      "guide": "留意密林和高处开阔地之间的植被变化，能见度好时可以远眺太平洋。",
+      "guide": "在密林段留意光线变化和路缘湿润的植被。走到开阔观景点，等云雾散开时，再对照近处山坡、下方平原与远方海岸。",
       "tip": "宜早出发，给公路行程留足时间。专程来看景时，可在开放的观景点等云散开。",
       "notice": "带饮水、雨具和防滑鞋，沿开放的标示步道行走。",
       "faq": [
@@ -7694,6 +7830,14 @@
         [
           "从首都怎么去？",
           "沿泛美公路向西，再转往奇卡。"
+        ],
+        [
+          "徒步从观景台直接开始吗？",
+          "先到检查站登记，再按工作人员指引找当天开放的步道起点。"
+        ],
+        [
+          "适合留到很晚拍照吗？",
+          "安排好折返时间，在闭园前回到检查站，尽量在天亮时下山。"
         ]
       ]
     }
