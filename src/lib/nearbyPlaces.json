@@ -7961,5 +7961,291 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "museo-de-la-libertad",
+    "address": "Calzada de Amador, Ancón",
+    "mapName": "Museo de la Libertad y los Derechos Humanos Amador",
+    "image": "/nearby/museo-de-la-libertad.webp",
+    "credit": "https://www.telemetro.com/nacionales/2019/05/21/inauguran-libertad-derechos-humanos-amador/1025286.html",
+    "source": "https://museodelalibertad.org/visita/",
+    "managementSource": "https://museodelalibertad.org/wp-content/uploads/2024/04/MEMORIA-MUSEO-DE-LA-LIBERTAD-2022-2023_compressed.pdf",
+    "stayArea": "central",
+    "visitNotice": "https://museodelalibertad.org/visita/",
+    "es": {
+      "name": "Museo de la Libertad y los Derechos Humanos",
+      "lead": "Exposiciones sobre los derechos humanos al inicio de la Calzada de Amador.",
+      "tagline": "Exposiciones sobre los derechos humanos al inicio de la Calzada de Amador.",
+      "detail": "Al llegar a Amador, dedica una parada a este museo antes de seguir por la costa. Las exposiciones enlazan la historia de los derechos humanos con casos y debates de Panamá.",
+      "access": "Martes a viernes 09:00–16:00, taquilla hasta las 15:30. Sábados y domingos 10:00–18:00, taquilla hasta las 17:15. Lunes cerrado.",
+      "cost": "Adultos: USD 7 para panameños y residentes permanentes; USD 12 para turistas y no residentes. Las tarifas reducidas publicadas son USD 5 o 9 según categoría.",
+      "manager": "La Fundación Democracia y Libertad impulsa el museo y su programa de exposiciones y educación.",
+      "managementNote": "La Fundación Democracia y Libertad impulsa el museo y su programa de exposiciones y educación.",
+      "transport": "Desde el Casco Antiguo viaja por carretera a Amador y pide bajar en el museo, al inicio de la calzada. La entrada del museo es la referencia para el regreso.",
+      "route": [
+        "Ubica la taquilla en la entrada del recinto.",
+        "Empieza por las salas permanentes y sigue la línea de tiempo.",
+        "Deja tiempo para la exposición temporal antes de continuar por Amador."
+      ],
+      "photo": "Encuadra la fachada desde el acceso peatonal; dentro, sigue la señalización de cada sala.",
+      "history": "El museo abrió el 21 de mayo de 2019 como proyecto de la Fundación Democracia y Libertad, con una programación centrada en la educación sobre derechos humanos.",
+      "guide": "Elige una historia panameña en la muestra para seguirla desde la cronología hasta los testimonios. Así puedes leer con calma una parte de la exposición.",
+      "features": "La entrada independiente permite combinar una visita interior con el paseo costero. Los espacios expositivos organizan los temas entre piezas, paneles y recursos audiovisuales.",
+      "tip": "Pon el museo al principio de la salida a Amador si vas cerca de la hora de cierre de la taquilla.",
+      "notice": "Para una visita de grupo, usa el contacto del museo y consulta el recorrido disponible.",
+      "faq": [
+        [
+          "¿Dónde se compran las entradas?",
+          "En la taquilla del museo."
+        ],
+        [
+          "¿Está abierto el lunes?",
+          "Los lunes cierra."
+        ],
+        [
+          "¿A qué hora deja de vender entradas?",
+          "A las 15:30 de martes a viernes y a las 17:15 sábados y domingos."
+        ],
+        [
+          "¿Dónde le digo al taxi que me deje?",
+          "En el Museo de la Libertad, al inicio de la Calzada de Amador."
+        ],
+        [
+          "¿Cuánto cuesta la entrada de adulto no residente?",
+          "La tarifa general publicada es de USD 12."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Museum of Freedom and Human Rights",
+      "lead": "Human rights exhibitions at the start of the Amador Causeway.",
+      "tagline": "Human rights exhibitions at the start of the Amador Causeway.",
+      "detail": "Make this an indoor stop before following the waterfront. The exhibitions connect the history of human rights with events and debates in Panama.",
+      "access": "Tuesday–Friday 9 am–4 pm, ticket office until 3:30 pm. Saturday–Sunday 10 am–6 pm, ticket office until 5:15 pm. Closed Monday.",
+      "cost": "Adult admission is USD 7 for Panamanians and permanent residents and USD 12 for tourists and non-residents. Published reduced rates are USD 5 or 9 depending on category.",
+      "manager": "Fundación Democracia y Libertad leads the museum and its exhibition and education programme.",
+      "managementNote": "Fundación Democracia y Libertad leads the museum and its exhibition and education programme.",
+      "transport": "Travel by road from Casco Antiguo to Amador and ask to be dropped off at the museum, at the start of the causeway. Use the entrance as your return pickup point.",
+      "route": [
+        "Find the ticket office at the entrance.",
+        "Start with the permanent galleries and follow the timeline.",
+        "Leave time for the temporary exhibition before continuing along Amador."
+      ],
+      "photo": "Frame the façade from the pedestrian approach. Follow posted photography instructions inside.",
+      "history": "The museum opened on 21 May 2019 as a project of Fundación Democracia y Libertad, with a programme focused on human rights education.",
+      "guide": "Pick a Panamanian story and follow it from the timeline to personal accounts, giving yourself time to read one part of the exhibition closely.",
+      "features": "The museum’s own entrance makes it easy to pair an indoor visit with the waterfront. Objects, panels and audiovisual displays structure the subjects across exhibition spaces.",
+      "tip": "Put the museum first if you will arrive near the ticket office’s closing time.",
+      "notice": "For group visits, contact the museum about available arrangements.",
+      "faq": [
+        [
+          "Where do I buy tickets?",
+          "At the museum ticket office."
+        ],
+        [
+          "Is it open on Monday?",
+          "The museum is closed on Mondays."
+        ],
+        [
+          "When is last ticket sale?",
+          "3:30 pm Tuesday–Friday and 5:15 pm Saturday–Sunday."
+        ],
+        [
+          "Where should a taxi drop me off?",
+          "At the Museum of Freedom, at the start of the Amador Causeway."
+        ],
+        [
+          "What is the regular adult non-resident price?",
+          "The published general rate is USD 12."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "自由与人权博物馆",
+      "lead": "在阿马多尔堤道起点，通过展览了解巴拿马的人权史。",
+      "tagline": "在阿马多尔堤道起点，通过展览了解巴拿马的人权史。",
+      "detail": "出发沿海堤散步前，可先留一站进馆。展览把巴拿马的事件与世界人权史联系起来，适合挑一段专题细读。",
+      "access": "周二至周五 09:00–16:00，售票至 15:30。周六和周日 10:00–18:00，售票至 17:15。周一闭馆。",
+      "cost": "巴拿马公民和永久居民成人 7 美元，游客及非居民成人 12 美元。符合条件者按类别适用 5 或 9 美元优惠票。",
+      "manager": "博物馆由民主与自由基金会推动，开展人权展览及教育项目。",
+      "managementNote": "博物馆由民主与自由基金会推动，开展人权展览及教育项目。",
+      "transport": "从老城搭车前往阿马多尔，告诉司机在堤道起点的自由与人权博物馆下车。返程也可约在馆门口上车。",
+      "route": [
+        "进馆后在售票处办理门票。",
+        "先沿常设展的时间线参观。",
+        "预留时间看当期展览，再沿阿马多尔堤道继续走。"
+      ],
+      "photo": "在入口人行区域拍建筑立面；室内拍摄按不同展厅的标示执行。",
+      "history": "博物馆于 2019 年 5 月 21 日开放，由民主与自由基金会推动，长期开展以人权为主题的公共教育。",
+      "guide": "挑一段巴拿马本地事件，从时间线追到当事人的叙述，比一路扫过所有展板更容易读懂一条脉络。",
+      "features": "馆舍有独立入口，便于把室内参观和海堤步行安排在同一路线。展区通过实物、展板和影音资料组织议题。",
+      "tip": "若抵达时接近售票截止，先参观博物馆，再去走堤道。",
+      "notice": "团体参观可先通过馆方联络方式了解当日安排。",
+      "faq": [
+        [
+          "在哪里买票？",
+          "在博物馆入口售票处购买。"
+        ],
+        [
+          "周一开放吗？",
+          "周一闭馆。"
+        ],
+        [
+          "当天最晚几点买票？",
+          "周二至周五售票至 15:30，周六和周日售票至 17:15。"
+        ],
+        [
+          "打车到哪里下？",
+          "在阿马多尔堤道起点的自由与人权博物馆下车。"
+        ],
+        [
+          "非居民成人票多少钱？",
+          "馆方公布的普通成人票为 12 美元。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "parque-norte-chilibre",
+    "address": "Parque Norte, Chilibre, Panamá",
+    "mapName": "Parque Norte Chilibre Tierra Jurásica",
+    "image": "/nearby/parque-norte-chilibre.webp",
+    "credit": "https://www.laestrella.com.pa/panama/informacion-util/tierra-jurasica-en-el-parque-norte-horarios-atracciones-y-como-llegar-PJ19768456",
+    "source": "https://pasarela.mupa.gob.pa/evento/mundo-jurasico",
+    "managementSource": "https://mupa.gob.pa/dinosaurios-se-toman-panama-norte/",
+    "stayArea": "central",
+    "visitNotice": "https://pasarela.mupa.gob.pa/evento/mundo-jurasico",
+    "es": {
+      "name": "Parque Norte de Chilibre",
+      "lead": "Un parque familiar con recorrido de dinosaurios en el norte de Panamá.",
+      "tagline": "Un parque familiar con recorrido de dinosaurios en el norte de Panamá.",
+      "detail": "El circuito Tierra Jurásica reúne figuras animadas de dinosaurios en Parque Norte. Camina con calma y usa las paradas para comparar formas, tamaños y movimientos.",
+      "access": "El recorrido Tierra Jurásica figura de lunes a domingo, 08:00–16:00.",
+      "cost": "Actividad gratuita con boleto para la fecha seleccionada; guarda el código QR del portal municipal.",
+      "manager": "La Alcaldía de Panamá organiza Tierra Jurásica en Parque Norte, con participación de la Junta Comunal de Chilibre en su inauguración.",
+      "managementNote": "La Alcaldía de Panamá organiza Tierra Jurásica en Parque Norte, con participación de la Junta Comunal de Chilibre en su inauguración.",
+      "transport": "Desde el centro toma transporte por carretera hacia Chilibre y fija Parque Norte como destino. Si vas con niños, acuerda el regreso en la puerta del parque.",
+      "route": [
+        "Presenta el QR del día en el acceso.",
+        "Sigue el circuito marcado y compara varias figuras desde el camino.",
+        "Regresa a la salida por el recorrido habilitado."
+      ],
+      "photo": "Incluye el letrero del parque al llegar. En el circuito, toma una figura completa desde el camino para mostrar su tamaño.",
+      "history": "La Alcaldía presentó Tierra Jurásica en febrero de 2026 como una exposición familiar de figuras animadas en Parque Norte.",
+      "guide": "Con niños pequeños, empieza por observar una figura a distancia para ver cómo reaccionan a los sonidos y movimientos antes de acercarse.",
+      "features": "La exposición se recorre al aire libre y alterna figuras de distintos tamaños a lo largo de un itinerario señalizado.",
+      "tip": "Reserva una mañana para la visita y conserva el QR en el teléfono antes de salir.",
+      "notice": "Respeta las barreras y comprueba en el portal la fecha disponible del recorrido.",
+      "faq": [
+        [
+          "¿Hay que pagar entrada?",
+          "El recorrido figura como gratuito en el portal municipal."
+        ],
+        [
+          "¿Necesito boleto?",
+          "Sí, toma el boleto del día en el portal y guarda el QR."
+        ],
+        [
+          "¿Sirve un boleto de otra fecha?",
+          "El portal lo vincula con la fecha seleccionada."
+        ],
+        [
+          "¿Las figuras hacen ruido?",
+          "Varias emiten sonidos y se mueven. Puedes observar primero desde lejos."
+        ],
+        [
+          "¿Dónde queda el parque?",
+          "En Chilibre, al norte de la Ciudad de Panamá."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Parque Norte, Chilibre",
+      "lead": "A family park with a dinosaur trail in northern Panama City.",
+      "tagline": "A family park with a dinosaur trail in northern Panama City.",
+      "detail": "The Tierra Jurásica route brings animated dinosaurs to Parque Norte. Walk at an easy pace and stop to compare their shapes, sizes and movements.",
+      "access": "The listed hours for the Tierra Jurásica route are 8 am–4 pm daily.",
+      "cost": "Free activity with a dated ticket. Save the QR from the municipal booking portal.",
+      "manager": "Panama City’s municipal government organizes Tierra Jurásica at Parque Norte. The Chilibre community board helped with its opening programme.",
+      "managementNote": "Panama City’s municipal government organizes Tierra Jurásica at Parque Norte. The Chilibre community board helped with its opening programme.",
+      "transport": "Travel by road from central Panama City towards Chilibre and set Parque Norte as the destination. If visiting with children, arrange a pickup at the park gates.",
+      "route": [
+        "Show the QR for your date at the entrance.",
+        "Follow the marked route and compare several models from the path.",
+        "Return to the exit along the designated route."
+      ],
+      "photo": "Include the park sign in an arrival photo. On the trail, frame a full model from the path to show its scale.",
+      "history": "The municipal government opened Tierra Jurásica in February 2026 as an animated dinosaur exhibition for families at Parque Norte.",
+      "guide": "With young children, watch a model from a distance first to see how they respond to its sound and movement.",
+      "features": "The outdoor layout places models of different sizes along a marked route, with room to see each one from the path.",
+      "tip": "Set aside a morning and save the QR on your phone before leaving.",
+      "notice": "Stay behind barriers and check date availability on the booking portal.",
+      "faq": [
+        [
+          "Do I pay admission?",
+          "The municipal portal lists the route as free."
+        ],
+        [
+          "Do I need a ticket?",
+          "Yes. Book the date on the portal and save the QR."
+        ],
+        [
+          "Can I use a ticket for a different date?",
+          "The portal ties the ticket to the selected date."
+        ],
+        [
+          "Do the models make noise?",
+          "Several make sounds and move. You can watch from farther back first."
+        ],
+        [
+          "Where is the park?",
+          "In Chilibre, north of central Panama City."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "奇利夫雷北部公园",
+      "lead": "巴拿马城北部的家庭公园，可沿路线看动态恐龙模型。",
+      "tagline": "巴拿马城北部的家庭公园，可沿路线看动态恐龙模型。",
+      "detail": "公园内的侏罗纪主题路线布置了会动的恐龙模型。沿步道慢走，可停下来比较不同模型的体型、轮廓与动作。",
+      "access": "侏罗纪主题路线公布的开放时间为每日 08:00–16:00。",
+      "cost": "活动免费，需领取所选日期的门票，并保存市政预约平台发出的二维码。",
+      "manager": "巴拿马市政府在北部公园举办侏罗纪展，开幕活动由奇利夫雷社区委员会参与筹办。",
+      "managementNote": "巴拿马市政府在北部公园举办侏罗纪展，开幕活动由奇利夫雷社区委员会参与筹办。",
+      "transport": "从巴拿马城市中心乘车往奇利夫雷方向走，导航设为北部公园。带孩子出行时可提前约好在公园大门接车。",
+      "route": [
+        "在入口出示预约日期对应的二维码。",
+        "沿标示路线步行，站在通道上比较不同模型。",
+        "按开放动线返回出口。"
+      ],
+      "photo": "到达时可拍下公园入口招牌。拍模型时从步道上取全景，便于看出模型的尺寸。",
+      "history": "巴拿马市政府于 2026 年 2 月在北部公园推出侏罗纪主题展，面向家庭展示能够活动的恐龙模型。",
+      "guide": "带年幼孩子时，先在远一点的位置看一座模型，让孩子适应声音和动作后再往前走。",
+      "features": "展览采用户外步行路线，不同大小的模型沿标示通道分布，游客可停在步道上观察。",
+      "tip": "可安排一个上午，出门前把二维码保存到手机。",
+      "notice": "遵守围栏标示，提前在市政平台查看可预约日期。",
+      "faq": [
+        [
+          "需要买票吗？",
+          "活动免费，但仍需在市政平台领取指定日期的门票。"
+        ],
+        [
+          "入场出示什么？",
+          "出示预约日期对应的二维码。"
+        ],
+        [
+          "可以换一天使用吗？",
+          "门票与选定日期绑定。"
+        ],
+        [
+          "恐龙模型会发出声音吗？",
+          "部分模型会移动并发声，可先从远处观看。"
+        ],
+        [
+          "公园在哪里？",
+          "在巴拿马城市中心以北的奇利夫雷。"
+        ]
+      ]
+    }
   }
 ]
