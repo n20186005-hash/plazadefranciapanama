@@ -12,7 +12,7 @@
       "access": "Espacio público al aire libre. Haz el paseo con luz de día.",
       "cost": "Gratis",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia, ve a Avenida A, sube por Calle 5a hacia la catedral y entra a la plaza por el lado del Museo del Canal.",
       "route": [
         "Empieza en Entre Av. Central y Calle 6a Oeste, San Felipe.",
         "Cruza desde el lado del museo; busca un ángulo en el que se vean juntas las dos torres de la catedral.",
@@ -47,6 +47,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Cruza primero la plaza y decide allí entre la catedral y los museos. Para un paseo corto, concentra las visitas en las tres fachadas que miran al mismo espacio."
+        ],
+        [
+          "¿Por qué puerta entro al Museo del Canal?",
+          "Busca su propia entrada frente a la plaza; la puerta de la catedral corresponde a otra visita."
         ]
       ],
       "history": "La antigua Plaza Mayor fue el centro cívico de la ciudad trasladada a San Felipe. Aquí se celebró la separación de Colombia en 1903; el nombre Plaza Catedral sigue en uso.",
@@ -54,7 +58,8 @@
       "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
       "tip": "Cruza primero la plaza y decide allí entre la catedral y los museos. Para un paseo corto, concentra las visitas en las tres fachadas que miran al mismo espacio.",
       "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
-      "tagline": "La plaza cívica entre la catedral y el antiguo hotel del canal"
+      "tagline": "La plaza cívica entre la catedral y el antiguo hotel del canal",
+      "features": "La plaza reúne tres usos distintos en un solo espacio: culto en la catedral, gobierno en el Palacio Municipal y memoria del canal en el antiguo hotel. Desde el centro puedes comparar sus fachadas sin cambiar de sitio."
     },
     "en": {
       "name": "Independence Square",
@@ -63,7 +68,7 @@
       "access": "Outdoor public space. Plan your walk for daylight.",
       "cost": "Free",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, reach Avenida A, take Calle 5a towards the cathedral and enter the square from the Canal Museum side.",
       "route": [
         "Start at Entre Av. Central y Calle 6a Oeste, San Felipe.",
         "Cross from the museum side and frame both cathedral towers together.",
@@ -98,6 +103,10 @@
         [
           "What should I prioritise on a short visit?",
           "Cross the square first and choose between the cathedral and the museums once there. For a short outing, concentrate on the three facades facing the same square."
+        ],
+        [
+          "Which door leads to the Canal Museum?",
+          "Use the museum’s own entrance facing the square. The cathedral has its own doorway."
         ]
       ],
       "history": "The former Plaza Mayor was the civic centre of the city after its move to San Felipe. The separation from Colombia was celebrated here in 1903, and the name Plaza Catedral remains in use.",
@@ -105,7 +114,8 @@
       "managementNote": "Panama City’s municipal government oversees work in the public space.",
       "tip": "Cross the square first and choose between the cathedral and the museums once there. For a short outing, concentrate on the three facades facing the same square.",
       "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
-      "tagline": "The civic square between the cathedral and the former canal hotel"
+      "tagline": "The civic square between the cathedral and the former canal hotel",
+      "features": "Three uses face the same square: worship at the cathedral, civic government at the Municipal Palace and canal history in the former hotel. Compare the façades from the centre."
     },
     "zh": {
       "name": "独立广场",
@@ -114,7 +124,7 @@
       "access": "户外公共空间，适合白天步行游览。",
       "cost": "免费",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场走到 A 大道，经五街朝主教座堂走，由运河博物馆一侧进广场。",
       "route": [
         "先到Entre Av. Central y Calle 6a Oeste, San Felipe。",
         "从博物馆那一侧横过广场，找一个能把教堂双塔同时收进画面的位置。",
@@ -149,6 +159,10 @@
         [
           "时间短，建议先看哪一段？",
           "先横穿广场，再选教堂或博物馆进门。时间短，就把行程集中在面向同一广场的三座建筑。"
+        ],
+        [
+          "运河博物馆从哪个门进去？",
+          "找面向广场的博物馆专属入口，主教座堂有单独的入口。"
         ]
       ],
       "history": "巴拿马城迁至圣费利佩后，原大广场成为市政中心。1903 年巴拿马脱离哥伦比亚时，人们曾在这里庆祝，今天仍有人称它为主教座堂广场。",
@@ -156,7 +170,8 @@
       "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
       "tip": "先横穿广场，再选教堂或博物馆进门。时间短，就把行程集中在面向同一广场的三座建筑。",
       "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
-      "tagline": "主教座堂与运河博物馆之间的老城市政广场"
+      "tagline": "主教座堂与运河博物馆之间的老城市政广场",
+      "features": "广场四周的三座建筑各有用途：主教座堂用于礼拜、市政宫承担市政职能、旧旅馆现为运河博物馆。站在广场中央即可对照三处立面。"
     },
     "managementSource": "https://mupa.gob.pa/entregan-orden-de-proceder-para-iluminar-parque-y-emblematicas-plazas-de-la-ciudad/",
     "stayArea": "historic"
@@ -174,7 +189,7 @@
       "access": "Espacio público al aire libre. Haz el paseo con luz de día.",
       "cost": "Gratis",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia toma Avenida A y enlaza con Calle 3a Este hacia Avenida B. La plaza está junto al Teatro Nacional y la iglesia de San Francisco.",
       "route": [
         "Empieza en Av. B y Calle 3a Este, San Felipe.",
         "Desde la esquina opuesta a San Francisco, coloca el monumento delante de la fachada de la iglesia.",
@@ -209,6 +224,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Combina el monumento y las fachadas en una sola parada. Si tienes entradas para el Teatro Nacional, haz la vuelta por la plaza antes de la función."
+        ],
+        [
+          "¿Dónde comienzo si tengo entrada para el teatro?",
+          "Usa la plaza para orientarte y sigue por Calle 3a Este hacia la entrada del Teatro Nacional."
         ]
       ],
       "history": "La antigua plaza de San Francisco tomó el nombre de Bolívar. La vinculación con el Congreso Anfictiónico de 1826 se entiende mejor al ubicar el Salón Bolívar en el conjunto vecino.",
@@ -216,7 +235,8 @@
       "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
       "tip": "Combina el monumento y las fachadas en una sola parada. Si tienes entradas para el Teatro Nacional, haz la vuelta por la plaza antes de la función.",
       "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
-      "tagline": "Un rincón cívico entre la iglesia franciscana y el Teatro Nacional"
+      "tagline": "Un rincón cívico entre la iglesia franciscana y el Teatro Nacional",
+      "features": "El monumento funciona como eje entre la iglesia, el antiguo conjunto conventual y el teatro de la calle contigua. Gira alrededor de la estatua para comparar cómo se abre cada vista."
     },
     "en": {
       "name": "Bolívar Square",
@@ -225,7 +245,7 @@
       "access": "Outdoor public space. Plan your walk for daylight.",
       "cost": "Free",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, take Avenida A and connect with Calle 3a Este towards Avenida B. The square sits next to the National Theatre and San Francisco Church.",
       "route": [
         "Start at Av. B y Calle 3a Este, San Felipe.",
         "From the corner opposite San Francisco, put the monument in front of the church facade.",
@@ -260,6 +280,10 @@
         [
           "What should I prioritise on a short visit?",
           "See the monument and the facades in a single stop. If you have National Theatre tickets, circle the square before the performance."
+        ],
+        [
+          "Where should I start if I have a theatre ticket?",
+          "Use the square to get your bearings, then follow Calle 3a Este to the National Theatre entrance."
         ]
       ],
       "history": "The former San Francisco square took Bolívar’s name. Find the hall in the adjoining complex to understand its link to the Congress of Panama in 1826.",
@@ -267,7 +291,8 @@
       "managementNote": "Panama City’s municipal government oversees work in the public space.",
       "tip": "See the monument and the facades in a single stop. If you have National Theatre tickets, circle the square before the performance.",
       "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
-      "tagline": "A civic square between the Franciscan church and National Theatre"
+      "tagline": "A civic square between the Franciscan church and National Theatre",
+      "features": "The monument anchors views of the church, the former convent complex and the theatre on the adjoining street. Walk around it to see how the sightlines change."
     },
     "zh": {
       "name": "玻利瓦尔广场",
@@ -276,7 +301,7 @@
       "access": "户外公共空间，适合白天步行游览。",
       "cost": "免费",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场走 A 大道，拐进东三街往 B 大道方向走。广场挨着国家剧院和圣方济各教堂。",
       "route": [
         "先到Av. B y Calle 3a Este, San Felipe。",
         "站到圣方济各教堂的对角，把纪念像摆在教堂立面前景。",
@@ -311,6 +336,10 @@
         [
           "时间短，建议先看哪一段？",
           "雕像、教堂和宫殿可在一站看完。有国家剧院演出票，可在开演前先绕广场一圈。"
+        ],
+        [
+          "买了剧院票，从哪边走最方便？",
+          "在广场辨认国家剧院方向，再往东三街找剧院入口。"
         ]
       ],
       "history": "这里原称圣方济各广场，后来以玻利瓦尔命名。找一找相邻建筑群中的玻利瓦尔厅，就能理解广场与 1826 年巴拿马会议的联系。",
@@ -318,7 +347,8 @@
       "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
       "tip": "雕像、教堂和宫殿可在一站看完。有国家剧院演出票，可在开演前先绕广场一圈。",
       "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
-      "tagline": "在方济各会教堂与国家剧院之间读懂老城"
+      "tagline": "在方济各会教堂与国家剧院之间读懂老城",
+      "features": "纪念像是辨认教堂、旧修道院建筑群和相邻剧院的参照点。绕雕像走一段，几个方向的街景会依次展开。"
     },
     "managementSource": "https://mupa.gob.pa/operativo-en-el-casco-antiguo-refuerza-el-orden-en-el-uso-de-espacios-publicos/",
     "stayArea": "historic"
@@ -336,7 +366,7 @@
       "access": "Espacio público al aire libre. Haz el paseo con luz de día.",
       "cost": "Gratis",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia sigue Avenida A hacia el oeste, pasa la iglesia de San José y continúa hasta Calle 9a Oeste.",
       "route": [
         "Empieza en Av. A y Calle 9a Oeste, San Felipe.",
         "Fotografía el perfil del caballo desde el borde de Avenida A, dejando los balcones detrás.",
@@ -371,6 +401,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Haz de Herrera el enlace entre San José y La Merced. Sigue por las aceras alrededor de la plaza cuando el centro tenga actividad."
+        ],
+        [
+          "¿Cómo sigo hacia Santa Ana?",
+          "Desde el borde occidental toma las calles que enlazan con Avenida Central y usa la iglesia de Santa Ana como referencia."
         ]
       ],
       "history": "Antes llamada Plaza del Triunfo, la plaza recuerda hoy a Tomás Herrera, figura del Estado del Istmo del siglo XIX. La estatua ecuestre hace de referencia al llegar desde Santa Ana.",
@@ -378,7 +412,8 @@
       "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
       "tip": "Haz de Herrera el enlace entre San José y La Merced. Sigue por las aceras alrededor de la plaza cuando el centro tenga actividad.",
       "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
-      "tagline": "El monumento ecuestre que orienta el paseo hacia Santa Ana"
+      "tagline": "El monumento ecuestre que orienta el paseo hacia Santa Ana",
+      "features": "El espacio abierto deja ver cómo los balcones de las esquinas se proyectan sobre las calles. La estatua ecuestre orienta la vista hacia los bordes de la plaza."
     },
     "en": {
       "name": "Herrera Square",
@@ -387,7 +422,7 @@
       "access": "Outdoor public space. Plan your walk for daylight.",
       "cost": "Free",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, follow Avenida A west past San José Church to Calle 9a Oeste.",
       "route": [
         "Start at Av. A y Calle 9a Oeste, San Felipe.",
         "Frame the horse in profile from the Avenida A edge with the balconies behind it.",
@@ -422,6 +457,10 @@
         [
           "What should I prioritise on a short visit?",
           "Use Herrera Square to connect San José and La Merced. Follow the pavements around the edge when there is activity in the centre."
+        ],
+        [
+          "How do I continue to Santa Ana?",
+          "From the west edge, take the streets connecting with Avenida Central and use Santa Ana Church as your landmark."
         ]
       ],
       "history": "Once called Plaza del Triunfo, the square now commemorates Tomás Herrera, a figure of the nineteenth-century State of the Isthmus. His equestrian statue is the landmark on the approach from Santa Ana.",
@@ -429,7 +468,8 @@
       "managementNote": "Panama City’s municipal government oversees work in the public space.",
       "tip": "Use Herrera Square to connect San José and La Merced. Follow the pavements around the edge when there is activity in the centre.",
       "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
-      "tagline": "The equestrian landmark on the walk to Santa Ana"
+      "tagline": "The equestrian landmark on the walk to Santa Ana",
+      "features": "The open square gives you room to see how corner balconies project over the streets. Use the equestrian statue to orient yourself before looking towards the plaza edges."
     },
     "zh": {
       "name": "埃雷拉广场",
@@ -438,7 +478,7 @@
       "access": "户外公共空间，适合白天步行游览。",
       "cost": "免费",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场沿 A 大道向西，经过圣若瑟教堂，继续走到西九街。",
       "route": [
         "先到Av. A y Calle 9a Oeste, San Felipe。",
         "在 A 大道一侧拍马匹侧影，把四周的阳台留在背景里。",
@@ -473,6 +513,10 @@
         [
           "时间短，建议先看哪一段？",
           "用埃雷拉广场把圣若瑟和慈悲圣母两座教堂连起来。广场中央有活动时，沿四周人行道走。"
+        ],
+        [
+          "看完怎么去圣安娜？",
+          "从广场西侧接上通往中央大道的街道，以圣安娜教堂为下一站地标。"
         ]
       ],
       "history": "广场旧称胜利广场，现纪念 19 世纪曾领导地峡国的托马斯·埃雷拉。从圣安娜方向走来，先看到的是他的骑马像。",
@@ -480,7 +524,8 @@
       "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
       "tip": "用埃雷拉广场把圣若瑟和慈悲圣母两座教堂连起来。广场中央有活动时，沿四周人行道走。",
       "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
-      "tagline": "通往圣安娜步行线上的骑马雕像"
+      "tagline": "通往圣安娜步行线上的骑马雕像",
+      "features": "开阔的广场适合观察转角阳台如何探入两侧街景。先以骑马像辨方向，再看广场边缘的建筑。"
     },
     "managementSource": "https://mupa.gob.pa/operativo-en-el-casco-antiguo-refuerza-el-orden-en-el-uso-de-espacios-publicos/",
     "stayArea": "historic"
@@ -498,7 +543,7 @@
       "access": "Espacio público al aire libre. Haz el paseo con luz de día.",
       "cost": "Gratis",
       "manager": "",
-      "transport": "Desde Plaza de Francia, cruza San Felipe hacia Plaza Herrera y continúa por Avenida Central.",
+      "transport": "Desde la iglesia de La Merced sigue Avenida Central hacia el oeste. La calle se abre al llegar a la iglesia y al parque de Santa Ana.",
       "route": [
         "Empieza en Avenida Central, Santa Ana.",
         "Encuadra el campanario a través de los árboles desde el lado de Avenida Central.",
@@ -533,6 +578,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Si llegas desde el Metro, recorre primero el tramo comercial de Avenida Central y descansa en la plaza antes de seguir hacia San Felipe."
+        ],
+        [
+          "¿Dónde queda el Café Coca Cola?",
+          "Continúa por Avenida Central hasta el cruce con Calle 12 Oeste y busca el rótulo sobre el acceso de esquina."
         ]
       ],
       "history": "Santa Ana creció fuera del recinto amurallado de San Felipe. Su plaza conserva la relación entre templo, comercio y espacio vecinal que distinguía al antiguo arrabal.",
@@ -540,7 +589,8 @@
       "managementNote": "La Alcaldía de Panamá interviene en el espacio público.",
       "tip": "Si llegas desde el Metro, recorre primero el tramo comercial de Avenida Central y descansa en la plaza antes de seguir hacia San Felipe.",
       "notice": "Camina por la acera y haz las fotos desde un borde despejado, dejando libre el paso entre la plaza y los edificios.",
-      "tagline": "Árboles, comercio y vida de barrio en la Avenida Central"
+      "tagline": "Árboles, comercio y vida de barrio en la Avenida Central",
+      "features": "El cambio entre la calle comercial estrecha y el espacio del parque muestra cómo se organiza este antiguo barrio extramuros. La iglesia da una referencia vertical entre los comercios."
     },
     "en": {
       "name": "Santa Ana Square",
@@ -549,7 +599,7 @@
       "access": "Outdoor public space. Plan your walk for daylight.",
       "cost": "Free",
       "manager": "",
-      "transport": "From Plaza de Francia, walk across San Felipe toward Herrera Square and continue to Avenida Central.",
+      "transport": "From La Merced Church, follow Avenida Central west until the street opens out beside Santa Ana Church and its square.",
       "route": [
         "Start at Avenida Central, Santa Ana.",
         "Frame the bell tower through the trees from the Avenida Central side.",
@@ -584,6 +634,10 @@
         [
           "What should I prioritise on a short visit?",
           "If you arrive by Metro, walk the shopping stretch of Avenida Central first and rest in the square before continuing to San Felipe."
+        ],
+        [
+          "Where is Café Coca Cola?",
+          "Continue along Avenida Central to Calle 12 Oeste and look for the sign above the corner entrance."
         ]
       ],
       "history": "Santa Ana grew outside the walled enclosure of San Felipe. Its square still shows the relationship between church, trade and neighbourhood life that shaped the district.",
@@ -591,7 +645,8 @@
       "managementNote": "Panama City’s municipal government oversees work in the public space.",
       "tip": "If you arrive by Metro, walk the shopping stretch of Avenida Central first and rest in the square before continuing to San Felipe.",
       "notice": "Stay on the pavement and take photographs from a clear edge, leaving room for people walking between the square and surrounding buildings.",
-      "tagline": "Trees, trade and neighbourhood life on Avenida Central"
+      "tagline": "Trees, trade and neighbourhood life on Avenida Central",
+      "features": "The shift from a narrow shopping street to the open square shows the layout of this former district beyond the walls. The church gives a vertical landmark among the shops."
     },
     "zh": {
       "name": "圣安娜广场",
@@ -600,7 +655,7 @@
       "access": "户外公共空间，适合白天步行游览。",
       "cost": "免费",
       "manager": "",
-      "transport": "从法国广场穿过圣费利佩，先到埃雷拉广场，再走向中央大道。",
+      "transport": "从慈悲圣母教堂沿中央大道向西走，街面在圣安娜教堂与广场旁自然打开。",
       "route": [
         "先到Avenida Central, Santa Ana。",
         "在中央大道一侧借树梢取景，拍教堂钟楼。",
@@ -635,6 +690,10 @@
         [
           "时间短，建议先看哪一段？",
           "搭地铁来时，先走中央大道的商业段，再到广场树荫下歇脚，接着走向圣费利佩。"
+        ],
+        [
+          "可口可乐老咖啡馆从哪走？",
+          "沿中央大道继续到西十二街，在转角入口上方找咖啡馆招牌。"
         ]
       ],
       "history": "圣安娜是在圣费利佩城墙之外发展起来的街区。教堂、商业和邻里活动围着同一块空地，是旧时城外街区留下的格局。",
@@ -642,7 +701,8 @@
       "managementNote": "巴拿马城市政府负责这里的公共空间事务。",
       "tip": "搭地铁来时，先走中央大道的商业段，再到广场树荫下歇脚，接着走向圣费利佩。",
       "notice": "沿人行道走，拍照选不挡路的广场边缘，把广场与建筑间的通道让给行人。",
-      "tagline": "中央大道上的树荫、商铺与邻里生活"
+      "tagline": "中央大道上的树荫、商铺与邻里生活",
+      "features": "从较窄的商业街进入开敞广场，能感受到昔日城墙外街区的格局。街边店铺中，教堂钟塔是清楚的方向标。"
     },
     "managementSource": "https://mupa.gob.pa/la-peatonal-vuelve-a-latir-con-la-recuperacion-de-su-historia/",
     "stayArea": "historic"
@@ -660,7 +720,7 @@
       "access": "Martes a domingo, 09:00–18:00; último ingreso a las 17:30.",
       "cost": "Adultos residentes USD 5; no residentes USD 15.",
       "manager": "Patronato del Museo del Canal",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia toma Avenida A hacia Calle 5a y llega a Plaza de la Independencia; busca la entrada del museo en el edificio del antiguo hotel.",
       "route": [
         "Empieza en Plaza de la Independencia, entre calles 5a y 6a, San Felipe.",
         "Retrocede hasta el centro de la Plaza de la Independencia para incluir los balcones del museo de extremo a extremo.",
@@ -695,6 +755,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Empieza por los mapas y deja margen antes del último ingreso. Combina el museo con la catedral al salir, sin añadir otro traslado."
+        ],
+        [
+          "¿Qué veo primero en una visita corta?",
+          "Empieza por los mapas y la cronología, y luego elige entre la etapa francesa y la transferencia del canal."
         ]
       ],
       "history": "El edificio de 1874 nació como hotel y fue utilizado por la compañía francesa del canal. El museo abrió en 1997, dos años antes de la transferencia del canal a Panamá.",
@@ -702,7 +766,8 @@
       "managementNote": "Entidad a cargo: Patronato del Museo del Canal.",
       "tip": "Empieza por los mapas y deja margen antes del último ingreso. Combina el museo con la catedral al salir, sin añadir otro traslado.",
       "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
-      "tagline": "La historia del canal dentro de un antiguo hotel de San Felipe"
+      "tagline": "La historia del canal dentro de un antiguo hotel de San Felipe",
+      "features": "La fachada con balcones cuenta la primera vida del inmueble como hotel. En la exposición, contrasta los mapas de los proyectos tempranos con los documentos de la transferencia del canal."
     },
     "en": {
       "name": "Panama Canal Museum",
@@ -711,7 +776,7 @@
       "access": "Tuesday–Sunday, 09:00–18:00. Last entry at 17:30.",
       "cost": "Adults: USD 5 for residents and USD 15 for non-residents.",
       "manager": "Canal Museum Board of Trustees",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, take Avenida A towards Calle 5a and walk to Independence Square. Find the museum entrance in the former hotel building.",
       "route": [
         "Start at Plaza de la Independencia, entre calles 5a y 6a, San Felipe.",
         "Step back to the middle of Independence Square to take in the full row of museum balconies.",
@@ -746,6 +811,10 @@
         [
           "What should I prioritise on a short visit?",
           "Start with the maps and leave some margin before last admission. Pair the museum with the cathedral on the way out, without another transfer."
+        ],
+        [
+          "What should I see first on a short visit?",
+          "Start with the maps and timeline, then focus on either the French period or the canal handover."
         ]
       ],
       "history": "The 1874 building began as a hotel and was later used by the French canal company. The museum opened in 1997, two years before the canal’s transfer to Panama.",
@@ -753,7 +822,8 @@
       "managementNote": "The responsible institution is Canal Museum Board of Trustees.",
       "tip": "Start with the maps and leave some margin before last admission. Pair the museum with the cathedral on the way out, without another transfer.",
       "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
-      "tagline": "Canal history inside a former San Felipe hotel"
+      "tagline": "Canal history inside a former San Felipe hotel",
+      "features": "The balconied façade recalls the building’s first life as a hotel. In the galleries, compare maps of early proposals with documents about the canal handover."
     },
     "zh": {
       "name": "巴拿马跨洋运河博物馆",
@@ -762,7 +832,7 @@
       "access": "周二至周日 09:00–18:00，最迟 17:30 入场。",
       "cost": "成人居民 5 美元，非居民 15 美元。",
       "manager": "运河博物馆理事会",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场走 A 大道接五街，到独立广场后辨认旧旅馆建筑上的博物馆入口。",
       "route": [
         "先到Plaza de la Independencia, entre calles 5a y 6a, San Felipe。",
         "退到独立广场中央，把博物馆成排的阳台完整拍进去。",
@@ -797,6 +867,10 @@
         [
           "时间短，建议先看哪一段？",
           "留足末次入场前的余量，入馆先看地图。出馆顺路去同一广场的主教座堂，可以少安排一次交通。"
+        ],
+        [
+          "时间短，馆内先看什么？",
+          "先看地图和时间线，再选法国工程阶段或运河移交展区细看。"
         ]
       ],
       "history": "1874 年建成的楼房原是一座旅馆，后来由法国运河公司使用。博物馆于 1997 年开放，两年后运河正式移交巴拿马。",
@@ -804,7 +878,8 @@
       "managementNote": "管理或运营机构为运河博物馆理事会。",
       "tip": "留足末次入场前的余量，入馆先看地图。出馆顺路去同一广场的主教座堂，可以少安排一次交通。",
       "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
-      "tagline": "在圣费利佩旧旅馆里了解巴拿马运河"
+      "tagline": "在圣费利佩旧旅馆里了解巴拿马运河",
+      "features": "临广场的长阳台保留了建筑作为旧旅馆的外观。在展厅内，可把早期工程地图与后来运河移交文件放在一起理解。"
     },
     "managementSource": "https://museodelcanal.com/compra-boletos/",
     "stayArea": "historic"
@@ -822,7 +897,7 @@
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones. El horario litúrgico indica misa dominical a las 12:00.",
       "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia sigue Avenida A hacia Calle 5a y entra en Plaza de la Independencia. La puerta principal está en la fachada de las dos torres claras, frente a la plaza.",
       "route": [
         "Empieza en Plaza de la Independencia, San Felipe.",
         "Desde el borde de la plaza mira de frente a la portada para conservar la simetría de las torres.",
@@ -857,6 +932,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Haz primero la parada exterior desde la plaza. Si la visita interior coincide con culto, continúa al Museo del Canal y vuelve después."
+        ],
+        [
+          "¿Qué puedo hacer si coincide con misa?",
+          "Mira la portada y las torres desde la plaza y deja el interior para después del oficio."
         ]
       ],
       "history": "Tras el traslado de la ciudad al actual Casco Antiguo, la catedral se levantó por etapas durante la época colonial. La portada de piedra y las torres claras conservan lecturas distintas de esa larga construcción.",
@@ -864,7 +943,8 @@
       "managementNote": "La atención religiosa corresponde a la comunidad parroquial de la Arquidiócesis de Panamá.",
       "tip": "Haz primero la parada exterior desde la plaza. Si la visita interior coincide con culto, continúa al Museo del Canal y vuelve después.",
       "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
-      "tagline": "Dos torres claras sobre el corazón cívico de San Felipe"
+      "tagline": "Dos torres claras sobre el corazón cívico de San Felipe",
+      "features": "Mira de frente la diferencia entre el paño central de piedra y las dos torres claras. Luego cambia a la diagonal de la plaza para apreciar el relieve de las hornacinas."
     },
     "en": {
       "name": "Metropolitan Cathedral of Panama City",
@@ -873,7 +953,7 @@
       "access": "Active church. Check visiting hours and plan around services. The liturgy schedule lists Sunday Mass at 12:00.",
       "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, follow Avenida A towards Calle 5a and enter Independence Square. The main doorway faces the square beneath the pair of pale towers.",
       "route": [
         "Start at Plaza de la Independencia, San Felipe.",
         "Face the doorway from the far side of the square to keep the towers symmetrical.",
@@ -908,6 +988,10 @@
         [
           "What should I prioritise on a short visit?",
           "Make the exterior stop from the square first. If a service coincides with your interior visit, go to the Canal Museum and return afterward."
+        ],
+        [
+          "What if a service is underway?",
+          "View the portal and towers from the square and leave the interior for after the service."
         ]
       ],
       "history": "After the city moved to today’s Casco Antiguo, the cathedral rose in stages during the colonial era. The stone doorway and pale towers reveal different parts of that long building campaign.",
@@ -915,7 +999,8 @@
       "managementNote": "The local parish community of the Archdiocese of Panama oversees worship.",
       "tip": "Make the exterior stop from the square first. If a service coincides with your interior visit, go to the Canal Museum and return afterward.",
       "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
-      "tagline": "Twin pale towers above the civic heart of San Felipe"
+      "tagline": "Twin pale towers above the civic heart of San Felipe",
+      "features": "From straight on, compare the central stonework with the two pale towers. Move diagonally across the square to see the depth of the façade niches."
     },
     "zh": {
       "name": "圣玛丽亚主教座堂",
@@ -924,7 +1009,7 @@
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。 礼仪时间表列有周日 12:00 弥撒。",
       "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场沿 A 大道往五街走，进入独立广场后，朝浅色双塔下方的正门走。",
       "route": [
         "先到Plaza de la Independencia, San Felipe。",
         "从广场远侧正对大门，可以保留双塔的对称构图。",
@@ -959,6 +1044,10 @@
         [
           "时间短，建议先看哪一段？",
           "先从广场看外观。碰上礼拜，可先看运河博物馆，结束后再回教堂。"
+        ],
+        [
+          "碰到弥撒还能看什么？",
+          "先从广场看石砌门廊和双塔，礼拜结束后再按教堂安排入内。"
         ]
       ],
       "history": "巴拿马城迁到今天的老城区后，主教座堂在殖民时期分阶段建成。石砌门廊和浅色双塔让人从不同角度读到这段漫长的建造史。",
@@ -966,7 +1055,8 @@
       "managementNote": "礼仪与堂区事务由天主教巴拿马总教区所属的堂区负责。",
       "tip": "先从广场看外观。碰上礼拜，可先看运河博物馆，结束后再回教堂。",
       "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
-      "tagline": "俯瞰圣费利佩市政中心的浅色双塔"
+      "tagline": "俯瞰圣费利佩市政中心的浅色双塔",
+      "features": "正对立面时先比较中央深色石砌部分与两侧浅色塔楼，再走到广场斜对角，看壁龛和石雕在侧光下的层次。"
     },
     "managementSource": "https://www.iglesiascascoantiguo.org/",
     "stayArea": "historic",
@@ -985,7 +1075,7 @@
       "access": "Consulta la cartelera del teatro para funciones, visitas y horarios de ingreso.",
       "cost": "Según la función o visita programada.",
       "manager": "Ministerio de Cultura de Panamá",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia toma Calle 3a Este hacia Avenida B. El teatro queda frente al entorno de Plaza Bolívar; para una función, busca la puerta indicada en el boleto.",
       "route": [
         "Empieza en Av. B y Calle 3a Este, San Felipe.",
         "Desde la acera de la plaza, toma la fachada en diagonal para incluir la esquina y los vanos de ambos lados.",
@@ -1020,6 +1110,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Elige primero entre ver la fachada, hacer una visita programada o asistir a una función. Para las dos últimas, organiza el paseo por la plaza alrededor del horario de entrada."
+        ],
+        [
+          "¿Una entrada de espectáculo incluye una visita guiada?",
+          "La entrada corresponde a la función elegida. Busca una visita en la programación si quieres recorrer el edificio por separado."
         ]
       ],
       "history": "El teatro abrió en 1908, en los primeros años de la República. La sala conserva la tradición del teatro a la italiana con balcones superpuestos y el plafón pintado por Roberto Lewis.",
@@ -1027,7 +1121,8 @@
       "managementNote": "Entidad a cargo: Ministerio de Cultura de Panamá.",
       "tip": "Elige primero entre ver la fachada, hacer una visita programada o asistir a una función. Para las dos últimas, organiza el paseo por la plaza alrededor del horario de entrada.",
       "notice": "Consulta la hora de última entrada al organizar la visita. En las salas, sigue las indicaciones sobre fotografía y deja paso frente a las vitrinas.",
-      "tagline": "Fachada republicana, palcos italianos y un techo pintado"
+      "tagline": "Fachada republicana, palcos italianos y un techo pintado",
+      "features": "El exterior presenta una composición simétrica. En el interior, cuando el programa permite entrar, compara los pisos de palcos con la pintura de la bóveda de Roberto Lewis."
     },
     "en": {
       "name": "National Theatre of Panama",
@@ -1036,7 +1131,7 @@
       "access": "Check the theatre programme for performances, visits and entry times.",
       "cost": "Varies by performance or scheduled visit.",
       "manager": "Panama Ministry of Culture",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, take Calle 3a Este towards Avenida B. The theatre sits by Plaza Bolívar. For a performance, use the entrance shown on your ticket.",
       "route": [
         "Start at Av. B y Calle 3a Este, San Felipe.",
         "Photograph the facade diagonally from the square-side pavement to include the corner and windows on both sides.",
@@ -1071,6 +1166,10 @@
         [
           "What should I prioritise on a short visit?",
           "Decide whether you want to see the facade, take a scheduled visit or attend a performance. For the latter two, plan your square visit around the entry time."
+        ],
+        [
+          "Does a performance ticket include a guided visit?",
+          "The ticket is for the performance you select. Look for a tour in the programme if you want a separate building visit."
         ]
       ],
       "history": "The theatre opened in 1908, in the early Republic. Its Italian-style auditorium has stacked balconies and a painted ceiling by Roberto Lewis.",
@@ -1078,7 +1177,8 @@
       "managementNote": "The responsible institution is Panama Ministry of Culture.",
       "tip": "Decide whether you want to see the facade, take a scheduled visit or attend a performance. For the latter two, plan your square visit around the entry time.",
       "notice": "Check the last entry time when planning. In the galleries, follow photography signs and keep the space in front of cases clear.",
-      "tagline": "A republican facade, Italian-style boxes and a painted ceiling"
+      "tagline": "A republican facade, Italian-style boxes and a painted ceiling",
+      "features": "The exterior is symmetrical. Inside, when the programme allows access, compare the tiers of boxes with Roberto Lewis’s ceiling painting."
     },
     "zh": {
       "name": "巴拿马国家剧院",
@@ -1087,7 +1187,7 @@
       "access": "演出、参观及入场时间请看剧院节目表。",
       "cost": "按演出或参观项目收费。",
       "manager": "巴拿马文化部",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场沿东三街往 B 大道走，剧院就在玻利瓦尔广场附近。看演出时按票面标示找入口。",
       "route": [
         "先到Av. B y Calle 3a Este, San Felipe。",
         "站在广场一侧的人行道斜拍，把拐角和两侧窗洞带进画面。",
@@ -1122,6 +1222,10 @@
         [
           "时间短，建议先看哪一段？",
           "先决定是看外观、参加安排好的参观，还是看演出。要进场，就围绕入场时间安排广场停留。"
+        ],
+        [
+          "演出票也包含建筑导览吗？",
+          "演出票对应所选场次。若想单独参观建筑，可在剧院节目里找导览场次。"
         ]
       ],
       "history": "剧院于 1908 年、巴拿马建国初期开幕。意式观众厅层层叠起的包厢，与罗伯托·刘易斯绘制的天顶画，是室内的两个看点。",
@@ -1129,7 +1233,8 @@
       "managementNote": "管理或运营机构为巴拿马文化部。",
       "tip": "先决定是看外观、参加安排好的参观，还是看演出。要进场，就围绕入场时间安排广场停留。",
       "notice": "安排行程时留意末次入场时间。展厅内按标示拍照，把展柜前的通道留出来。",
-      "tagline": "共和国初期立面、意式包厢与彩绘天顶"
+      "tagline": "共和国初期立面、意式包厢与彩绘天顶",
+      "features": "外观看立面对称关系。按节目安排入内后，可以对照层层包厢与罗伯托·刘易斯绘制的天顶画。"
     },
     "managementSource": "https://micultura.gob.pa/",
     "stayArea": "historic"
@@ -1147,7 +1252,7 @@
       "access": "Templo en uso. Consulta las horas de visita y evita entrar durante las celebraciones.",
       "cost": "Mirar la fachada desde la vía pública es gratuito. Para visitas interiores, sigue las indicaciones de la iglesia.",
       "manager": "Parroquia de San José",
-      "transport": "Desde Plaza de Francia, sigue a pie las calles de San Felipe y usa el enlace del mapa para la última cuadra.",
+      "transport": "Desde Plaza de Francia sigue Avenida A hacia el oeste hasta Calle 8a Oeste. Identifica la portada de la iglesia antes de seguir hacia Plaza Herrera.",
       "route": [
         "Empieza en Av. A y Calle 8a Oeste, San Felipe.",
         "Si se permite fotografiar, encuadra el retablo desde el pasillo central sin flash.",
@@ -1182,6 +1287,10 @@
         [
           "¿Qué hago si solo tengo tiempo para una parte del recorrido?",
           "Si tu objetivo es el Altar de Oro, reserva la parada interior durante el paseo por Avenida A. Desde la entrada puedes continuar hacia Plaza Herrera."
+        ],
+        [
+          "¿Qué parte del retablo se aprecia desde el centro?",
+          "Desde la nave central se distingue la organización en niveles. Si el paso está abierto, mira desde un lateral para ver el volumen de la talla."
         ]
       ],
       "history": "La iglesia pertenece a la tradición agustina y su retablo dorado es la pieza que organiza la visita. La historia popular sobre cómo se salvó el altar forma parte de la tradición oral del barrio.",
@@ -1189,7 +1298,8 @@
       "managementNote": "Entidad a cargo: Parroquia de San José.",
       "tip": "Si tu objetivo es el Altar de Oro, reserva la parada interior durante el paseo por Avenida A. Desde la entrada puedes continuar hacia Plaza Herrera.",
       "notice": "Mantén la voz baja, deja libre la puerta durante el culto y sigue las indicaciones del templo para las fotos interiores.",
-      "tagline": "El Altar de Oro en el recorrido de Avenida A"
+      "tagline": "El Altar de Oro en el recorrido de Avenida A",
+      "features": "La portada es sobria. Dentro, el contraste está en el retablo barroco de madera dorada: fíjate en las columnas, las hornacinas y las figuras en distintos niveles."
     },
     "en": {
       "name": "San José Church",
@@ -1198,7 +1308,7 @@
       "access": "Active church. Check visiting hours and plan around services.",
       "cost": "Viewing the facade from public space is free. For interior visits, follow the church’s visitor instructions.",
       "manager": "San José Parish",
-      "transport": "Walk from Plaza de Francia through the streets of San Felipe and use the map for the final block.",
+      "transport": "From Plaza de Francia, follow Avenida A west to Calle 8a Oeste. Spot the church doorway before continuing towards Plaza Herrera.",
       "route": [
         "Start at Av. A y Calle 8a Oeste, San Felipe.",
         "If photography is allowed, frame the altar from the central aisle without flash.",
@@ -1233,6 +1343,10 @@
         [
           "What should I prioritise on a short visit?",
           "If the Golden Altar is your priority, plan an interior stop on your Avenida A walk. Continue toward Herrera Square from the church entrance."
+        ],
+        [
+          "What can I see from the centre aisle?",
+          "The tiers of the altarpiece are clear from the nave. If the side aisle is open, view the depth of the carving from there."
         ]
       ],
       "history": "The church belongs to the Augustinian tradition, and its gilded altarpiece is the focus of the visit. The story of how the altar was saved is part of the neighbourhood’s oral tradition.",
@@ -1240,7 +1354,8 @@
       "managementNote": "The responsible institution is San José Parish.",
       "tip": "If the Golden Altar is your priority, plan an interior stop on your Avenida A walk. Continue toward Herrera Square from the church entrance.",
       "notice": "Keep voices low, leave the doorway clear during services and follow the church’s instructions for interior photos.",
-      "tagline": "The Golden Altar on the Avenida A walking route"
+      "tagline": "The Golden Altar on the Avenida A walking route",
+      "features": "The doorway is restrained. Inside, the contrast comes from the gilded wooden Baroque altarpiece. Look for columns, niches and figures at different levels."
     },
     "zh": {
       "name": "圣若瑟教堂",
@@ -1249,7 +1364,7 @@
       "access": "教堂仍用于礼拜，先查看参观时段，避开仪式。",
       "cost": "可免费从公共道路看外观。入内参观按教堂现场指引安排。",
       "manager": "圣若瑟堂区",
-      "transport": "从法国广场沿圣费利佩的街道步行，最后一个街区按专属地图导航。",
+      "transport": "从法国广场沿 A 大道向西走到西八街，先辨认圣若瑟教堂入口，再往埃雷拉广场方向走。",
       "route": [
         "先到Av. A y Calle 8a Oeste, San Felipe。",
         "现场允许拍照时，从中央过道取景，关闭闪光灯。",
@@ -1284,6 +1399,10 @@
         [
           "时间短，建议先看哪一段？",
           "想看黄金祭坛，就在 A 大道步行线里留一站进堂时间。教堂出来可继续走往埃雷拉广场。"
+        ],
+        [
+          "祭坛从哪个角度看更清楚？",
+          "沿中殿中轴看层次，再在侧通道开放时从边上看木雕的立体感。"
         ]
       ],
       "history": "这座教堂承袭奥斯定会传统，镀金祭坛是参观焦点。有关祭坛如何保存下来的故事，是街区代代相传的传说。",
@@ -1291,7 +1410,8 @@
       "managementNote": "管理或运营机构为圣若瑟堂区。",
       "tip": "想看黄金祭坛，就在 A 大道步行线里留一站进堂时间。教堂出来可继续走往埃雷拉广场。",
       "notice": "礼拜时放低音量，给入口留出通道。入内拍照先看教堂的现场指引。",
-      "tagline": "沿 A 大道步行去看黄金祭坛"
+      "tagline": "沿 A 大道步行去看黄金祭坛",
+      "features": "街上的门面较朴素，入内后巴洛克式镀金木祭坛形成鲜明反差。可分层观察柱子、壁龛和其间的人物雕像。"
     },
     "managementSource": "https://www.iglesiascascoantiguo.org/",
     "stayArea": "historic"
