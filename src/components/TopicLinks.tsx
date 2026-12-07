@@ -11,7 +11,7 @@ export default function TopicLinks() {
   const featuredSlugs = [
     'plaza-bolivar', 'museo-del-canal', 'biomuseo',
     'museo-arte-religioso-colonial', 'casa-del-soldado', 'oratorio-san-felipe-neri',
-    'museo-orden-de-la-merced', 'cafe-coca-cola', 'monumento-goethals', 'monumento-martires-9-enero',
+    'museo-orden-de-la-merced', 'cafe-coca-cola', 'monumento-goethals', 'monumento-martires-9-enero', 'casa-de-la-municipalidad', 'parque-municipal-summit',
   ];
   const featured = places.filter(({ slug }) => featuredSlugs.includes(slug));
 

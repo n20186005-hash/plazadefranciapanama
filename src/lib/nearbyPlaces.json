@@ -6839,5 +6839,291 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "casa-de-la-municipalidad",
+    "address": "Avenida Central, San Felipe",
+    "mapName": "Casa de la Municipalidad Mansión Arias Feraud",
+    "image": "/nearby/casa-de-la-municipalidad.webp",
+    "credit": "https://www.telemetro.com/nacionales/alcaldia-panama-alquila-casa-municipal-del-casco-viejo-eventos-conoce-el-costo-n6005718",
+    "source": "https://mupa.gob.pa/puertas-de-la-casa-de-la-municipalidad-abriran-a-visitantes-a-partir-de-mayo/",
+    "managementSource": "https://mupa.gob.pa/puertas-de-la-casa-de-la-municipalidad-abriran-a-visitantes-a-partir-de-mayo/",
+    "stayArea": "historic",
+    "visitNotice": "https://mupa.gob.pa/puertas-de-la-casa-de-la-municipalidad-abriran-a-visitantes-a-partir-de-mayo/",
+    "es": {
+      "name": "Casa de la Municipalidad",
+      "lead": "Una mansión de Avenida Central construida sobre el borde de la antigua ciudad amurallada.",
+      "tagline": "Una mansión de Avenida Central construida sobre el borde de la antigua ciudad amurallada.",
+      "detail": "En la antigua residencia Arias-Feraud se leen dos épocas a la vez: la casa neoclásica de 1881 y los restos coloniales de la muralla que se ven bajo el piso.",
+      "access": "Lunes a viernes, 08:00–16:00, según la agenda municipal de visitas.",
+      "cost": "Visita pública gratuita.",
+      "manager": "La Alcaldía de Panamá mantiene la antigua residencia Arias-Feraud y organiza su apertura al público.",
+      "managementNote": "La Alcaldía de Panamá mantiene la antigua residencia Arias-Feraud y organiza su apertura al público.",
+      "transport": "Camina desde Plaza Santa Ana por Avenida Central hacia la iglesia de La Merced. Busca la Casa de la Municipalidad por su nombre: el Palacio Municipal de Plaza de la Independencia es otro edificio.",
+      "route": [
+        "Observa la fachada desde Avenida Central.",
+        "En las salas abiertas busca el tramo de muralla visible bajo el piso.",
+        "Si el patio está abierto, fíjate en la noria y en la antigua zona de carruajes."
+      ],
+      "photo": "Desde la acera de enfrente, incluye el balcón, las columnas y la cornisa en el mismo encuadre.",
+      "faq": [
+        [
+          "¿Qué edificio busco?",
+          "La antigua residencia Arias-Feraud de Avenida Central."
+        ],
+        [
+          "¿Qué hay debajo del piso?",
+          "Restos de la muralla de la ciudad colonial."
+        ],
+        [
+          "¿Cuándo abre al público?",
+          "La ficha municipal indica lunes a viernes, 08:00–16:00."
+        ],
+        [
+          "¿Dónde veo el patio?",
+          "Pregunta al personal por el Patio Señorial y sigue el circuito abierto."
+        ],
+        [
+          "¿Qué parada queda cerca?",
+          "La iglesia y el museo de La Merced se pueden visitar en el mismo paseo."
+        ]
+      ],
+      "history": "Ramón Arias-Feraud construyó la residencia en 1881. En 1993 se adquirió para su preservación y pasó a la gestión municipal.",
+      "guide": "Compara el trazado de la muralla bajo el suelo con el ritmo de pilastras y balaustres de la mansión. El recorrido pasa de defensa urbana a arquitectura doméstica.",
+      "tip": "Visita la casa antes de seguir hacia Santa Ana: la muralla ayuda a entender el antiguo límite entre ambos sectores.",
+      "notice": "Sigue el recorrido señalizado, especialmente si hay un acto municipal.",
+      "features": "Busca los frisos, los balaustres y las pilastras de la fachada; dentro, el tramo de muralla conserva la huella de la ciudad fortificada."
+    },
+    "en": {
+      "name": "Casa de la Municipalidad",
+      "lead": "An Avenida Central mansion built at the edge of the old walled city.",
+      "tagline": "An Avenida Central mansion built at the edge of the old walled city.",
+      "detail": "The former Arias-Feraud residence brings two periods together: an 1881 neoclassical house and remnants of the colonial wall visible beneath the floor.",
+      "access": "Monday–Friday, 8 am–4 pm, according to the municipal visitor schedule.",
+      "cost": "Free public visits.",
+      "manager": "Panama City’s municipal government maintains the former Arias-Feraud residence and manages public visits.",
+      "managementNote": "Panama City’s municipal government maintains the former Arias-Feraud residence and manages public visits.",
+      "transport": "Walk along Avenida Central from Plaza Santa Ana towards La Merced Church. Search for Casa de la Municipalidad by name; the Municipal Palace on Independence Square is a different building.",
+      "route": [
+        "Look at the façade from Avenida Central.",
+        "In the open rooms, look for the section of city wall under the floor.",
+        "If the courtyard is open, look for the water wheel and former carriage area."
+      ],
+      "photo": "From the opposite sidewalk, frame the balcony, columns and cornice together.",
+      "faq": [
+        [
+          "Which building should I look for?",
+          "The former Arias-Feraud residence on Avenida Central."
+        ],
+        [
+          "What can I see under the floor?",
+          "Remnants of the colonial city wall."
+        ],
+        [
+          "When is it open to visitors?",
+          "The municipal listing gives Monday–Friday, 8 am–4 pm."
+        ],
+        [
+          "Where is the courtyard?",
+          "Ask staff for the Patio Señorial and follow the open visitor route."
+        ],
+        [
+          "What can I visit nearby?",
+          "La Merced Church and its museum fit into the same walk."
+        ]
+      ],
+      "history": "Ramón Arias-Feraud built the residence in 1881. It was acquired for preservation in 1993 and placed under municipal management.",
+      "guide": "Compare the course of the wall beneath the floor with the mansion’s pilasters and balustrades. The visit moves from city defences to domestic architecture.",
+      "tip": "Visit before walking on to Santa Ana. The wall helps explain the former boundary between the districts.",
+      "notice": "Follow the posted visitor route when municipal events are underway.",
+      "features": "Look for friezes, balustrades and pilasters on the façade, then see the traces of the fortified city under the floor."
+    },
+    "zh": {
+      "name": "巴拿马市政官邸",
+      "lead": "在中央大道的旧宅里，看新古典主义建筑与老城城墙遗迹。",
+      "tagline": "在中央大道的旧宅里，看新古典主义建筑与老城城墙遗迹。",
+      "detail": "阿里亚斯－费罗旧宅保留了两段不同的城市历史：1881 年兴建的府邸，以及从室内地板下可见的殖民时期城墙。",
+      "access": "市政访客时段为周一至周五 08:00–16:00。",
+      "cost": "公众参观免费。",
+      "manager": "巴拿马市政府维护阿里亚斯－费罗旧宅并统筹公众参观。",
+      "managementNote": "巴拿马市政府维护阿里亚斯－费罗旧宅并统筹公众参观。",
+      "transport": "从圣安娜广场沿中央大道往慈悲圣母教堂走，查找标名 Casa de la Municipalidad 的建筑。独立广场上的市政宫是另一座建筑。",
+      "route": [
+        "先从中央大道看建筑正面。",
+        "沿开放的展厅找地板下可见的城墙遗迹。",
+        "庭院开放时，留意取水装置和旧马车停放空间。"
+      ],
+      "photo": "从对侧人行道取景，把阳台、立柱与檐口一起拍进去。",
+      "faq": [
+        [
+          "应该找哪一栋建筑？",
+          "中央大道上的阿里亚斯－费罗旧宅。"
+        ],
+        [
+          "地板下面能看到什么？",
+          "能看到殖民时期的旧城墙遗迹。"
+        ],
+        [
+          "什么时候开放？",
+          "市政访客日程列为周一至周五 08:00–16:00。"
+        ],
+        [
+          "从哪里可以去庭院？",
+          "向工作人员问 Patio Señorial，按开放动线进入。"
+        ],
+        [
+          "附近还能搭配哪一站？",
+          "慈悲圣母教堂和博物馆可排进同一段步行路线。"
+        ]
+      ],
+      "history": "拉蒙·阿里亚斯－费罗于 1881 年兴建府邸。建筑于 1993 年被收购保护，随后交由市政府管理。",
+      "guide": "先辨认地板下的城墙走向，再看立面的壁柱和栏杆，同一次参观就能对照老城防御设施与后来的住宅建筑。",
+      "tip": "去圣安娜前可先来这里，看过城墙遗迹后更容易理解两个街区之间过去的界线。",
+      "notice": "市政活动期间沿现场开放动线参观。",
+      "features": "在街上先看檐饰、栏杆和壁柱。室内的城墙残段则保留了老城原有的防御轮廓。"
+    }
+  },
+  {
+    "slug": "parque-municipal-summit",
+    "address": "Km 18, Avenida Omar Torrijos Herrera, Ancón",
+    "mapName": "Jardín Botánico y Parque Municipal Summit",
+    "image": "/nearby/parque-municipal-summit.webp",
+    "credit": "https://www.excelenciaspanama.com/noticia/la-joya-verde-de-summit",
+    "source": "https://summit.mupa.gob.pa/",
+    "managementSource": "https://summit.mupa.gob.pa/",
+    "stayArea": "central",
+    "visitNotice": "https://summit.mupa.gob.pa/",
+    "es": {
+      "name": "Jardín Botánico y Parque Municipal Summit",
+      "lead": "Un jardín botánico municipal en la carretera a Gamboa.",
+      "tagline": "Un jardín botánico municipal en la carretera a Gamboa.",
+      "detail": "En Summit, alterna el paseo entre plantas tropicales con las áreas de interpretación de fauna. Empieza por el mapa de entrada y elige un recorrido según el tiempo del que dispongas.",
+      "access": "Martes a domingo, 08:00–16:00; último ingreso a las 15:30.",
+      "cost": "B/. 2 para nacionales y residentes desde 6 años; B/. 5 para extranjeros; B/. 1 para jubilados y estudiantes con carné. Gratuito hasta los 5 años y para personas con discapacidad.",
+      "manager": "El Municipio de Panamá administra el jardín botánico y parque como espacio de recreación y educación ambiental.",
+      "managementNote": "El Municipio de Panamá administra el jardín botánico y parque como espacio de recreación y educación ambiental.",
+      "transport": "Desde Ciudad de Panamá ve en vehículo hacia Gamboa por Avenida Omar Torrijos Herrera. El acceso está en el km 18, en Ancón; acuerda el regreso si vas en taxi.",
+      "route": [
+        "Consulta el plano junto a la entrada.",
+        "Recorre los senderos principales y dedica tiempo a las áreas de interpretación que estén abiertas.",
+        "Regresa a la entrada por los caminos señalizados."
+      ],
+      "photo": "Encuadra el letrero de entrada con la vegetación. Fotografía a los animales desde el recorrido permitido y sin flash.",
+      "faq": [
+        [
+          "¿Abre el lunes?",
+          "El horario de visitantes es de martes a domingo."
+        ],
+        [
+          "¿Cuál es el último ingreso?",
+          "A las 15:30."
+        ],
+        [
+          "¿Dónde está?",
+          "En el km 18 de Avenida Omar Torrijos Herrera, rumbo a Gamboa."
+        ],
+        [
+          "¿Se puede alimentar a los animales?",
+          "El reglamento prohíbe alimentarlos y tocarlos."
+        ],
+        [
+          "¿Cómo se organiza el regreso?",
+          "Si llegas en taxi, acuerda antes el punto y la hora de recogida."
+        ]
+      ],
+      "history": "El recinto se desarrolló como jardín botánico en el área canalera. Su gestión municipal lo orienta hoy a la conservación y la educación ambiental.",
+      "guide": "Observa el cambio entre las áreas ajardinadas y los tramos con sombra de árboles. En las áreas de fauna, usa la señalización para entender el papel del parque.",
+      "tip": "Reserva un bloque propio en el itinerario y sal con tiempo para regresar antes del cierre.",
+      "notice": "Lleva agua, usa los senderos señalizados y evita recoger plantas o semillas.",
+      "features": "Los senderos combinan plantaciones tropicales y zonas de interpretación. El plano de ingreso permite seleccionar un circuito corto."
+    },
+    "en": {
+      "name": "Summit Municipal Park and Botanical Garden",
+      "lead": "A municipal botanical garden on the road to Gamboa.",
+      "tagline": "A municipal botanical garden on the road to Gamboa.",
+      "detail": "At Summit, alternate the tropical planting paths with the wildlife interpretation areas. Start at the entrance map and choose a route that fits the time available.",
+      "access": "Tuesday–Sunday, 8 am–4 pm. Last entry 3:30 pm.",
+      "cost": "B/. 2 for Panamanian nationals and residents aged 6 and over; B/. 5 for foreign visitors; B/. 1 for retirees and students with ID. Free for children aged 5 and under and visitors with disabilities.",
+      "manager": "Panama City’s municipal government operates the park and botanical garden for recreation and environmental education.",
+      "managementNote": "Panama City’s municipal government operates the park and botanical garden for recreation and environmental education.",
+      "transport": "Travel by road from Panama City towards Gamboa via Avenida Omar Torrijos Herrera. Enter at kilometre 18 in Ancón. Arrange a return pickup if travelling by taxi.",
+      "route": [
+        "Check the map by the entrance.",
+        "Follow the main trails and visit the open interpretation areas.",
+        "Take the marked paths back to the entrance."
+      ],
+      "photo": "Frame the entrance sign against the greenery. Photograph wildlife from the permitted routes and keep the flash off.",
+      "faq": [
+        [
+          "Is it open on Monday?",
+          "Visitor hours run from Tuesday through Sunday."
+        ],
+        [
+          "What time is last entry?",
+          "3:30 pm."
+        ],
+        [
+          "Where is the park?",
+          "At kilometre 18 of Avenida Omar Torrijos Herrera on the way to Gamboa."
+        ],
+        [
+          "Can I feed the animals?",
+          "The park rules prohibit feeding or touching them."
+        ],
+        [
+          "How do I get back to the city?",
+          "If arriving by taxi, agree on a pickup point and time in advance."
+        ]
+      ],
+      "history": "The grounds developed as a botanical garden in the canal area. Today the municipality uses them for conservation and environmental education.",
+      "guide": "Watch the transition from cultivated planting to shaded tree-lined paths. In the wildlife areas, read the signage to understand the park’s role.",
+      "tip": "Give Summit its own block in the itinerary and allow time to return before closing.",
+      "notice": "Carry water, follow marked paths and leave plants and seeds in place.",
+      "features": "The paths combine tropical plantings with interpretation areas. Use the entrance map to select a short circuit."
+    },
+    "zh": {
+      "name": "苏米特市立公园与植物园",
+      "lead": "在通往甘博阿的公路边，沿步道观察热带植物与动物。",
+      "tagline": "在通往甘博阿的公路边，沿步道观察热带植物与动物。",
+      "detail": "到园后先看入口导览图，再在热带植物步道与动物解说区之间安排停留。时间有限时可以选一条短线走回入口。",
+      "access": "周二至周日 08:00–16:00，15:30 停止入园。",
+      "cost": "6 岁以上巴拿马公民及居民 2 巴波亚，外国访客 5 巴波亚，持证退休者和学生 1 巴波亚。5 岁及以下儿童和残障人士免费。",
+      "manager": "巴拿马市政府管理这座市立植物园与公园，将其用于休闲和环境教育。",
+      "managementNote": "巴拿马市政府管理这座市立植物园与公园，将其用于休闲和环境教育。",
+      "transport": "从巴拿马城乘车沿奥马尔·托里霍斯·埃雷拉大道向甘博阿方向走，入口在安孔路段第 18 公里。搭出租车时提前约好回程接送。",
+      "route": [
+        "进园先看入口边的导览图。",
+        "沿主要步道游览，停下来阅读开放区域的解说牌。",
+        "沿标示步道回到入口。"
+      ],
+      "photo": "用入口招牌和后方植被构图。拍动物时留在开放通道并关闭闪光灯。",
+      "faq": [
+        [
+          "周一开门吗？",
+          "公众参观时段为周二至周日。"
+        ],
+        [
+          "最迟几点入园？",
+          "最后入园时间为 15:30。"
+        ],
+        [
+          "入口在哪里？",
+          "通往甘博阿的奥马尔·托里霍斯·埃雷拉大道第 18 公里处。"
+        ],
+        [
+          "可以喂动物吗？",
+          "园规禁止投喂和触摸动物。"
+        ],
+        [
+          "怎么安排回城？",
+          "搭出租车到访时，可先约好接车位置和时间。"
+        ]
+      ],
+      "history": "园区在运河区发展为植物园，如今由市政府用于自然保护与环境教育。",
+      "guide": "走过人工栽植的植物区后，留意树荫步道的变化。到动物解说区时，可从标牌了解园区承担的保护工作。",
+      "tip": "建议单独留出一段游览时间，出发时为回城安排好交通。",
+      "notice": "携带饮水，走标示步道，把园内的植物与种子留在原处。",
+      "features": "植物步道和动物解说点可组合成短线，入园先通过导览图找出回入口的路线。"
+    }
   }
 ]

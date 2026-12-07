@@ -12,7 +12,10 @@ const ratings: Partial<Record<string, { score: number; count: number; source: st
 
 const walkingConnections: Partial<Record<string, string[]>> = {
   'museo-orden-de-la-merced': ['iglesia-la-merced', 'plaza-herrera', 'plaza-santa-ana'],
-  'iglesia-la-merced': ['museo-orden-de-la-merced', 'plaza-santa-ana'],
+  'iglesia-la-merced': ['museo-orden-de-la-merced', 'plaza-santa-ana', 'casa-de-la-municipalidad'],
+  'casa-de-la-municipalidad': ['iglesia-la-merced', 'museo-orden-de-la-merced', 'plaza-santa-ana'],
+  'parque-municipal-summit': ['parque-natural-metropolitano', 'miraflores'],
+  'parque-natural-metropolitano': ['parque-municipal-summit'],
   'plaza-herrera': ['museo-orden-de-la-merced'],
   'plaza-santa-ana': ['museo-orden-de-la-merced', 'iglesia-la-merced', 'cafe-coca-cola'],
   'iglesia-santa-ana': ['cafe-coca-cola'],
